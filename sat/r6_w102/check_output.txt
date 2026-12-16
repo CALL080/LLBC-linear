@@ -1,0 +1,6 @@
+closed 176 / 176 (without HPC results: 176 / 176), SAT results: 0 []
+leaf results by tag: home 135, home-lab4 6, kissat 208
+splits checked: first 37, later 20 (+ 26 reduced-version links)
+coverage problems: 0
+queries needing HPC results: 
+open: 

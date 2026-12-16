@@ -1,0 +1,3 @@
+tag	R	cores	log2N	guessed groups	true idx	predicted |corr|	signal/noise	equivalent keys per group (class sizes)	distinguishable key bits
+kr2_r10A	10	4	40	0,1,4,5,6	9204e	7.733484e-06	8.1	1,1,1,1,1	20
+kr2_r10B	10	4	40	6,8,10,12,14	22929	7.733484e-06	8.1	1,1,1,1,1	20

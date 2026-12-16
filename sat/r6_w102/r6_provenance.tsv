@@ -1,0 +1,350 @@
+query	status	closed with	piece path (query piece > ... > leaf)	result	seconds	tag	source
+t010110_j00	closed	home	t010110_j00	UNSAT	20.0	home	results_first_pass.txt
+t010110_j01	closed	home	t010110_j01	UNSAT	15.2	home	results_first_pass.txt
+t010110_j02	closed	home	t010110_j02	UNSAT	12.1	home	results_first_pass.txt
+t010110_j03	closed	home	t010110_j03	UNSAT	11.1	home	results_first_pass.txt
+t010110_j04	closed	home	t010110_j04	UNSAT	10.9	home	results_first_pass.txt
+t010110_j05	closed	home	t010110_j05	UNSAT	11.0	home	results_first_pass.txt
+t010110_j06	closed	home	t010110_j06	UNSAT	11.1	home	results_first_pass.txt
+t010110_j07	closed	home	t010110_j07	UNSAT	11.0	home	results_first_pass.txt
+t010110_j08	closed	home	t010110_j08	UNSAT	11.1	home	results_first_pass.txt
+t010110_j09	closed	home	t010110_j09	UNSAT	12.1	home	results_first_pass.txt
+t010110_j10	closed	home	t010110_j10	UNSAT	11.1	home	results_first_pass.txt
+t010110_j11	closed	home	t010110_j11	UNSAT	33.3	home	results_first_pass.txt
+t010110_j12	closed	home	t010110_j12	UNSAT	43.4	home	results_first_pass.txt
+t010110_j13	closed	home	t010110_j13	UNSAT	306.0	home	results_first_pass.txt
+t010110_j14	closed	home	t010110_j14	UNSAT	2273.8	home	results_first_pass.txt
+t010110_j15	closed	home	t010110_j15	UNSAT	1732.4	home	results_first_pass.txt
+t010111_j00	closed	home	t010111_j00	UNSAT	19.0	home	results_first_pass.txt
+t010111_j01	closed	home	t010111_j01	UNSAT	14.2	home	results_first_pass.txt
+t010111_j02	closed	home	t010111_j02	UNSAT	11.1	home	results_first_pass.txt
+t010111_j03	closed	home	t010111_j03	UNSAT	11.1	home	results_first_pass.txt
+t010111_j04	closed	home	t010111_j04	UNSAT	11.1	home	results_first_pass.txt
+t010111_j05	closed	home	t010111_j05	UNSAT	11.1	home	results_first_pass.txt
+t010111_j06	closed	home	t010111_j06	UNSAT	13.1	home	results_first_pass.txt
+t010111_j07	closed	home	t010111_j07	UNSAT	12.1	home	results_first_pass.txt
+t010111_j08	closed	home	t010111_j08	UNSAT	11.1	home	results_first_pass.txt
+t010111_j09	closed	home	t010111_j09	UNSAT	14.2	home	results_first_pass.txt
+t010111_j10	closed	home	t010111_j10	UNSAT	13.2	home	results_first_pass.txt
+t010111_j11	closed	home	t010111_j11	UNSAT	12.1	home	results_first_pass.txt
+t010111_j12	closed	home	t010111_j12	UNSAT	34.4	home	results_first_pass.txt
+t010111_j13	closed	home	t010111_j13	UNSAT	68.7	home	results_first_pass.txt
+t010111_j14	closed	home	t010111_j14	UNSAT	193.7	home	results_first_pass.txt
+t010111_j15	closed	home	t010111_j15	UNSAT	1048.7	home	results_first_pass.txt
+t011011_j00	closed	home	t011011_j00	UNSAT	18.0	home	results_first_pass.txt
+t011011_j01	closed	home	t011011_j01	UNSAT	13.2	home	results_first_pass.txt
+t011011_j02	closed	home	t011011_j02	UNSAT	11.9	home	results_first_pass.txt
+t011011_j03	closed	home	t011011_j03	UNSAT	61.0	home	results_first_pass.txt
+t011011_j04	closed	home	t011011_j04	UNSAT	232.9	home	results_first_pass.txt
+t011011_j05	closed	home	t011011_j05	UNSAT	480.6	home	results_first_pass.txt
+t011011_j06	closed	home	t011011_j06	UNSAT	1047.1	home	results_first_pass.txt
+t011011_j07	closed	home	t011011_j07	UNSAT	1417.3	home	results_first_pass.txt
+t011011_j08	closed	home	t011011_j08	UNSAT	2081.7	home	results_first_pass.txt
+t011011_j09	closed	home	t011011_j09	UNSAT	5516.4	home	results_first_pass.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_36-38	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_40-42	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_44-46	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_48-50	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_52-54	UNSAT	252.2	kissat	pkg2/results.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_56-58	UNSAT	892.6	kissat	pkg2/results.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_60-62	UNSAT	1292.5	kissat	pkg2/results.txt
+t011011_j10	closed	lab	t011011_j10_w2-3_64-66	UNSAT	281.0	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_36-38	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_40-42	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_44-46	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_48-50	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_52-54	UNSAT	902.5	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_56-58	UNSAT	4512.7	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_60-62	UNSAT	1367.9	kissat	pkg2/results.txt
+t011011_j11	closed	lab	t011011_j11_w2-3_64-66	UNSAT	401.2	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_36-38	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_40-42	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_44-46	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_48-50	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_52-54	UNSAT	2044.2	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_56-58	UNSAT	12752.4	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_60-62	UNSAT	2068.3	kissat	pkg2/results.txt
+t011011_j12	closed	lab	t011011_j12_w2-3_64-66	UNSAT	371.2	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_36-38	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_40-42	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_44-46	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_48-50	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_52-54	UNSAT	4702.8	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_56-58	UNSAT	20492.8	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_60-62	UNSAT	3499.1	kissat	pkg2/results.txt
+t011011_j13	closed	lab	t011011_j13_w2-3_64-66	UNSAT	511.3	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_36-38	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_40-42	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_44-46	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_48-50	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_52-54	UNSAT	20974.7	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_56-58	UNSAT	21932.2	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_60-62	UNSAT	3017.8	kissat	pkg2/results.txt
+t011011_j14	closed	lab	t011011_j14_w2-3_64-66	UNSAT	381.2	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_36-38	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_40-42	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_44-46	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_48-50	UNSAT	11.0	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_52-54	UNSAT	13484.9	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_56-58	UNSAT	2092.2	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_60-62	UNSAT	301.2	kissat	pkg2/results.txt
+t011011_j15	closed	lab	t011011_j15_w2-3_64-66	UNSAT	91.1	kissat	pkg2/results.txt
+t011101_j00	closed	home	t011101_j00	UNSAT	17.1	home	results_first_pass.txt
+t011101_j01	closed	home	t011101_j01	UNSAT	108.4	home	results_first_pass.txt
+t011101_j02	closed	home	t011101_j02	UNSAT	2822.5	home	results_first_pass.txt
+t011101_j03	closed	home	t011101_j03	UNSAT	home-lab2	home	results_first_pass.txt
+t011101_j04	closed	home	t011101_j04	UNSAT	home-lab2	home	results_first_pass.txt
+t011101_j05	closed	home	t011101_j05	UNSAT	home-lab2	home	results_first_pass.txt
+t011101_j06	closed	home	t011101_j06	UNSAT	home-lab3	home	results_first_pass.txt
+t011101_j07	closed	home	t011101_j07	UNSAT	home-lab3	home	results_first_pass.txt
+t011101_j08	closed	lab	t011101_j08	UNSAT	6311.4	kissat	pkg/results.txt
+t011101_j09	closed	lab	t011101_j09_w2-4_48-52	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j09	closed	lab	t011101_j09_w2-4_54-60	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j09	closed	lab	t011101_j09_w2-4_62-72	UNSAT	1061.7	kissat	pkg/results.txt
+t011101_j09	closed	lab	t011101_j09_w2-4_74-90	UNSAT	12251.1	kissat	pkg/results.txt
+t011101_j10	closed	lab	t011101_j10_w2-4_48-52	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j10	closed	lab	t011101_j10_w2-4_54-60	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j10	closed	lab	t011101_j10_w2-4_62-72	UNSAT	2052.3	kissat	pkg/results.txt
+t011101_j10	closed	lab	t011101_j10_w2-4_74-90	UNSAT	26274.0	kissat	pkg/results.txt
+t011101_j11	closed	lab	t011101_j11_w2-4_48-52	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j11	closed	lab	t011101_j11_w2-4_54-60	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j11	closed	lab	t011101_j11_w2-4_62-72	UNSAT	5219.7	kissat	pkg/results.txt
+t011101_j11	closed	lab	t011101_j11_w2-4_74-90	UNSAT	50326.0	kissat	pkg/results.txt
+t011101_j12	closed	lab	t011101_j12_w2-4_48-52	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j12	closed	lab	t011101_j12_w2-4_54-60	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j12	closed	lab	t011101_j12_w2-4_62-72	UNSAT	8017.7	kissat	pkg/results.txt
+t011101_j12	closed	lab	t011101_j12_w2-4_74-90	UNSAT	114490.5	kissat	pkg/results.txt
+t011101_j13	closed	lab	t011101_j13_w2-4_48-52	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j13	closed	lab	t011101_j13_w2-4_54-60	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j13	closed	lab	t011101_j13_w2-4_62-72	UNSAT	9804.8	kissat	pkg/results.txt
+t011101_j13	closed	lab	t011101_j13_w2-4_74-90	UNSAT	212282.9	kissat	pkg/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_48-52	UNSAT	12.0	kissat	pkg/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_54-60	UNSAT	11.0	kissat	pkg/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_62-72	UNSAT	22479.9	kissat	pkg/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_74-74 > red_t011101_j14_w2-4_74-74	UNSAT	61729.3	kissat	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_76-76 > red_t011101_j14_w2-4_76-76	UNSAT	88995.3	kissat	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_78-78 > red_t011101_j14_w2-4_78-78	UNSAT	39853.1	kissat	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_80-80 > red_t011101_j14_w2-4_80-80	UNSAT	14160.2	home-lab4	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_82-82 > red_t011101_j14_w2-4_82-82	UNSAT	9479.8	home-lab4	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_84-84 > red_t011101_j14_w2-4_84-84	UNSAT	4506.4	home-lab4	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_86-86 > red_t011101_j14_w2-4_86-86	UNSAT	2677.1	home-lab4	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_88-88 > red_t011101_j14_w2-4_88-88	UNSAT	1459.5	home-lab4	pkg3/results.txt
+t011101_j14	closed	lab	t011101_j14_w2-4_74-90 > t011101_j14_w2-4_90-90 > red_t011101_j14_w2-4_90-90	UNSAT	849.1	home-lab4	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_48-52	UNSAT	28.1	kissat	pkg/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_54-60	UNSAT	27.1	kissat	pkg/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_62-72	UNSAT	24227.1	kissat	pkg/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_74-74	UNSAT	102613.9	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_76-76	UNSAT	158398.4	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_78-78	UNSAT	50218.8	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_80-80	UNSAT	15045.7	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_82-82	UNSAT	4809.1	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_84-84	UNSAT	1963.1	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_86-86	UNSAT	1022.1	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_88-88	UNSAT	503.5	kissat	pkg3/results.txt
+t011101_j15	closed	lab	t011101_j15_w2-4_74-90 > t011101_j15_w2-4_90-90	UNSAT	273.3	kissat	pkg3/results.txt
+t011110_j00	closed	home	t011110_j00	UNSAT	home-lab2	home	results_first_pass.txt
+t011110_j01	closed	home	t011110_j01	UNSAT	4083.6	home	results_first_pass.txt
+t011110_j02	closed	home	t011110_j02	UNSAT	1820.1	home	results_first_pass.txt
+t011110_j03	closed	home	t011110_j03	UNSAT	home-lab2	home	results_first_pass.txt
+t011110_j04	closed	home	t011110_j04	UNSAT	9142.1	home	results_first_pass.txt
+t011110_j05	closed	home	t011110_j05	UNSAT	home-lab2	home	results_first_pass.txt
+t011110_j06	closed	home	t011110_j06	UNSAT	home-lab3	home	results_first_pass.txt
+t011110_j07	closed	home	t011110_j07	UNSAT	home-lab3	home	results_first_pass.txt
+t011110_j08	closed	lab	t011110_j08	UNSAT	1560.5	kissat	pkg/results.txt
+t011110_j09	closed	lab	t011110_j09_w2-4_48-52	UNSAT	31.0	kissat	pkg/results.txt
+t011110_j09	closed	lab	t011110_j09_w2-4_54-60	UNSAT	131.1	kissat	pkg/results.txt
+t011110_j09	closed	lab	t011110_j09_w2-4_62-72	UNSAT	3054.0	kissat	pkg/results.txt
+t011110_j09	closed	lab	t011110_j09_w2-4_74-90	UNSAT	352.3	kissat	pkg/results.txt
+t011110_j10	closed	lab	t011110_j10_w2-4_48-52	UNSAT	31.0	kissat	pkg/results.txt
+t011110_j10	closed	lab	t011110_j10_w2-4_54-60	UNSAT	221.1	kissat	pkg/results.txt
+t011110_j10	closed	lab	t011110_j10_w2-4_62-72	UNSAT	5738.7	kissat	pkg/results.txt
+t011110_j10	closed	lab	t011110_j10_w2-4_74-90	UNSAT	851.5	kissat	pkg/results.txt
+t011110_j11	closed	lab	t011110_j11_w2-4_48-52	UNSAT	71.1	kissat	pkg/results.txt
+t011110_j11	closed	lab	t011110_j11_w2-4_54-60	UNSAT	681.5	kissat	pkg/results.txt
+t011110_j11	closed	lab	t011110_j11_w2-4_62-72	UNSAT	37464.6	kissat	pkg/results.txt
+t011110_j11	closed	lab	t011110_j11_w2-4_74-90	UNSAT	3297.4	kissat	pkg/results.txt
+t011110_j12	closed	lab	t011110_j12_w2-4_48-52	UNSAT	121.1	kissat	pkg/results.txt
+t011110_j12	closed	lab	t011110_j12_w2-4_54-60	UNSAT	1032.7	kissat	pkg/results.txt
+t011110_j12	closed	lab	t011110_j12_w2-4_62-72	UNSAT	110690.9	kissat	pkg/results.txt
+t011110_j12	closed	lab	t011110_j12_w2-4_74-90	UNSAT	3887.7	kissat	pkg/results.txt
+t011110_j13	closed	lab	t011110_j13_w2-4_48-52	UNSAT	181.1	kissat	pkg/results.txt
+t011110_j13	closed	lab	t011110_j13_w2-4_54-60	UNSAT	1693.1	kissat	pkg/results.txt
+t011110_j13	closed	lab	t011110_j13_w2-4_62-72	UNSAT	235869.1	kissat	pkg/results.txt
+t011110_j13	closed	lab	t011110_j13_w2-4_74-90	UNSAT	2706.8	kissat	pkg/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_48-52	UNSAT	368.3	kissat	pkg/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_54-60	UNSAT	3201.2	kissat	pkg/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_62-72 > t011110_j14_w2-4_62-62	UNSAT	6835.0	kissat	pkg3/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_62-72 > t011110_j14_w2-4_64-64	UNSAT	15044.1	kissat	pkg3/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_62-72 > t011110_j14_w2-4_66-66	UNSAT	61414.8	kissat	pkg3/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_62-72 > t011110_j14_w2-4_68-68	UNSAT	357357.8	kissat	pkg3/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_62-72 > t011110_j14_w2-4_70-70	UNSAT	522526.7	kissat	pkg3/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_62-72 > t011110_j14_w2-4_72-72	UNSAT	442510.7	kissat	pkg3/results.txt
+t011110_j14	closed	lab	t011110_j14_w2-4_74-90	UNSAT	9785.9	kissat	pkg/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_48-52	UNSAT	232.3	kissat	pkg/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_54-60	UNSAT	3519.6	kissat	pkg/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_62-72 > t011110_j15_w2-4_62-62	UNSAT	8167.8	kissat	pkg3/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_62-72 > t011110_j15_w2-4_64-64	UNSAT	29560.3	kissat	pkg3/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_62-72 > t011110_j15_w2-4_66-66	UNSAT	45951.7	kissat	pkg3/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_62-72 > t011110_j15_w2-4_68-68	UNSAT	241909.0	kissat	pkg3/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_62-72 > t011110_j15_w2-4_70-70	UNSAT	488599.2	kissat	pkg3/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_62-72 > t011110_j15_w2-4_72-72	UNSAT	623289.6	kissat	pkg3/results.txt
+t011110_j15	closed	lab	t011110_j15_w2-4_74-90	UNSAT	8119.8	kissat	pkg/results.txt
+t011111_j00	closed	home	t011111_j00	UNSAT	2112.9	home	results_first_pass.txt
+t011111_j01	closed	home	t011111_j01	UNSAT	881.6	home	results_first_pass.txt
+t011111_j02	closed	home	t011111_j02	UNSAT	5999.8	home	results_first_pass.txt
+t011111_j03	closed	home	t011111_j03	UNSAT	10211.3	home	results_first_pass.txt
+t011111_j04	closed	home	t011111_j04	UNSAT	home-lab2	home	results_first_pass.txt
+t011111_j05	closed	home	t011111_j05	UNSAT	home-lab2	home	results_first_pass.txt
+t011111_j06	closed	home	t011111_j06	UNSAT	home-lab3	home	results_first_pass.txt
+t011111_j07	closed	home	t011111_j07	UNSAT	home-lab3	home	results_first_pass.txt
+t011111_j08	closed	lab	t011111_j08	UNSAT	3699.4	kissat	pkg/results.txt
+t011111_j09	closed	lab	t011111_j09_w2-4_48-52 > red_t011111_j09_w2-4_48-52	UNSAT	31.0	kissat	pkg3/results.txt
+t011111_j09	closed	lab	t011111_j09_w2-4_54-58 > red_t011111_j09_w2-4_54-58	UNSAT	73.1	kissat	pkg3/results.txt
+t011111_j09	closed	lab	t011111_j09_w2-4_60-66 > red_t011111_j09_w2-4_60-66	UNSAT	863.0	kissat	pkg3/results.txt
+t011111_j09	closed	lab	t011111_j09_w2-4_68-78 > red_t011111_j09_w2-4_68-78	UNSAT	3835.2	kissat	pkg3/results.txt
+t011111_j10	closed	lab	t011111_j10_w2-4_48-52	UNSAT	31.0	kissat	pkg/results.txt
+t011111_j10	closed	lab	t011111_j10_w2-4_54-58	UNSAT	111.1	kissat	pkg/results.txt
+t011111_j10	closed	lab	t011111_j10_w2-4_60-66	UNSAT	1573.0	kissat	pkg/results.txt
+t011111_j10	closed	lab	t011111_j10_w2-4_68-78	UNSAT	7093.8	kissat	pkg/results.txt
+t011111_j11	closed	lab	t011111_j11_w2-4_48-52	UNSAT	71.1	kissat	pkg/results.txt
+t011111_j11	closed	lab	t011111_j11_w2-4_54-58	UNSAT	311.2	kissat	pkg/results.txt
+t011111_j11	closed	lab	t011111_j11_w2-4_60-66	UNSAT	6019.2	kissat	pkg/results.txt
+t011111_j11	closed	lab	t011111_j11_w2-4_68-78	UNSAT	13783.4	kissat	pkg/results.txt
+t011111_j12	closed	lab	t011111_j12_w2-4_48-52	UNSAT	131.1	kissat	pkg/results.txt
+t011111_j12	closed	lab	t011111_j12_w2-4_54-58	UNSAT	691.5	kissat	pkg/results.txt
+t011111_j12	closed	lab	t011111_j12_w2-4_60-66	UNSAT	10584.6	kissat	pkg/results.txt
+t011111_j12	closed	lab	t011111_j12_w2-4_68-78	UNSAT	22465.8	kissat	pkg/results.txt
+t011111_j13	closed	lab	t011111_j13_w2-4_48-52	UNSAT	221.1	kissat	pkg/results.txt
+t011111_j13	closed	lab	t011111_j13_w2-4_54-58	UNSAT	882.6	kissat	pkg/results.txt
+t011111_j13	closed	lab	t011111_j13_w2-4_60-66	UNSAT	24687.4	kissat	pkg/results.txt
+t011111_j13	closed	lab	t011111_j13_w2-4_68-78	UNSAT	28579.2	kissat	pkg/results.txt
+t011111_j14	closed	lab	t011111_j14_w2-4_48-52	UNSAT	275.2	kissat	pkg/results.txt
+t011111_j14	closed	lab	t011111_j14_w2-4_54-58	UNSAT	1524.1	kissat	pkg/results.txt
+t011111_j14	closed	lab	t011111_j14_w2-4_60-66	UNSAT	95008.4	kissat	pkg/results.txt
+t011111_j14	closed	lab	t011111_j14_w2-4_68-78	UNSAT	85601.3	kissat	pkg/results.txt
+t011111_j15	closed	lab	t011111_j15_w2-4_48-52	UNSAT	217.2	kissat	pkg/results.txt
+t011111_j15	closed	lab	t011111_j15_w2-4_54-58	UNSAT	1156.9	kissat	pkg/results.txt
+t011111_j15	closed	lab	t011111_j15_w2-4_60-66	UNSAT	75151.5	kissat	pkg/results.txt
+t011111_j15	closed	lab	t011111_j15_w2-4_68-78	UNSAT	109853.2	kissat	pkg/results.txt
+t101011_j00	closed	home	t101011_j00	UNSAT	14.0	home	results_first_pass.txt
+t101011_j01	closed	home	t101011_j01	UNSAT	12.1	home	results_first_pass.txt
+t101011_j02	closed	home	t101011_j02	UNSAT	11.1	home	results_first_pass.txt
+t101011_j03	closed	home	t101011_j03	UNSAT	11.1	home	results_first_pass.txt
+t101011_j04	closed	home	t101011_j04	UNSAT	11.0	home	results_first_pass.txt
+t101011_j05	closed	home	t101011_j05	UNSAT	11.1	home	results_first_pass.txt
+t101011_j06	closed	home	t101011_j06	UNSAT	12.1	home	results_first_pass.txt
+t101011_j07	closed	home	t101011_j07	UNSAT	11.1	home	results_first_pass.txt
+t101011_j08	closed	home	t101011_j08	UNSAT	12.0	home	results_first_pass.txt
+t101011_j09	closed	home	t101011_j09	UNSAT	11.0	home	results_first_pass.txt
+t101011_j10	closed	home	t101011_j10	UNSAT	12.1	home	results_first_pass.txt
+t101011_j11	closed	home	t101011_j11	UNSAT	11.1	home	results_first_pass.txt
+t101011_j12	closed	home	t101011_j12	UNSAT	13.1	home	results_first_pass.txt
+t101011_j13	closed	home	t101011_j13	UNSAT	12.1	home	results_first_pass.txt
+t101011_j14	closed	home	t101011_j14	UNSAT	11.1	home	results_first_pass.txt
+t101011_j15	closed	home	t101011_j15	UNSAT	14.1	home	results_first_pass.txt
+t101101_j00	closed	home	t101101_j00	UNSAT	13.0	home	results_first_pass.txt
+t101101_j01	closed	home	t101101_j01	UNSAT	11.1	home	results_first_pass.txt
+t101101_j02	closed	home	t101101_j02	UNSAT	11.0	home	results_first_pass.txt
+t101101_j03	closed	home	t101101_j03	UNSAT	10.9	home	results_first_pass.txt
+t101101_j04	closed	home	t101101_j04	UNSAT	11.1	home	results_first_pass.txt
+t101101_j05	closed	home	t101101_j05	UNSAT	11.1	home	results_first_pass.txt
+t101101_j06	closed	home	t101101_j06	UNSAT	20.3	home	results_first_pass.txt
+t101101_j07	closed	home	t101101_j07	UNSAT	19.3	home	results_first_pass.txt
+t101101_j08	closed	home	t101101_j08	UNSAT	44.6	home	results_first_pass.txt
+t101101_j09	closed	home	t101101_j09	UNSAT	56.8	home	results_first_pass.txt
+t101101_j10	closed	home	t101101_j10	UNSAT	140.9	home	results_first_pass.txt
+t101101_j11	closed	home	t101101_j11	UNSAT	983.2	home	results_first_pass.txt
+t101101_j12	closed	home	t101101_j12	UNSAT	2250.9	home	results_first_pass.txt
+t101101_j13	closed	home	t101101_j13	UNSAT	7370.1	home	results_first_pass.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_36-40	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_42-46	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_48-52	UNSAT	862.5	kissat	pkg2/results.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_54-58	UNSAT	632.4	kissat	pkg2/results.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_60-64	UNSAT	259.2	kissat	pkg2/results.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_66-70	UNSAT	31.0	kissat	pkg2/results.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_72-74	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j14	closed	lab	t101101_j14_w3-4_76-78	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_36-40	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_42-46	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_48-52	UNSAT	1451.8	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_54-58	UNSAT	876.5	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_60-64	UNSAT	101.1	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_66-70	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_72-74	UNSAT	11.0	kissat	pkg2/results.txt
+t101101_j15	closed	lab	t101101_j15_w3-4_76-78	UNSAT	11.0	kissat	pkg2/results.txt
+t101111_j00	closed	home	t101111_j00	UNSAT	1624.8	home	results_first_pass.txt
+t101111_j01	closed	home	t101111_j01	UNSAT	102.9	home	results_first_pass.txt
+t101111_j02	closed	home	t101111_j02	UNSAT	130.8	home	results_first_pass.txt
+t101111_j03	closed	home	t101111_j03	UNSAT	150.9	home	results_first_pass.txt
+t101111_j04	closed	home	t101111_j04	UNSAT	180.9	home	results_first_pass.txt
+t101111_j05	closed	home	t101111_j05	UNSAT	292.5	home	results_first_pass.txt
+t101111_j06	closed	home	t101111_j06	UNSAT	288.4	home	results_first_pass.txt
+t101111_j07	closed	home	t101111_j07	UNSAT	266.1	home	results_first_pass.txt
+t101111_j08	closed	home	t101111_j08	UNSAT	143.1	home	results_first_pass.txt
+t101111_j09	closed	home	t101111_j09	UNSAT	377.0	home	results_first_pass.txt
+t101111_j10	closed	home	t101111_j10	UNSAT	599.7	home	results_first_pass.txt
+t101111_j11	closed	home	t101111_j11	UNSAT	1473.4	home	results_first_pass.txt
+t101111_j12	closed	home	t101111_j12	UNSAT	2004.2	home	results_first_pass.txt
+t101111_j13	closed	home	t101111_j13	UNSAT	3960.1	home	results_first_pass.txt
+t101111_j14	closed	home	t101111_j14	UNSAT	6910.3	home	results_first_pass.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_48-50	UNSAT	4005.4	kissat	pkg2/results.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_52-54	UNSAT	761.4	kissat	pkg2/results.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_56-58	UNSAT	131.1	kissat	pkg2/results.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_60-62	UNSAT	41.0	kissat	pkg2/results.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_64-66	UNSAT	11.0	kissat	pkg2/results.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_68-70	UNSAT	11.0	kissat	pkg2/results.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_72-74	UNSAT	11.0	kissat	pkg2/results.txt
+t101111_j15	closed	lab	t101111_j15_w4-6_76-78	UNSAT	11.0	kissat	pkg2/results.txt
+t110111_j00	closed	home	t110111_j00	UNSAT	428.4	home	results_first_pass.txt
+t110111_j01	closed	home	t110111_j01	UNSAT	31.0	home	results_first_pass.txt
+t110111_j02	closed	home	t110111_j02	UNSAT	11.1	home	results_first_pass.txt
+t110111_j03	closed	home	t110111_j03	UNSAT	20.9	home	results_first_pass.txt
+t110111_j04	closed	home	t110111_j04	UNSAT	90.9	home	results_first_pass.txt
+t110111_j05	closed	home	t110111_j05	UNSAT	322.6	home	results_first_pass.txt
+t110111_j06	closed	home	t110111_j06	UNSAT	605.2	home	results_first_pass.txt
+t110111_j07	closed	home	t110111_j07	UNSAT	182.3	home	results_first_pass.txt
+t110111_j08	closed	home	t110111_j08	UNSAT	197.8	home	results_first_pass.txt
+t110111_j09	closed	home	t110111_j09	UNSAT	602.8	home	results_first_pass.txt
+t110111_j10	closed	home	t110111_j10	UNSAT	538.4	home	results_first_pass.txt
+t110111_j11	closed	home	t110111_j11	UNSAT	2729.4	home	results_first_pass.txt
+t110111_j12	closed	home	t110111_j12	UNSAT	3390.8	home	results_first_pass.txt
+t110111_j13	closed	home	t110111_j13	UNSAT	5809.3	home	results_first_pass.txt
+t110111_j14	closed	home	t110111_j14	UNSAT	5979.0	home	results_first_pass.txt
+t110111_j15	closed	home	t110111_j15	UNSAT	1510.8	home	results_first_pass.txt
+t111111_j00	closed	home	t111111_j00	UNSAT	21712	home	results_first_pass.txt
+t111111_j01	closed	home	t111111_j01	UNSAT	5511.6	home	results_first_pass.txt
+t111111_j02	closed	home	t111111_j02	UNSAT	2121.3	home	results_first_pass.txt
+t111111_j03	closed	home	t111111_j03	UNSAT	4787.6	home	results_first_pass.txt
+t111111_j04	closed	home	t111111_j04	UNSAT	6961.2	home	results_first_pass.txt
+t111111_j05	closed	home	t111111_j05	UNSAT	home-lab2	home	results_first_pass.txt
+t111111_j06	closed	home	t111111_j06	UNSAT	home-lab3	home	results_first_pass.txt
+t111111_j07	closed	home	t111111_j07	UNSAT	home-lab3	home	results_first_pass.txt
+t111111_j08	closed	lab	t111111_j08	UNSAT	241.1	kissat	pkg/results.txt
+t111111_j09	closed	lab	t111111_j09_w1-3_48-48 > red_t111111_j09_w1-3_48-48	UNSAT	281.1	kissat	pkg3/results.txt
+t111111_j09	closed	lab	t111111_j09_w1-3_50-50 > red_t111111_j09_w1-3_50-50	UNSAT	532.6	kissat	pkg3/results.txt
+t111111_j09	closed	lab	t111111_j09_w1-3_52-52 > red_t111111_j09_w1-3_52-52	UNSAT	1464.5	kissat	pkg3/results.txt
+t111111_j09	closed	lab	t111111_j09_w1-3_54-54 > red_t111111_j09_w1-3_54-54	UNSAT	1244.4	kissat	pkg3/results.txt
+t111111_j10	closed	lab	t111111_j10_w1-3_48-48	UNSAT	131.1	kissat	pkg/results.txt
+t111111_j10	closed	lab	t111111_j10_w1-3_50-50	UNSAT	281.2	kissat	pkg/results.txt
+t111111_j10	closed	lab	t111111_j10_w1-3_52-52	UNSAT	581.4	kissat	pkg/results.txt
+t111111_j10	closed	lab	t111111_j10_w1-3_54-54	UNSAT	1101.7	kissat	pkg/results.txt
+t111111_j11	closed	lab	t111111_j11_w1-3_48-48	UNSAT	71.1	kissat	pkg/results.txt
+t111111_j11	closed	lab	t111111_j11_w1-3_50-50	UNSAT	211.1	kissat	pkg/results.txt
+t111111_j11	closed	lab	t111111_j11_w1-3_52-52	UNSAT	611.4	kissat	pkg/results.txt
+t111111_j11	closed	lab	t111111_j11_w1-3_54-54	UNSAT	511.4	kissat	pkg/results.txt
+t111111_j12	closed	lab	t111111_j12_w1-3_48-48	UNSAT	101.1	kissat	pkg/results.txt
+t111111_j12	closed	lab	t111111_j12_w1-3_50-50	UNSAT	141.1	kissat	pkg/results.txt
+t111111_j12	closed	lab	t111111_j12_w1-3_52-52	UNSAT	481.4	kissat	pkg/results.txt
+t111111_j12	closed	lab	t111111_j12_w1-3_54-54	UNSAT	634.5	kissat	pkg/results.txt
+t111111_j13	closed	lab	t111111_j13_w1-3_48-48	UNSAT	91.1	kissat	pkg/results.txt
+t111111_j13	closed	lab	t111111_j13_w1-3_50-50	UNSAT	191.1	kissat	pkg/results.txt
+t111111_j13	closed	lab	t111111_j13_w1-3_52-52	UNSAT	451.3	kissat	pkg/results.txt
+t111111_j13	closed	lab	t111111_j13_w1-3_54-54	UNSAT	411.3	kissat	pkg/results.txt
+t111111_j14	closed	lab	t111111_j14_w1-3_48-48	UNSAT	132.1	kissat	pkg/results.txt
+t111111_j14	closed	lab	t111111_j14_w1-3_50-50	UNSAT	252.2	kissat	pkg/results.txt
+t111111_j14	closed	lab	t111111_j14_w1-3_52-52	UNSAT	452.3	kissat	pkg/results.txt
+t111111_j14	closed	lab	t111111_j14_w1-3_54-54	UNSAT	525.4	kissat	pkg/results.txt
+t111111_j15	closed	lab	t111111_j15_w1-3_48-48	UNSAT	60.1	kissat	pkg/results.txt
+t111111_j15	closed	lab	t111111_j15_w1-3_50-50	UNSAT	130.1	kissat	pkg/results.txt
+t111111_j15	closed	lab	t111111_j15_w1-3_52-52	UNSAT	363.3	kissat	pkg/results.txt
+t111111_j15	closed	lab	t111111_j15_w1-3_54-54	UNSAT	169.2	kissat	pkg/results.txt

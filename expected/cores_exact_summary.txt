@@ -1,0 +1,41 @@
+== out/exact_cores_gen_10_38.tsv
+   # rotations (10, 38), d = 0; exact over all 2^64 round keys; 5 masks
+   masks with a nonzero key-averaged correlation: 5; largest number of partial products: 14
+   14 active S-boxes: 5 masks; nonzero for all keys: 0; smallest key-averaged weight 24.12; smallest weight for a key 10.83
+   up to 14 active S-boxes: 5 masks; smallest key-averaged weight 24.12 (05a60e586677fe3f): nonzero for 1.98% of the keys, weights 10.83 .. 24.00, median 20.00
+   up to all active S-boxes: 5 masks; smallest key-averaged weight 24.12 (05a60e586677fe3f): nonzero for 1.98% of the keys, weights 10.83 .. 24.00, median 20.00
+== out/exact_cores_gen_3_14.tsv
+   # rotations (3, 14), d = 3; exact over all 2^64 round keys; 17 masks
+   masks with a nonzero key-averaged correlation: 17; largest number of partial products: 737
+   13 active S-boxes: 2 masks; nonzero for all keys: 0; smallest key-averaged weight 32.29; smallest weight for a key 22.83
+   14 active S-boxes: 15 masks; nonzero for all keys: 0; smallest key-averaged weight 31.16; smallest weight for a key 23.66
+   up to 14 active S-boxes: 17 masks; smallest key-averaged weight 31.16 (07f5267450ab57c7): nonzero for 30.76% of the keys, weights 23.66 .. 36.00, median 32.00
+   up to all active S-boxes: 17 masks; smallest key-averaged weight 31.16 (07f5267450ab57c7): nonzero for 30.76% of the keys, weights 23.66 .. 36.00, median 32.00
+== out/exact_cores_gen_5_19_full.tsv
+   # rotations (5, 19), d = 2; exact over all 2^64 round keys; 1946 masks
+   masks with a nonzero key-averaged correlation: 1946; largest number of partial products: 13207
+   12 active S-boxes: 2 masks; nonzero for all keys: 0; smallest key-averaged weight 32.00; smallest weight for a key 28.00
+   13 active S-boxes: 9 masks; nonzero for all keys: 0; smallest key-averaged weight 31.77; smallest weight for a key 27.36
+   14 active S-boxes: 132 masks; nonzero for all keys: 3; smallest key-averaged weight 29.06; smallest weight for a key 21.58
+   15 active S-boxes: 1803 masks; nonzero for all keys: 65; smallest key-averaged weight 29.96; smallest weight for a key 22.05
+   up to 14 active S-boxes: 143 masks; smallest key-averaged weight 29.06 (012cc5808eb23da6): nonzero for 48.67% of the keys, weights 21.58 .. 36.00, median 30.00
+   up to all active S-boxes: 1946 masks; smallest key-averaged weight 29.06 (012cc5808eb23da6): nonzero for 48.67% of the keys, weights 21.58 .. 36.00, median 30.00
+   nonzero for ALL keys: 68 masks; best by key-averaged weight: 0adbcadd0c2e813f (33.0000, weights 29.66..36.00); 02450b5c8219d428 (36.3030, weights 31.11..44.00); 05a976cbdc96082b (37.2996, weights 33.08..40.00); 0dbe8d45e4a5227c (37.5081, weights 33.22..42.00)
+   smallest largest-weight among them: 0adbcadd0c2e813f (max 36.00, avg 33.0000); 05a976cbdc96082b (max 40.00, avg 37.2996); 03e24fe4846ff932 (max 40.00, avg 39.0000); 0dbe8d45e4a5227c (max 42.00, avg 37.5081)
+== out/exact_cores_gen_7_45.tsv
+   # rotations (7, 45), d = 2; exact over all 2^64 round keys; 395 masks
+   masks with a nonzero key-averaged correlation: 395; largest number of partial products: 2269
+   12 active S-boxes: 7 masks; nonzero for all keys: 0; smallest key-averaged weight 29.86; smallest weight for a key 23.66
+   13 active S-boxes: 30 masks; nonzero for all keys: 2; smallest key-averaged weight 30.83; smallest weight for a key 26.83
+   14 active S-boxes: 358 masks; nonzero for all keys: 16; smallest key-averaged weight 30.41; smallest weight for a key 23.22
+   up to 14 active S-boxes: 395 masks; smallest key-averaged weight 29.86 (0021421028129402): nonzero for 42.19% of the keys, weights 23.66 .. 36.00, median 30.83
+   up to all active S-boxes: 395 masks; smallest key-averaged weight 29.86 (0021421028129402): nonzero for 42.19% of the keys, weights 23.66 .. 36.00, median 30.83
+   nonzero for ALL keys: 18 masks; best by key-averaged weight: 0002812040200204 (33.8301, weights 30.39..36.00); 04bde64da592aa3d (35.6077, weights 34.39..40.00); 0000020000480408 (37.0342, weights 34.49..44.00); 0120502128448948 (37.0342, weights 34.49..44.00)
+   smallest largest-weight among them: 0002812040200204 (max 36.00, avg 33.8301); 04bde64da592aa3d (max 40.00, avg 35.6077); 0840a40a14810894 (max 42.00, avg 38.8301); 0000020000480408 (max 44.00, avg 37.0342)
+== out/exact_cores_gen_9_20.tsv
+   # rotations (9, 20), d = 3; exact over all 2^64 round keys; 29 masks
+   masks with a nonzero key-averaged correlation: 29; largest number of partial products: 705
+   13 active S-boxes: 4 masks; nonzero for all keys: 0; smallest key-averaged weight 27.06; smallest weight for a key 19.66
+   14 active S-boxes: 25 masks; nonzero for all keys: 0; smallest key-averaged weight 27.79; smallest weight for a key 21.66
+   up to 14 active S-boxes: 29 masks; smallest key-averaged weight 27.06 (0291120a50528155): nonzero for 47.85% of the keys, weights 19.66 .. 34.00, median 28.83
+   up to all active S-boxes: 29 masks; smallest key-averaged weight 27.06 (0291120a50528155): nonzero for 47.85% of the keys, weights 19.66 .. 34.00, median 28.83

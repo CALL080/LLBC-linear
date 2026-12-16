@@ -1,0 +1,5 @@
+tag	R	key classes	predicted corr
+r5_best_best	5	best+best	8.583069e-06
+r5_best_zero	5	best+zero	-0.000000e+00
+r5_best_best2	5	best+best	-8.583069e-06
+r5_rand_rand	5	rand+rand	0.000000e+00

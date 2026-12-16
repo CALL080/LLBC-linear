@@ -1,0 +1,8 @@
+tag	R	key classes	predicted corr	log2 corr^2
+c1_r3	3	best	7.031250e-02	-7.66
+c1_r5	5	best+best	4.943848e-03	-15.32
+c1_r7	7	best+best+best	-3.476143e-04	-22.98
+c1_r7b	7	best+best+best	-3.476143e-04	-22.98
+c1_r7_any	7	best+any+best	2.896786e-05	-30.15
+c1_r7_zero	7	best+zero+best	0.000000e+00	-inf
+c1_r9	9	best+best+best+best	2.444163e-05	-30.64

@@ -1,0 +1,2 @@
+tag	R	cores	log2N	log2 used data (expected)	guessed groups x	guessed groups y	true idx	predicted |corr|	signal/noise
+kr5	5	1	37	17	0,1,4	8,10,12,14	3727be0	5.273438e-02	19.1

@@ -1,0 +1,8 @@
+# rotations (10, 38), d = 0; weights are -log2 of the squared correlation; 200 random keys per mask
+g	active S2 cells	active S1 cells	key-averaged weight (exact)	keys with nonzero correlation (of the sample)	best weight found
+05a60e586677fe3f	7	7	24.12	4	10.83
+06f8eedd56150fae	7	7	30.61	1	18.83
+07acbb9957150afb	7	7	inf	0	inf
+0a590da499bbfd3f	7	7	31.83	0	inf
+09f4ddeea92a0f5d	7	7	27.44	2	12.83
+05f70b5c7766ab2a	7	7	26.44	2	14.83

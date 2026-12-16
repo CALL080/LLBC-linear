@@ -1,0 +1,8 @@
+tag	R	key classes	predicted corr
+r3_best	3	best	2.929688e-03
+r3_best2	3	best	2.929688e-03
+r3_weak	3	weak	6.103516e-05
+r3_zero	3	zero	0.000000e+00
+r3_rand1	3	rand	0.000000e+00
+r3_rand2	3	rand	0.000000e+00
+r3_otheralpha	3	best	0.000000e+00

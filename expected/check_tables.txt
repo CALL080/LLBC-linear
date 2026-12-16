@@ -1,0 +1,27 @@
+[PASS] Table "corr": N, predicted and measured correlation for 3, 5, 7, 9 rounds   [-5.271392e-02 (pred. -5.273438e-02), 2.786001e-03 (pred. 2.780914e-03), -1.507693e-04 (pred. -1.466498e-04), -8.209377e-06 (pred. -7.733484e-06)]
+[PASS] Sec. V-C: one core key with predicted correlation zero: measured 2.2e-6 with noise 3.8e-6 (N = 2^36)   [2.179106e-06]
+[PASS] Sec. V-C: 5 rounds, 20 key sets, 2^36 texts: measured / predicted has mean 0.9996 and standard deviation 0.0017 (noise alone 0.0014); signs agree   [20 runs, mean 0.9996, sd 0.0017, noise 0.0014]
+[PASS] Sec. V-C: 7 rounds, 10 key sets, 2^36 texts: measured / predicted has mean 0.99 and standard deviation 0.031 (noise alone 0.026); signs agree   [10 runs, mean 0.9901, sd 0.0306, noise 0.0260]
+[PASS] Sec. VI: 57 random keys, 3 rounds, 2^36 texts (54 with alpha_1, 3 with 0000810214221204): every measurement within 2.4 N^-1/2 of the prediction   [largest deviation 2.38 sigma]
+[PASS] Sec. VI: five rounds (two cores), 2^46 texts, predicted |c| = 3.187e-7 = 2.67 N^-1/2: 1 of 4 runs finished, every one within 3 N^-1/2 of the prediction   [-3.207275e-07 (ratio 1.006, -0.02 sigma)]
+[PASS] Table "krexp": 4 rounds, 2^22 texts: predicted 5.273e-02, statistics 5.271e-02 and 5.215e-02, rank 1 and 1 without ties, true index as predicted   [-5.271440e-02, 5.214887e-02]
+[PASS] Sec. VII-E: 4 rounds: the second-ranked guesses differ from the correct one in a single key cell   [92e4e vs 9204e, 229c9 vs 22929]
+[PASS] Table "krexp": 6 rounds, 2^26 texts: predicted 2.781e-03, statistics 2.771e-03 and 2.801e-03, rank 1 and 1 without ties, true index as predicted   [2.770543e-03, -2.800524e-03]
+[PASS] Sec. VII-E: 6 rounds: the second-ranked guesses differ from the correct one in a single key cell   [d3836 vs d3236, 6af1d vs 61f1d]
+[PASS] Table "krexp": 8 rounds, 2^34 texts: predicted 1.466e-04, statistics 1.449e-04 and 1.554e-04, rank 1 and 1 without ties, true index as predicted   [-1.448755e-04, 1.553950e-04]
+[PASS] Sec. VII-E: 8 rounds: the second-ranked guesses differ from the correct one in a single key cell   [278a8 vs 208a8, cbdab vs cbda2]
+[PASS] Table "krexp": 10 rounds, 2^40 texts: predicted 7.733e-06, statistics 7.139e-06 and 9.587e-06, rank 1 and 1 without ties, true index as predicted   [7.138910e-06, -9.587490e-06]
+[PASS] Sec. VII-E: 10 rounds: the second-ranked guesses differ from the correct one in a single key cell   [9200e vs 9204e, 22909 vs 22929]
+[PASS] Table "krexp": 8 rounds, 2^36 texts: predicted 6.518e-05, statistics 6.339e-05 and 5.923e-05, rank 1 and 1 without ties, true index as predicted   [6.339430e-05, -5.922896e-05]
+[PASS] Sec. VII-E: 8 rounds: the second-ranked guesses differ from the correct one in a single key cell   [78666 vs 78466, 2d596 vs 2d597]
+[PASS] Sec. VII-E: rows 1-4: the statistic of the correct key is within 24% of the prediction   [largest relative deviation 24.0%]
+[PASS] Sec. VII-E: two-sided attack on five rounds: 28-bit value, rank 1 without ties   [index 3727be0, statistic -5.118737e-02]
+[PASS] Table "rand", row 1: 128 random keys, 2^33 texts, mask 18c67bdec3d31bb9: rank 1 for 8 keys, exactly the 8 keys with fixed-key weight <= 28.83   [8 keys, weights ['24.00', '24.83', '26.00', '28.00', '28.83']]
+[PASS] Table "rand", row 1: three keys with weight 30.0 have ranks between 4,951 and 6,474; 117 keys have correlation zero, median rank 30,799 of 2^16   [[4951, 5607, 6474], 117 keys, median 30799]
+[PASS] Table "rand", row 2: 128 random keys, 2^34 texts, alpha_1: rank 1 for 26 keys; signal-to-noise >= 6: 21 of 23; correlation zero: 0 of 59   [26 keys; 21 of 23; 0 of 59]
+[PASS] Table "rand", row 3: 64 random keys, 2^38 texts, alpha_2: rank 1 for 14 keys; weight 29.66: 2 of 2; 32.83: 12 of 14; 36.00: 0 of 48   [[('29.66', 2, 2), ('32.83', 12, 14), ('36.00', 0, 48)]]
+[PASS] Table "rand", row 4: 8 random keys, 2^42 texts, alpha_2: rank 1 for all 8; weight 36.00: 6, 32.83: 1, 29.66: 1; signal-to-noise at least 8   [statistic / prediction: 1.11, 1.04, 1.02, 1.10, 1.00, 1.29, 1.19, 0.94]
+       Appendix A, measured (predicted): c1_r3: 7.030719e-02 (7.031250e-02), c1_r5: 4.943430e-03 (4.943848e-03), c1_r7: -3.496780e-04 (-3.476143e-04), c1_r9: 2.555217e-05 (2.444163e-05)
+       Appendix A, key recovery: krc_r4A: statistic 7.022340e-02, 0 larger, tie class 4, krc_r4B: statistic -6.960589e-02, 0 larger, tie class 1, krc_r6A: statistic -5.067319e-03, 0 larger, tie class 4, krc_r6B: statistic -4.941434e-03, 0 larger, tie class 1, krc_r8A: statistic -3.430308e-04, 0 larger, tie class 4, krc_r8B: statistic 3.532292e-04, 0 larger, tie class 1
+
+23 checks, 0 failed

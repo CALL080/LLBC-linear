@@ -1,0 +1,3384 @@
+% VARIABLES: declarations only; no state value is assigned here.
+m_input_000: BITVECTOR(128);
+m_input_000_b1: BITVECTOR(128);
+m_input_000_b2: BITVECTOR(128);
+m_slice_001: BITVECTOR(64);
+m_slice_001_b1: BITVECTOR(64);
+m_slice_001_b2: BITVECTOR(64);
+m_slice_002: BITVECTOR(64);
+m_xor_003: BITVECTOR(64);
+m_xor_003_b1: BITVECTOR(64);
+m_xor_003_b2: BITVECTOR(64);
+m_rotate_004: BITVECTOR(64);
+m_sbox_layer_005: BITVECTOR(64);
+w_sbox_layer_005_s0: BITVECTOR(16);
+w_sbox_layer_005_s1: BITVECTOR(16);
+w_sbox_layer_005_s2: BITVECTOR(16);
+w_sbox_layer_005_s3: BITVECTOR(16);
+w_sbox_layer_005_s4: BITVECTOR(16);
+w_sbox_layer_005_s5: BITVECTOR(16);
+w_sbox_layer_005_s6: BITVECTOR(16);
+w_sbox_layer_005_s7: BITVECTOR(16);
+w_sbox_layer_005_s8: BITVECTOR(16);
+w_sbox_layer_005_s9: BITVECTOR(16);
+w_sbox_layer_005_s10: BITVECTOR(16);
+w_sbox_layer_005_s11: BITVECTOR(16);
+w_sbox_layer_005_s12: BITVECTOR(16);
+w_sbox_layer_005_s13: BITVECTOR(16);
+w_sbox_layer_005_s14: BITVECTOR(16);
+w_sbox_layer_005_s15: BITVECTOR(16);
+m_rotate_006: BITVECTOR(64);
+m_sbox_layer_007: BITVECTOR(64);
+w_sbox_layer_007_s0: BITVECTOR(16);
+w_sbox_layer_007_s1: BITVECTOR(16);
+w_sbox_layer_007_s2: BITVECTOR(16);
+w_sbox_layer_007_s3: BITVECTOR(16);
+w_sbox_layer_007_s4: BITVECTOR(16);
+w_sbox_layer_007_s5: BITVECTOR(16);
+w_sbox_layer_007_s6: BITVECTOR(16);
+w_sbox_layer_007_s7: BITVECTOR(16);
+w_sbox_layer_007_s8: BITVECTOR(16);
+w_sbox_layer_007_s9: BITVECTOR(16);
+w_sbox_layer_007_s10: BITVECTOR(16);
+w_sbox_layer_007_s11: BITVECTOR(16);
+w_sbox_layer_007_s12: BITVECTOR(16);
+w_sbox_layer_007_s13: BITVECTOR(16);
+w_sbox_layer_007_s14: BITVECTOR(16);
+w_sbox_layer_007_s15: BITVECTOR(16);
+m_concat_008: BITVECTOR(128);
+m_concat_008_b1: BITVECTOR(128);
+m_concat_008_b2: BITVECTOR(128);
+m_slice_009: BITVECTOR(64);
+m_slice_010: BITVECTOR(64);
+m_slice_010_b1: BITVECTOR(64);
+m_slice_010_b2: BITVECTOR(64);
+m_xor_011: BITVECTOR(64);
+m_xor_011_b1: BITVECTOR(64);
+m_xor_011_b2: BITVECTOR(64);
+m_rotate_012: BITVECTOR(64);
+m_xor_013: BITVECTOR(64);
+m_xor_013_b1: BITVECTOR(64);
+m_xor_013_b2: BITVECTOR(64);
+m_rotate_014: BITVECTOR(64);
+m_xor_015: BITVECTOR(64);
+m_xor_015_b1: BITVECTOR(64);
+m_xor_015_b2: BITVECTOR(64);
+m_rotate_016: BITVECTOR(64);
+m_xor_017: BITVECTOR(64);
+m_xor_017_b1: BITVECTOR(64);
+m_xor_017_b2: BITVECTOR(64);
+m_rotate_018: BITVECTOR(64);
+m_xor_019: BITVECTOR(64);
+m_xor_020: BITVECTOR(64);
+m_xor_021: BITVECTOR(64);
+m_xor_022: BITVECTOR(64);
+m_concat_023: BITVECTOR(128);
+m_concat_023_b1: BITVECTOR(128);
+m_concat_023_b2: BITVECTOR(128);
+m_slice_024: BITVECTOR(64);
+m_slice_024_b1: BITVECTOR(64);
+m_slice_024_b2: BITVECTOR(64);
+m_slice_025: BITVECTOR(64);
+m_xor_026: BITVECTOR(64);
+m_xor_026_b1: BITVECTOR(64);
+m_xor_026_b2: BITVECTOR(64);
+m_rotate_027: BITVECTOR(64);
+m_sbox_layer_028: BITVECTOR(64);
+w_sbox_layer_028_s0: BITVECTOR(16);
+w_sbox_layer_028_s1: BITVECTOR(16);
+w_sbox_layer_028_s2: BITVECTOR(16);
+w_sbox_layer_028_s3: BITVECTOR(16);
+w_sbox_layer_028_s4: BITVECTOR(16);
+w_sbox_layer_028_s5: BITVECTOR(16);
+w_sbox_layer_028_s6: BITVECTOR(16);
+w_sbox_layer_028_s7: BITVECTOR(16);
+w_sbox_layer_028_s8: BITVECTOR(16);
+w_sbox_layer_028_s9: BITVECTOR(16);
+w_sbox_layer_028_s10: BITVECTOR(16);
+w_sbox_layer_028_s11: BITVECTOR(16);
+w_sbox_layer_028_s12: BITVECTOR(16);
+w_sbox_layer_028_s13: BITVECTOR(16);
+w_sbox_layer_028_s14: BITVECTOR(16);
+w_sbox_layer_028_s15: BITVECTOR(16);
+m_rotate_029: BITVECTOR(64);
+m_sbox_layer_030: BITVECTOR(64);
+w_sbox_layer_030_s0: BITVECTOR(16);
+w_sbox_layer_030_s1: BITVECTOR(16);
+w_sbox_layer_030_s2: BITVECTOR(16);
+w_sbox_layer_030_s3: BITVECTOR(16);
+w_sbox_layer_030_s4: BITVECTOR(16);
+w_sbox_layer_030_s5: BITVECTOR(16);
+w_sbox_layer_030_s6: BITVECTOR(16);
+w_sbox_layer_030_s7: BITVECTOR(16);
+w_sbox_layer_030_s8: BITVECTOR(16);
+w_sbox_layer_030_s9: BITVECTOR(16);
+w_sbox_layer_030_s10: BITVECTOR(16);
+w_sbox_layer_030_s11: BITVECTOR(16);
+w_sbox_layer_030_s12: BITVECTOR(16);
+w_sbox_layer_030_s13: BITVECTOR(16);
+w_sbox_layer_030_s14: BITVECTOR(16);
+w_sbox_layer_030_s15: BITVECTOR(16);
+m_concat_031: BITVECTOR(128);
+m_concat_031_b1: BITVECTOR(128);
+m_concat_031_b2: BITVECTOR(128);
+m_slice_032: BITVECTOR(64);
+m_slice_033: BITVECTOR(64);
+m_slice_033_b1: BITVECTOR(64);
+m_slice_033_b2: BITVECTOR(64);
+m_xor_034: BITVECTOR(64);
+m_xor_034_b1: BITVECTOR(64);
+m_xor_034_b2: BITVECTOR(64);
+m_rotate_035: BITVECTOR(64);
+m_xor_036: BITVECTOR(64);
+m_xor_036_b1: BITVECTOR(64);
+m_xor_036_b2: BITVECTOR(64);
+m_rotate_037: BITVECTOR(64);
+m_xor_038: BITVECTOR(64);
+m_xor_038_b1: BITVECTOR(64);
+m_xor_038_b2: BITVECTOR(64);
+m_rotate_039: BITVECTOR(64);
+m_xor_040: BITVECTOR(64);
+m_xor_040_b1: BITVECTOR(64);
+m_xor_040_b2: BITVECTOR(64);
+m_rotate_041: BITVECTOR(64);
+m_xor_042: BITVECTOR(64);
+m_xor_043: BITVECTOR(64);
+m_xor_044: BITVECTOR(64);
+m_xor_045: BITVECTOR(64);
+m_concat_046: BITVECTOR(128);
+m_concat_046_b1: BITVECTOR(128);
+m_concat_046_b2: BITVECTOR(128);
+m_slice_047: BITVECTOR(64);
+m_slice_047_b1: BITVECTOR(64);
+m_slice_047_b2: BITVECTOR(64);
+m_slice_048: BITVECTOR(64);
+m_xor_049: BITVECTOR(64);
+m_xor_049_b1: BITVECTOR(64);
+m_xor_049_b2: BITVECTOR(64);
+m_rotate_050: BITVECTOR(64);
+m_sbox_layer_051: BITVECTOR(64);
+w_sbox_layer_051_s0: BITVECTOR(16);
+w_sbox_layer_051_s1: BITVECTOR(16);
+w_sbox_layer_051_s2: BITVECTOR(16);
+w_sbox_layer_051_s3: BITVECTOR(16);
+w_sbox_layer_051_s4: BITVECTOR(16);
+w_sbox_layer_051_s5: BITVECTOR(16);
+w_sbox_layer_051_s6: BITVECTOR(16);
+w_sbox_layer_051_s7: BITVECTOR(16);
+w_sbox_layer_051_s8: BITVECTOR(16);
+w_sbox_layer_051_s9: BITVECTOR(16);
+w_sbox_layer_051_s10: BITVECTOR(16);
+w_sbox_layer_051_s11: BITVECTOR(16);
+w_sbox_layer_051_s12: BITVECTOR(16);
+w_sbox_layer_051_s13: BITVECTOR(16);
+w_sbox_layer_051_s14: BITVECTOR(16);
+w_sbox_layer_051_s15: BITVECTOR(16);
+m_rotate_052: BITVECTOR(64);
+m_sbox_layer_053: BITVECTOR(64);
+w_sbox_layer_053_s0: BITVECTOR(16);
+w_sbox_layer_053_s1: BITVECTOR(16);
+w_sbox_layer_053_s2: BITVECTOR(16);
+w_sbox_layer_053_s3: BITVECTOR(16);
+w_sbox_layer_053_s4: BITVECTOR(16);
+w_sbox_layer_053_s5: BITVECTOR(16);
+w_sbox_layer_053_s6: BITVECTOR(16);
+w_sbox_layer_053_s7: BITVECTOR(16);
+w_sbox_layer_053_s8: BITVECTOR(16);
+w_sbox_layer_053_s9: BITVECTOR(16);
+w_sbox_layer_053_s10: BITVECTOR(16);
+w_sbox_layer_053_s11: BITVECTOR(16);
+w_sbox_layer_053_s12: BITVECTOR(16);
+w_sbox_layer_053_s13: BITVECTOR(16);
+w_sbox_layer_053_s14: BITVECTOR(16);
+w_sbox_layer_053_s15: BITVECTOR(16);
+m_concat_054: BITVECTOR(128);
+m_concat_054_b1: BITVECTOR(128);
+m_concat_054_b2: BITVECTOR(128);
+m_slice_055: BITVECTOR(64);
+m_slice_056: BITVECTOR(64);
+m_slice_056_b1: BITVECTOR(64);
+m_slice_056_b2: BITVECTOR(64);
+m_xor_057: BITVECTOR(64);
+m_xor_057_b1: BITVECTOR(64);
+m_xor_057_b2: BITVECTOR(64);
+m_rotate_058: BITVECTOR(64);
+m_xor_059: BITVECTOR(64);
+m_xor_059_b1: BITVECTOR(64);
+m_xor_059_b2: BITVECTOR(64);
+m_rotate_060: BITVECTOR(64);
+m_xor_061: BITVECTOR(64);
+m_xor_061_b1: BITVECTOR(64);
+m_xor_061_b2: BITVECTOR(64);
+m_rotate_062: BITVECTOR(64);
+m_xor_063: BITVECTOR(64);
+m_xor_063_b1: BITVECTOR(64);
+m_xor_063_b2: BITVECTOR(64);
+m_rotate_064: BITVECTOR(64);
+m_xor_065: BITVECTOR(64);
+m_xor_066: BITVECTOR(64);
+m_xor_067: BITVECTOR(64);
+m_xor_068: BITVECTOR(64);
+m_concat_069: BITVECTOR(128);
+m_concat_069_b1: BITVECTOR(128);
+m_concat_069_b2: BITVECTOR(128);
+m_slice_070: BITVECTOR(64);
+m_slice_070_b1: BITVECTOR(64);
+m_slice_070_b2: BITVECTOR(64);
+m_slice_071: BITVECTOR(64);
+m_xor_072: BITVECTOR(64);
+m_xor_072_b1: BITVECTOR(64);
+m_xor_072_b2: BITVECTOR(64);
+m_rotate_073: BITVECTOR(64);
+m_sbox_layer_074: BITVECTOR(64);
+w_sbox_layer_074_s0: BITVECTOR(16);
+w_sbox_layer_074_s1: BITVECTOR(16);
+w_sbox_layer_074_s2: BITVECTOR(16);
+w_sbox_layer_074_s3: BITVECTOR(16);
+w_sbox_layer_074_s4: BITVECTOR(16);
+w_sbox_layer_074_s5: BITVECTOR(16);
+w_sbox_layer_074_s6: BITVECTOR(16);
+w_sbox_layer_074_s7: BITVECTOR(16);
+w_sbox_layer_074_s8: BITVECTOR(16);
+w_sbox_layer_074_s9: BITVECTOR(16);
+w_sbox_layer_074_s10: BITVECTOR(16);
+w_sbox_layer_074_s11: BITVECTOR(16);
+w_sbox_layer_074_s12: BITVECTOR(16);
+w_sbox_layer_074_s13: BITVECTOR(16);
+w_sbox_layer_074_s14: BITVECTOR(16);
+w_sbox_layer_074_s15: BITVECTOR(16);
+m_rotate_075: BITVECTOR(64);
+m_sbox_layer_076: BITVECTOR(64);
+w_sbox_layer_076_s0: BITVECTOR(16);
+w_sbox_layer_076_s1: BITVECTOR(16);
+w_sbox_layer_076_s2: BITVECTOR(16);
+w_sbox_layer_076_s3: BITVECTOR(16);
+w_sbox_layer_076_s4: BITVECTOR(16);
+w_sbox_layer_076_s5: BITVECTOR(16);
+w_sbox_layer_076_s6: BITVECTOR(16);
+w_sbox_layer_076_s7: BITVECTOR(16);
+w_sbox_layer_076_s8: BITVECTOR(16);
+w_sbox_layer_076_s9: BITVECTOR(16);
+w_sbox_layer_076_s10: BITVECTOR(16);
+w_sbox_layer_076_s11: BITVECTOR(16);
+w_sbox_layer_076_s12: BITVECTOR(16);
+w_sbox_layer_076_s13: BITVECTOR(16);
+w_sbox_layer_076_s14: BITVECTOR(16);
+w_sbox_layer_076_s15: BITVECTOR(16);
+m_concat_077: BITVECTOR(128);
+m_concat_077_b1: BITVECTOR(128);
+m_concat_077_b2: BITVECTOR(128);
+m_slice_078: BITVECTOR(64);
+m_slice_079: BITVECTOR(64);
+m_slice_079_b1: BITVECTOR(64);
+m_slice_079_b2: BITVECTOR(64);
+m_xor_080: BITVECTOR(64);
+m_xor_080_b1: BITVECTOR(64);
+m_xor_080_b2: BITVECTOR(64);
+m_rotate_081: BITVECTOR(64);
+m_xor_082: BITVECTOR(64);
+m_xor_082_b1: BITVECTOR(64);
+m_xor_082_b2: BITVECTOR(64);
+m_rotate_083: BITVECTOR(64);
+m_xor_084: BITVECTOR(64);
+m_xor_084_b1: BITVECTOR(64);
+m_xor_084_b2: BITVECTOR(64);
+m_rotate_085: BITVECTOR(64);
+m_xor_086: BITVECTOR(64);
+m_xor_086_b1: BITVECTOR(64);
+m_xor_086_b2: BITVECTOR(64);
+m_rotate_087: BITVECTOR(64);
+m_xor_088: BITVECTOR(64);
+m_xor_089: BITVECTOR(64);
+m_xor_090: BITVECTOR(64);
+m_xor_091: BITVECTOR(64);
+m_concat_092: BITVECTOR(128);
+m_concat_092_b1: BITVECTOR(128);
+m_concat_092_b2: BITVECTOR(128);
+m_slice_093: BITVECTOR(64);
+m_slice_093_b1: BITVECTOR(64);
+m_slice_093_b2: BITVECTOR(64);
+m_slice_094: BITVECTOR(64);
+m_xor_095: BITVECTOR(64);
+m_xor_095_b1: BITVECTOR(64);
+m_xor_095_b2: BITVECTOR(64);
+m_rotate_096: BITVECTOR(64);
+m_sbox_layer_097: BITVECTOR(64);
+w_sbox_layer_097_s0: BITVECTOR(16);
+w_sbox_layer_097_s1: BITVECTOR(16);
+w_sbox_layer_097_s2: BITVECTOR(16);
+w_sbox_layer_097_s3: BITVECTOR(16);
+w_sbox_layer_097_s4: BITVECTOR(16);
+w_sbox_layer_097_s5: BITVECTOR(16);
+w_sbox_layer_097_s6: BITVECTOR(16);
+w_sbox_layer_097_s7: BITVECTOR(16);
+w_sbox_layer_097_s8: BITVECTOR(16);
+w_sbox_layer_097_s9: BITVECTOR(16);
+w_sbox_layer_097_s10: BITVECTOR(16);
+w_sbox_layer_097_s11: BITVECTOR(16);
+w_sbox_layer_097_s12: BITVECTOR(16);
+w_sbox_layer_097_s13: BITVECTOR(16);
+w_sbox_layer_097_s14: BITVECTOR(16);
+w_sbox_layer_097_s15: BITVECTOR(16);
+m_rotate_098: BITVECTOR(64);
+m_sbox_layer_099: BITVECTOR(64);
+w_sbox_layer_099_s0: BITVECTOR(16);
+w_sbox_layer_099_s1: BITVECTOR(16);
+w_sbox_layer_099_s2: BITVECTOR(16);
+w_sbox_layer_099_s3: BITVECTOR(16);
+w_sbox_layer_099_s4: BITVECTOR(16);
+w_sbox_layer_099_s5: BITVECTOR(16);
+w_sbox_layer_099_s6: BITVECTOR(16);
+w_sbox_layer_099_s7: BITVECTOR(16);
+w_sbox_layer_099_s8: BITVECTOR(16);
+w_sbox_layer_099_s9: BITVECTOR(16);
+w_sbox_layer_099_s10: BITVECTOR(16);
+w_sbox_layer_099_s11: BITVECTOR(16);
+w_sbox_layer_099_s12: BITVECTOR(16);
+w_sbox_layer_099_s13: BITVECTOR(16);
+w_sbox_layer_099_s14: BITVECTOR(16);
+w_sbox_layer_099_s15: BITVECTOR(16);
+m_concat_100: BITVECTOR(128);
+m_concat_100_b1: BITVECTOR(128);
+m_concat_100_b2: BITVECTOR(128);
+m_slice_101: BITVECTOR(64);
+m_slice_102: BITVECTOR(64);
+m_slice_102_b1: BITVECTOR(64);
+m_slice_102_b2: BITVECTOR(64);
+m_xor_103: BITVECTOR(64);
+m_xor_103_b1: BITVECTOR(64);
+m_xor_103_b2: BITVECTOR(64);
+m_rotate_104: BITVECTOR(64);
+m_xor_105: BITVECTOR(64);
+m_xor_105_b1: BITVECTOR(64);
+m_xor_105_b2: BITVECTOR(64);
+m_rotate_106: BITVECTOR(64);
+m_xor_107: BITVECTOR(64);
+m_xor_107_b1: BITVECTOR(64);
+m_xor_107_b2: BITVECTOR(64);
+m_rotate_108: BITVECTOR(64);
+m_xor_109: BITVECTOR(64);
+m_xor_109_b1: BITVECTOR(64);
+m_xor_109_b2: BITVECTOR(64);
+m_rotate_110: BITVECTOR(64);
+m_xor_111: BITVECTOR(64);
+m_xor_112: BITVECTOR(64);
+m_xor_113: BITVECTOR(64);
+m_xor_114: BITVECTOR(64);
+m_concat_115: BITVECTOR(128);
+m_concat_115_b1: BITVECTOR(128);
+m_concat_115_b2: BITVECTOR(128);
+m_slice_116: BITVECTOR(64);
+m_slice_116_b1: BITVECTOR(64);
+m_slice_116_b2: BITVECTOR(64);
+m_slice_117: BITVECTOR(64);
+m_xor_118: BITVECTOR(64);
+m_xor_118_b1: BITVECTOR(64);
+m_xor_118_b2: BITVECTOR(64);
+m_rotate_119: BITVECTOR(64);
+m_sbox_layer_120: BITVECTOR(64);
+w_sbox_layer_120_s0: BITVECTOR(16);
+w_sbox_layer_120_s1: BITVECTOR(16);
+w_sbox_layer_120_s2: BITVECTOR(16);
+w_sbox_layer_120_s3: BITVECTOR(16);
+w_sbox_layer_120_s4: BITVECTOR(16);
+w_sbox_layer_120_s5: BITVECTOR(16);
+w_sbox_layer_120_s6: BITVECTOR(16);
+w_sbox_layer_120_s7: BITVECTOR(16);
+w_sbox_layer_120_s8: BITVECTOR(16);
+w_sbox_layer_120_s9: BITVECTOR(16);
+w_sbox_layer_120_s10: BITVECTOR(16);
+w_sbox_layer_120_s11: BITVECTOR(16);
+w_sbox_layer_120_s12: BITVECTOR(16);
+w_sbox_layer_120_s13: BITVECTOR(16);
+w_sbox_layer_120_s14: BITVECTOR(16);
+w_sbox_layer_120_s15: BITVECTOR(16);
+m_rotate_121: BITVECTOR(64);
+m_sbox_layer_122: BITVECTOR(64);
+w_sbox_layer_122_s0: BITVECTOR(16);
+w_sbox_layer_122_s1: BITVECTOR(16);
+w_sbox_layer_122_s2: BITVECTOR(16);
+w_sbox_layer_122_s3: BITVECTOR(16);
+w_sbox_layer_122_s4: BITVECTOR(16);
+w_sbox_layer_122_s5: BITVECTOR(16);
+w_sbox_layer_122_s6: BITVECTOR(16);
+w_sbox_layer_122_s7: BITVECTOR(16);
+w_sbox_layer_122_s8: BITVECTOR(16);
+w_sbox_layer_122_s9: BITVECTOR(16);
+w_sbox_layer_122_s10: BITVECTOR(16);
+w_sbox_layer_122_s11: BITVECTOR(16);
+w_sbox_layer_122_s12: BITVECTOR(16);
+w_sbox_layer_122_s13: BITVECTOR(16);
+w_sbox_layer_122_s14: BITVECTOR(16);
+w_sbox_layer_122_s15: BITVECTOR(16);
+m_concat_123: BITVECTOR(128);
+m_concat_123_b1: BITVECTOR(128);
+m_concat_123_b2: BITVECTOR(128);
+m_slice_124: BITVECTOR(64);
+m_slice_125: BITVECTOR(64);
+m_slice_125_b1: BITVECTOR(64);
+m_slice_125_b2: BITVECTOR(64);
+m_xor_126: BITVECTOR(64);
+m_xor_126_b1: BITVECTOR(64);
+m_xor_126_b2: BITVECTOR(64);
+m_rotate_127: BITVECTOR(64);
+m_xor_128: BITVECTOR(64);
+m_xor_128_b1: BITVECTOR(64);
+m_xor_128_b2: BITVECTOR(64);
+m_rotate_129: BITVECTOR(64);
+m_xor_130: BITVECTOR(64);
+m_xor_130_b1: BITVECTOR(64);
+m_xor_130_b2: BITVECTOR(64);
+m_rotate_131: BITVECTOR(64);
+m_xor_132: BITVECTOR(64);
+m_xor_132_b1: BITVECTOR(64);
+m_xor_132_b2: BITVECTOR(64);
+m_rotate_133: BITVECTOR(64);
+m_xor_134: BITVECTOR(64);
+m_xor_135: BITVECTOR(64);
+m_xor_136: BITVECTOR(64);
+m_xor_137: BITVECTOR(64);
+m_concat_138: BITVECTOR(128);
+m_concat_138_b1: BITVECTOR(128);
+m_concat_138_b2: BITVECTOR(128);
+m_slice_139: BITVECTOR(64);
+m_slice_139_b1: BITVECTOR(64);
+m_slice_139_b2: BITVECTOR(64);
+m_slice_140: BITVECTOR(64);
+m_xor_141: BITVECTOR(64);
+m_xor_141_b1: BITVECTOR(64);
+m_xor_141_b2: BITVECTOR(64);
+m_rotate_142: BITVECTOR(64);
+m_sbox_layer_143: BITVECTOR(64);
+w_sbox_layer_143_s0: BITVECTOR(16);
+w_sbox_layer_143_s1: BITVECTOR(16);
+w_sbox_layer_143_s2: BITVECTOR(16);
+w_sbox_layer_143_s3: BITVECTOR(16);
+w_sbox_layer_143_s4: BITVECTOR(16);
+w_sbox_layer_143_s5: BITVECTOR(16);
+w_sbox_layer_143_s6: BITVECTOR(16);
+w_sbox_layer_143_s7: BITVECTOR(16);
+w_sbox_layer_143_s8: BITVECTOR(16);
+w_sbox_layer_143_s9: BITVECTOR(16);
+w_sbox_layer_143_s10: BITVECTOR(16);
+w_sbox_layer_143_s11: BITVECTOR(16);
+w_sbox_layer_143_s12: BITVECTOR(16);
+w_sbox_layer_143_s13: BITVECTOR(16);
+w_sbox_layer_143_s14: BITVECTOR(16);
+w_sbox_layer_143_s15: BITVECTOR(16);
+m_rotate_144: BITVECTOR(64);
+m_sbox_layer_145: BITVECTOR(64);
+w_sbox_layer_145_s0: BITVECTOR(16);
+w_sbox_layer_145_s1: BITVECTOR(16);
+w_sbox_layer_145_s2: BITVECTOR(16);
+w_sbox_layer_145_s3: BITVECTOR(16);
+w_sbox_layer_145_s4: BITVECTOR(16);
+w_sbox_layer_145_s5: BITVECTOR(16);
+w_sbox_layer_145_s6: BITVECTOR(16);
+w_sbox_layer_145_s7: BITVECTOR(16);
+w_sbox_layer_145_s8: BITVECTOR(16);
+w_sbox_layer_145_s9: BITVECTOR(16);
+w_sbox_layer_145_s10: BITVECTOR(16);
+w_sbox_layer_145_s11: BITVECTOR(16);
+w_sbox_layer_145_s12: BITVECTOR(16);
+w_sbox_layer_145_s13: BITVECTOR(16);
+w_sbox_layer_145_s14: BITVECTOR(16);
+w_sbox_layer_145_s15: BITVECTOR(16);
+m_concat_146: BITVECTOR(128);
+m_concat_146_b1: BITVECTOR(128);
+m_concat_146_b2: BITVECTOR(128);
+m_slice_147: BITVECTOR(64);
+m_slice_148: BITVECTOR(64);
+m_slice_148_b1: BITVECTOR(64);
+m_slice_148_b2: BITVECTOR(64);
+m_xor_149: BITVECTOR(64);
+m_xor_149_b1: BITVECTOR(64);
+m_xor_149_b2: BITVECTOR(64);
+m_rotate_150: BITVECTOR(64);
+m_xor_151: BITVECTOR(64);
+m_xor_151_b1: BITVECTOR(64);
+m_xor_151_b2: BITVECTOR(64);
+m_rotate_152: BITVECTOR(64);
+m_xor_153: BITVECTOR(64);
+m_xor_153_b1: BITVECTOR(64);
+m_xor_153_b2: BITVECTOR(64);
+m_rotate_154: BITVECTOR(64);
+m_xor_155: BITVECTOR(64);
+m_xor_155_b1: BITVECTOR(64);
+m_xor_155_b2: BITVECTOR(64);
+m_rotate_156: BITVECTOR(64);
+m_xor_157: BITVECTOR(64);
+m_xor_158: BITVECTOR(64);
+m_xor_159: BITVECTOR(64);
+m_xor_160: BITVECTOR(64);
+m_concat_161: BITVECTOR(128);
+m_output_162: BITVECTOR(128);
+total_weight: BITVECTOR(16);
+
+% Cipher Workbench 0.1.1 | STP 2.3.3 CVC | 独自暗号 · Feistelラウンド · 全体
+% Model: single-key linear characteristic over masks, LSB0. Every word is a mask, not a data value.
+% Weight convention: LINEAR PROBABILITY. weight = -log2(corr^2). A 4-bit S-box with |LAT| 8/4/2 costs 0/2/4.
+% The correlation convention (-log2|corr|) reports exactly half of these numbers.
+% CASCADA and CLAASP both use that convention, so double their weights before comparing.
+% The key schedule is NOT modelled. A key XOR only flips the sign of the correlation, never its magnitude.
+% That holds only because key material enters through XOR. Generation stops if it reaches any other operation.
+% SAT is a characteristic in this model, not the real correlation. Trails with the same masks add up (linear hull).
+% The best characteristic is therefore not an upper bound on the correlation of the cipher.
+% Masks are the dual of differences: XOR forces equal masks, and a branch makes the source mask the XOR of its consumers.
+% Weight condition: total_weight <= 108. One query does not prove optimality.
+% LOCAL MODEL: 7 nonlinear part(s) whose operands could not be shown independent within the round. Their per-operator mask rules are approximations; affected nodes are marked LOCAL M
+% ODEL ASSUMPTION below. This is a note, not a refusal.
+% MEASURED on SIMON32: against exhaustive correlations the rule never forbids a real transition, but it OVERSTATES the weight of some, and allows some whose true correlation is zero.
+% CONSEQUENCE: with such parts present, Valid (unsatisfiable) is a statement about THIS MODEL, not a proof that no characteristic reaches the weight - a real one may carry a larger m
+% odel weight.
+% Invalid returns a candidate whose true weight is recomputed part by part by the verifier, which also rejects candidates whose exact correlation turns out to be zero.
+% Collapsing such a part into a joint boundary table removes the approximation instead of bounding it.
+% CONVENTION: weights here are LINEAR PROBABILITY weights, w_LP = -log2(correlation^2) = 2 x -log2|correlation|.
+% So total_weight 108 is w_LP = 108.0000 bits, which is w_corr = 54.0000 bits in the correlation convention CASCADA and CLAASP use.
+% DATA: a linear attack needs on the order of 2^w_LP known plaintexts, so w_LP is the quantity to compare with the 128-bit block. w_corr must be doubled first.
+
+% INPUT | 平文 | 128 bits
+% Data mask: FREE.
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_input_000 = BVXOR(m_input_000_b1, m_input_000_b2)));
+
+% SLICE | round_1/左半分 L | 64 bits
+ASSERT((m_slice_001 = (m_input_000_b1)[127:64]));
+ASSERT(((m_input_000_b1)[63:0] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_001 = BVXOR(m_slice_001_b1, m_slice_001_b2)));
+
+% SLICE | round_1/右半分 R | 64 bits
+ASSERT((m_slice_002 = (m_input_000_b2)[63:0]));
+ASSERT(((m_input_000_b2)[127:64] = 0hex0000000000000000));
+
+% XOR | round_1/F: 鍵を加算 | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_003 = m_slice_001_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_003 = BVXOR(m_xor_003_b1, m_xor_003_b2)));
+
+% ROTATE | round_1/ROTATE | 64 bits
+ASSERT((m_rotate_004 = ((m_xor_003_b1)[44:0] @ (m_xor_003_b1)[63:45])));
+
+% SBOX_LAYER | round_1/F: S-box × 16 | 64 bits
+% LAT MAGNITUDES (not weights): index = input mask @ output mask. Zero means correlation 0 and is forbidden.
+lat_sbox_01: ARRAY BITVECTOR(8) OF BITVECTOR(8);
+ASSERT((lat_sbox_01[0hex00] = 0hex08));
+ASSERT((lat_sbox_01[0hex01] = 0hex00));
+ASSERT((lat_sbox_01[0hex02] = 0hex00));
+ASSERT((lat_sbox_01[0hex03] = 0hex00));
+ASSERT((lat_sbox_01[0hex04] = 0hex00));
+ASSERT((lat_sbox_01[0hex05] = 0hex00));
+ASSERT((lat_sbox_01[0hex06] = 0hex00));
+ASSERT((lat_sbox_01[0hex07] = 0hex00));
+ASSERT((lat_sbox_01[0hex08] = 0hex00));
+ASSERT((lat_sbox_01[0hex09] = 0hex00));
+ASSERT((lat_sbox_01[0hex0a] = 0hex00));
+ASSERT((lat_sbox_01[0hex0b] = 0hex00));
+ASSERT((lat_sbox_01[0hex0c] = 0hex00));
+ASSERT((lat_sbox_01[0hex0d] = 0hex00));
+ASSERT((lat_sbox_01[0hex0e] = 0hex00));
+ASSERT((lat_sbox_01[0hex0f] = 0hex00));
+ASSERT((lat_sbox_01[0hex10] = 0hex00));
+ASSERT((lat_sbox_01[0hex11] = 0hex00));
+ASSERT((lat_sbox_01[0hex12] = 0hex00));
+ASSERT((lat_sbox_01[0hex13] = 0hex00));
+ASSERT((lat_sbox_01[0hex14] = 0hex04));
+ASSERT((lat_sbox_01[0hex15] = 0hex00));
+ASSERT((lat_sbox_01[0hex16] = 0hex04));
+ASSERT((lat_sbox_01[0hex17] = 0hex00));
+ASSERT((lat_sbox_01[0hex18] = 0hex04));
+ASSERT((lat_sbox_01[0hex19] = 0hex00));
+ASSERT((lat_sbox_01[0hex1a] = 0hex04));
+ASSERT((lat_sbox_01[0hex1b] = 0hex00));
+ASSERT((lat_sbox_01[0hex1c] = 0hex00));
+ASSERT((lat_sbox_01[0hex1d] = 0hex00));
+ASSERT((lat_sbox_01[0hex1e] = 0hex00));
+ASSERT((lat_sbox_01[0hex1f] = 0hex00));
+ASSERT((lat_sbox_01[0hex20] = 0hex00));
+ASSERT((lat_sbox_01[0hex21] = 0hex04));
+ASSERT((lat_sbox_01[0hex22] = 0hex02));
+ASSERT((lat_sbox_01[0hex23] = 0hex02));
+ASSERT((lat_sbox_01[0hex24] = 0hex02));
+ASSERT((lat_sbox_01[0hex25] = 0hex02));
+ASSERT((lat_sbox_01[0hex26] = 0hex00));
+ASSERT((lat_sbox_01[0hex27] = 0hex00));
+ASSERT((lat_sbox_01[0hex28] = 0hex04));
+ASSERT((lat_sbox_01[0hex29] = 0hex00));
+ASSERT((lat_sbox_01[0hex2a] = 0hex02));
+ASSERT((lat_sbox_01[0hex2b] = 0hex02));
+ASSERT((lat_sbox_01[0hex2c] = 0hex02));
+ASSERT((lat_sbox_01[0hex2d] = 0hex02));
+ASSERT((lat_sbox_01[0hex2e] = 0hex00));
+ASSERT((lat_sbox_01[0hex2f] = 0hex00));
+ASSERT((lat_sbox_01[0hex30] = 0hex00));
+ASSERT((lat_sbox_01[0hex31] = 0hex00));
+ASSERT((lat_sbox_01[0hex32] = 0hex02));
+ASSERT((lat_sbox_01[0hex33] = 0hex02));
+ASSERT((lat_sbox_01[0hex34] = 0hex02));
+ASSERT((lat_sbox_01[0hex35] = 0hex02));
+ASSERT((lat_sbox_01[0hex36] = 0hex00));
+ASSERT((lat_sbox_01[0hex37] = 0hex00));
+ASSERT((lat_sbox_01[0hex38] = 0hex00));
+ASSERT((lat_sbox_01[0hex39] = 0hex04));
+ASSERT((lat_sbox_01[0hex3a] = 0hex02));
+ASSERT((lat_sbox_01[0hex3b] = 0hex02));
+ASSERT((lat_sbox_01[0hex3c] = 0hex02));
+ASSERT((lat_sbox_01[0hex3d] = 0hex02));
+ASSERT((lat_sbox_01[0hex3e] = 0hex04));
+ASSERT((lat_sbox_01[0hex3f] = 0hex00));
+ASSERT((lat_sbox_01[0hex40] = 0hex00));
+ASSERT((lat_sbox_01[0hex41] = 0hex04));
+ASSERT((lat_sbox_01[0hex42] = 0hex02));
+ASSERT((lat_sbox_01[0hex43] = 0hex02));
+ASSERT((lat_sbox_01[0hex44] = 0hex00));
+ASSERT((lat_sbox_01[0hex45] = 0hex00));
+ASSERT((lat_sbox_01[0hex46] = 0hex02));
+ASSERT((lat_sbox_01[0hex47] = 0hex02));
+ASSERT((lat_sbox_01[0hex48] = 0hex02));
+ASSERT((lat_sbox_01[0hex49] = 0hex02));
+ASSERT((lat_sbox_01[0hex4a] = 0hex00));
+ASSERT((lat_sbox_01[0hex4b] = 0hex00));
+ASSERT((lat_sbox_01[0hex4c] = 0hex02));
+ASSERT((lat_sbox_01[0hex4d] = 0hex02));
+ASSERT((lat_sbox_01[0hex4e] = 0hex04));
+ASSERT((lat_sbox_01[0hex4f] = 0hex00));
+ASSERT((lat_sbox_01[0hex50] = 0hex00));
+ASSERT((lat_sbox_01[0hex51] = 0hex00));
+ASSERT((lat_sbox_01[0hex52] = 0hex02));
+ASSERT((lat_sbox_01[0hex53] = 0hex02));
+ASSERT((lat_sbox_01[0hex54] = 0hex04));
+ASSERT((lat_sbox_01[0hex55] = 0hex04));
+ASSERT((lat_sbox_01[0hex56] = 0hex02));
+ASSERT((lat_sbox_01[0hex57] = 0hex02));
+ASSERT((lat_sbox_01[0hex58] = 0hex02));
+ASSERT((lat_sbox_01[0hex59] = 0hex02));
+ASSERT((lat_sbox_01[0hex5a] = 0hex00));
+ASSERT((lat_sbox_01[0hex5b] = 0hex00));
+ASSERT((lat_sbox_01[0hex5c] = 0hex02));
+ASSERT((lat_sbox_01[0hex5d] = 0hex02));
+ASSERT((lat_sbox_01[0hex5e] = 0hex00));
+ASSERT((lat_sbox_01[0hex5f] = 0hex00));
+ASSERT((lat_sbox_01[0hex60] = 0hex00));
+ASSERT((lat_sbox_01[0hex61] = 0hex00));
+ASSERT((lat_sbox_01[0hex62] = 0hex00));
+ASSERT((lat_sbox_01[0hex63] = 0hex00));
+ASSERT((lat_sbox_01[0hex64] = 0hex02));
+ASSERT((lat_sbox_01[0hex65] = 0hex02));
+ASSERT((lat_sbox_01[0hex66] = 0hex02));
+ASSERT((lat_sbox_01[0hex67] = 0hex02));
+ASSERT((lat_sbox_01[0hex68] = 0hex02));
+ASSERT((lat_sbox_01[0hex69] = 0hex02));
+ASSERT((lat_sbox_01[0hex6a] = 0hex02));
+ASSERT((lat_sbox_01[0hex6b] = 0hex02));
+ASSERT((lat_sbox_01[0hex6c] = 0hex04));
+ASSERT((lat_sbox_01[0hex6d] = 0hex00));
+ASSERT((lat_sbox_01[0hex6e] = 0hex00));
+ASSERT((lat_sbox_01[0hex6f] = 0hex04));
+ASSERT((lat_sbox_01[0hex70] = 0hex00));
+ASSERT((lat_sbox_01[0hex71] = 0hex00));
+ASSERT((lat_sbox_01[0hex72] = 0hex00));
+ASSERT((lat_sbox_01[0hex73] = 0hex00));
+ASSERT((lat_sbox_01[0hex74] = 0hex02));
+ASSERT((lat_sbox_01[0hex75] = 0hex02));
+ASSERT((lat_sbox_01[0hex76] = 0hex02));
+ASSERT((lat_sbox_01[0hex77] = 0hex02));
+ASSERT((lat_sbox_01[0hex78] = 0hex02));
+ASSERT((lat_sbox_01[0hex79] = 0hex02));
+ASSERT((lat_sbox_01[0hex7a] = 0hex02));
+ASSERT((lat_sbox_01[0hex7b] = 0hex02));
+ASSERT((lat_sbox_01[0hex7c] = 0hex04));
+ASSERT((lat_sbox_01[0hex7d] = 0hex00));
+ASSERT((lat_sbox_01[0hex7e] = 0hex00));
+ASSERT((lat_sbox_01[0hex7f] = 0hex04));
+ASSERT((lat_sbox_01[0hex80] = 0hex00));
+ASSERT((lat_sbox_01[0hex81] = 0hex00));
+ASSERT((lat_sbox_01[0hex82] = 0hex04));
+ASSERT((lat_sbox_01[0hex83] = 0hex00));
+ASSERT((lat_sbox_01[0hex84] = 0hex02));
+ASSERT((lat_sbox_01[0hex85] = 0hex02));
+ASSERT((lat_sbox_01[0hex86] = 0hex02));
+ASSERT((lat_sbox_01[0hex87] = 0hex02));
+ASSERT((lat_sbox_01[0hex88] = 0hex02));
+ASSERT((lat_sbox_01[0hex89] = 0hex02));
+ASSERT((lat_sbox_01[0hex8a] = 0hex02));
+ASSERT((lat_sbox_01[0hex8b] = 0hex02));
+ASSERT((lat_sbox_01[0hex8c] = 0hex00));
+ASSERT((lat_sbox_01[0hex8d] = 0hex00));
+ASSERT((lat_sbox_01[0hex8e] = 0hex00));
+ASSERT((lat_sbox_01[0hex8f] = 0hex04));
+ASSERT((lat_sbox_01[0hex90] = 0hex00));
+ASSERT((lat_sbox_01[0hex91] = 0hex00));
+ASSERT((lat_sbox_01[0hex92] = 0hex04));
+ASSERT((lat_sbox_01[0hex93] = 0hex00));
+ASSERT((lat_sbox_01[0hex94] = 0hex02));
+ASSERT((lat_sbox_01[0hex95] = 0hex02));
+ASSERT((lat_sbox_01[0hex96] = 0hex02));
+ASSERT((lat_sbox_01[0hex97] = 0hex02));
+ASSERT((lat_sbox_01[0hex98] = 0hex02));
+ASSERT((lat_sbox_01[0hex99] = 0hex02));
+ASSERT((lat_sbox_01[0hex9a] = 0hex02));
+ASSERT((lat_sbox_01[0hex9b] = 0hex02));
+ASSERT((lat_sbox_01[0hex9c] = 0hex00));
+ASSERT((lat_sbox_01[0hex9d] = 0hex00));
+ASSERT((lat_sbox_01[0hex9e] = 0hex00));
+ASSERT((lat_sbox_01[0hex9f] = 0hex04));
+ASSERT((lat_sbox_01[0hexa0] = 0hex00));
+ASSERT((lat_sbox_01[0hexa1] = 0hex04));
+ASSERT((lat_sbox_01[0hexa2] = 0hex02));
+ASSERT((lat_sbox_01[0hexa3] = 0hex02));
+ASSERT((lat_sbox_01[0hexa4] = 0hex00));
+ASSERT((lat_sbox_01[0hexa5] = 0hex00));
+ASSERT((lat_sbox_01[0hexa6] = 0hex02));
+ASSERT((lat_sbox_01[0hexa7] = 0hex02));
+ASSERT((lat_sbox_01[0hexa8] = 0hex02));
+ASSERT((lat_sbox_01[0hexa9] = 0hex02));
+ASSERT((lat_sbox_01[0hexaa] = 0hex00));
+ASSERT((lat_sbox_01[0hexab] = 0hex00));
+ASSERT((lat_sbox_01[0hexac] = 0hex02));
+ASSERT((lat_sbox_01[0hexad] = 0hex02));
+ASSERT((lat_sbox_01[0hexae] = 0hex04));
+ASSERT((lat_sbox_01[0hexaf] = 0hex00));
+ASSERT((lat_sbox_01[0hexb0] = 0hex00));
+ASSERT((lat_sbox_01[0hexb1] = 0hex00));
+ASSERT((lat_sbox_01[0hexb2] = 0hex02));
+ASSERT((lat_sbox_01[0hexb3] = 0hex02));
+ASSERT((lat_sbox_01[0hexb4] = 0hex00));
+ASSERT((lat_sbox_01[0hexb5] = 0hex00));
+ASSERT((lat_sbox_01[0hexb6] = 0hex02));
+ASSERT((lat_sbox_01[0hexb7] = 0hex02));
+ASSERT((lat_sbox_01[0hexb8] = 0hex02));
+ASSERT((lat_sbox_01[0hexb9] = 0hex02));
+ASSERT((lat_sbox_01[0hexba] = 0hex04));
+ASSERT((lat_sbox_01[0hexbb] = 0hex04));
+ASSERT((lat_sbox_01[0hexbc] = 0hex02));
+ASSERT((lat_sbox_01[0hexbd] = 0hex02));
+ASSERT((lat_sbox_01[0hexbe] = 0hex00));
+ASSERT((lat_sbox_01[0hexbf] = 0hex00));
+ASSERT((lat_sbox_01[0hexc0] = 0hex00));
+ASSERT((lat_sbox_01[0hexc1] = 0hex04));
+ASSERT((lat_sbox_01[0hexc2] = 0hex02));
+ASSERT((lat_sbox_01[0hexc3] = 0hex02));
+ASSERT((lat_sbox_01[0hexc4] = 0hex02));
+ASSERT((lat_sbox_01[0hexc5] = 0hex02));
+ASSERT((lat_sbox_01[0hexc6] = 0hex04));
+ASSERT((lat_sbox_01[0hexc7] = 0hex00));
+ASSERT((lat_sbox_01[0hexc8] = 0hex00));
+ASSERT((lat_sbox_01[0hexc9] = 0hex00));
+ASSERT((lat_sbox_01[0hexca] = 0hex02));
+ASSERT((lat_sbox_01[0hexcb] = 0hex02));
+ASSERT((lat_sbox_01[0hexcc] = 0hex02));
+ASSERT((lat_sbox_01[0hexcd] = 0hex02));
+ASSERT((lat_sbox_01[0hexce] = 0hex00));
+ASSERT((lat_sbox_01[0hexcf] = 0hex00));
+ASSERT((lat_sbox_01[0hexd0] = 0hex00));
+ASSERT((lat_sbox_01[0hexd1] = 0hex00));
+ASSERT((lat_sbox_01[0hexd2] = 0hex02));
+ASSERT((lat_sbox_01[0hexd3] = 0hex02));
+ASSERT((lat_sbox_01[0hexd4] = 0hex02));
+ASSERT((lat_sbox_01[0hexd5] = 0hex02));
+ASSERT((lat_sbox_01[0hexd6] = 0hex00));
+ASSERT((lat_sbox_01[0hexd7] = 0hex04));
+ASSERT((lat_sbox_01[0hexd8] = 0hex00));
+ASSERT((lat_sbox_01[0hexd9] = 0hex00));
+ASSERT((lat_sbox_01[0hexda] = 0hex02));
+ASSERT((lat_sbox_01[0hexdb] = 0hex02));
+ASSERT((lat_sbox_01[0hexdc] = 0hex02));
+ASSERT((lat_sbox_01[0hexdd] = 0hex02));
+ASSERT((lat_sbox_01[0hexde] = 0hex04));
+ASSERT((lat_sbox_01[0hexdf] = 0hex00));
+ASSERT((lat_sbox_01[0hexe0] = 0hex00));
+ASSERT((lat_sbox_01[0hexe1] = 0hex00));
+ASSERT((lat_sbox_01[0hexe2] = 0hex00));
+ASSERT((lat_sbox_01[0hexe3] = 0hex04));
+ASSERT((lat_sbox_01[0hexe4] = 0hex00));
+ASSERT((lat_sbox_01[0hexe5] = 0hex00));
+ASSERT((lat_sbox_01[0hexe6] = 0hex00));
+ASSERT((lat_sbox_01[0hexe7] = 0hex04));
+ASSERT((lat_sbox_01[0hexe8] = 0hex00));
+ASSERT((lat_sbox_01[0hexe9] = 0hex04));
+ASSERT((lat_sbox_01[0hexea] = 0hex00));
+ASSERT((lat_sbox_01[0hexeb] = 0hex00));
+ASSERT((lat_sbox_01[0hexec] = 0hex00));
+ASSERT((lat_sbox_01[0hexed] = 0hex04));
+ASSERT((lat_sbox_01[0hexee] = 0hex00));
+ASSERT((lat_sbox_01[0hexef] = 0hex00));
+ASSERT((lat_sbox_01[0hexf0] = 0hex00));
+ASSERT((lat_sbox_01[0hexf1] = 0hex00));
+ASSERT((lat_sbox_01[0hexf2] = 0hex00));
+ASSERT((lat_sbox_01[0hexf3] = 0hex04));
+ASSERT((lat_sbox_01[0hexf4] = 0hex00));
+ASSERT((lat_sbox_01[0hexf5] = 0hex04));
+ASSERT((lat_sbox_01[0hexf6] = 0hex00));
+ASSERT((lat_sbox_01[0hexf7] = 0hex00));
+ASSERT((lat_sbox_01[0hexf8] = 0hex00));
+ASSERT((lat_sbox_01[0hexf9] = 0hex00));
+ASSERT((lat_sbox_01[0hexfa] = 0hex00));
+ASSERT((lat_sbox_01[0hexfb] = 0hex04));
+ASSERT((lat_sbox_01[0hexfc] = 0hex00));
+ASSERT((lat_sbox_01[0hexfd] = 0hex04));
+ASSERT((lat_sbox_01[0hexfe] = 0hex00));
+ASSERT((lat_sbox_01[0hexff] = 0hex00));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[3:0] @ (m_sbox_layer_005)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[3:0] @ (m_sbox_layer_005)[3:0])] = 0hex08) => (w_sbox_layer_005_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[3:0] @ (m_sbox_layer_005)[3:0])] = 0hex04) => (w_sbox_layer_005_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[3:0] @ (m_sbox_layer_005)[3:0])] = 0hex02) => (w_sbox_layer_005_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[7:4] @ (m_sbox_layer_005)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[7:4] @ (m_sbox_layer_005)[7:4])] = 0hex08) => (w_sbox_layer_005_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[7:4] @ (m_sbox_layer_005)[7:4])] = 0hex04) => (w_sbox_layer_005_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[7:4] @ (m_sbox_layer_005)[7:4])] = 0hex02) => (w_sbox_layer_005_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[11:8] @ (m_sbox_layer_005)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[11:8] @ (m_sbox_layer_005)[11:8])] = 0hex08) => (w_sbox_layer_005_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[11:8] @ (m_sbox_layer_005)[11:8])] = 0hex04) => (w_sbox_layer_005_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[11:8] @ (m_sbox_layer_005)[11:8])] = 0hex02) => (w_sbox_layer_005_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[15:12] @ (m_sbox_layer_005)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[15:12] @ (m_sbox_layer_005)[15:12])] = 0hex08) => (w_sbox_layer_005_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[15:12] @ (m_sbox_layer_005)[15:12])] = 0hex04) => (w_sbox_layer_005_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[15:12] @ (m_sbox_layer_005)[15:12])] = 0hex02) => (w_sbox_layer_005_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[19:16] @ (m_sbox_layer_005)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[19:16] @ (m_sbox_layer_005)[19:16])] = 0hex08) => (w_sbox_layer_005_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[19:16] @ (m_sbox_layer_005)[19:16])] = 0hex04) => (w_sbox_layer_005_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[19:16] @ (m_sbox_layer_005)[19:16])] = 0hex02) => (w_sbox_layer_005_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[23:20] @ (m_sbox_layer_005)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[23:20] @ (m_sbox_layer_005)[23:20])] = 0hex08) => (w_sbox_layer_005_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[23:20] @ (m_sbox_layer_005)[23:20])] = 0hex04) => (w_sbox_layer_005_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[23:20] @ (m_sbox_layer_005)[23:20])] = 0hex02) => (w_sbox_layer_005_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[27:24] @ (m_sbox_layer_005)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[27:24] @ (m_sbox_layer_005)[27:24])] = 0hex08) => (w_sbox_layer_005_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[27:24] @ (m_sbox_layer_005)[27:24])] = 0hex04) => (w_sbox_layer_005_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[27:24] @ (m_sbox_layer_005)[27:24])] = 0hex02) => (w_sbox_layer_005_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[31:28] @ (m_sbox_layer_005)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[31:28] @ (m_sbox_layer_005)[31:28])] = 0hex08) => (w_sbox_layer_005_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[31:28] @ (m_sbox_layer_005)[31:28])] = 0hex04) => (w_sbox_layer_005_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[31:28] @ (m_sbox_layer_005)[31:28])] = 0hex02) => (w_sbox_layer_005_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[35:32] @ (m_sbox_layer_005)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[35:32] @ (m_sbox_layer_005)[35:32])] = 0hex08) => (w_sbox_layer_005_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[35:32] @ (m_sbox_layer_005)[35:32])] = 0hex04) => (w_sbox_layer_005_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[35:32] @ (m_sbox_layer_005)[35:32])] = 0hex02) => (w_sbox_layer_005_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[39:36] @ (m_sbox_layer_005)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[39:36] @ (m_sbox_layer_005)[39:36])] = 0hex08) => (w_sbox_layer_005_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[39:36] @ (m_sbox_layer_005)[39:36])] = 0hex04) => (w_sbox_layer_005_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[39:36] @ (m_sbox_layer_005)[39:36])] = 0hex02) => (w_sbox_layer_005_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[43:40] @ (m_sbox_layer_005)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[43:40] @ (m_sbox_layer_005)[43:40])] = 0hex08) => (w_sbox_layer_005_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[43:40] @ (m_sbox_layer_005)[43:40])] = 0hex04) => (w_sbox_layer_005_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[43:40] @ (m_sbox_layer_005)[43:40])] = 0hex02) => (w_sbox_layer_005_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[47:44] @ (m_sbox_layer_005)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[47:44] @ (m_sbox_layer_005)[47:44])] = 0hex08) => (w_sbox_layer_005_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[47:44] @ (m_sbox_layer_005)[47:44])] = 0hex04) => (w_sbox_layer_005_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[47:44] @ (m_sbox_layer_005)[47:44])] = 0hex02) => (w_sbox_layer_005_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[51:48] @ (m_sbox_layer_005)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[51:48] @ (m_sbox_layer_005)[51:48])] = 0hex08) => (w_sbox_layer_005_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[51:48] @ (m_sbox_layer_005)[51:48])] = 0hex04) => (w_sbox_layer_005_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[51:48] @ (m_sbox_layer_005)[51:48])] = 0hex02) => (w_sbox_layer_005_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[55:52] @ (m_sbox_layer_005)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[55:52] @ (m_sbox_layer_005)[55:52])] = 0hex08) => (w_sbox_layer_005_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[55:52] @ (m_sbox_layer_005)[55:52])] = 0hex04) => (w_sbox_layer_005_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[55:52] @ (m_sbox_layer_005)[55:52])] = 0hex02) => (w_sbox_layer_005_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[59:56] @ (m_sbox_layer_005)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[59:56] @ (m_sbox_layer_005)[59:56])] = 0hex08) => (w_sbox_layer_005_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[59:56] @ (m_sbox_layer_005)[59:56])] = 0hex04) => (w_sbox_layer_005_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[59:56] @ (m_sbox_layer_005)[59:56])] = 0hex02) => (w_sbox_layer_005_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_004)[63:60] @ (m_sbox_layer_005)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[63:60] @ (m_sbox_layer_005)[63:60])] = 0hex08) => (w_sbox_layer_005_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[63:60] @ (m_sbox_layer_005)[63:60])] = 0hex04) => (w_sbox_layer_005_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_004)[63:60] @ (m_sbox_layer_005)[63:60])] = 0hex02) => (w_sbox_layer_005_s15 =
+  0hex0004)));
+
+% ROTATE | round_1/ROTATE | 64 bits
+ASSERT((m_rotate_006 = ((m_slice_001_b2)[60:0] @ (m_slice_001_b2)[63:61])));
+
+% SBOX_LAYER | round_1/SBOX_LAYER | 64 bits
+% LAT MAGNITUDES (not weights): index = input mask @ output mask. Zero means correlation 0 and is forbidden.
+lat_sbox_02: ARRAY BITVECTOR(8) OF BITVECTOR(8);
+ASSERT((lat_sbox_02[0hex00] = 0hex08));
+ASSERT((lat_sbox_02[0hex01] = 0hex00));
+ASSERT((lat_sbox_02[0hex02] = 0hex00));
+ASSERT((lat_sbox_02[0hex03] = 0hex00));
+ASSERT((lat_sbox_02[0hex04] = 0hex00));
+ASSERT((lat_sbox_02[0hex05] = 0hex00));
+ASSERT((lat_sbox_02[0hex06] = 0hex00));
+ASSERT((lat_sbox_02[0hex07] = 0hex00));
+ASSERT((lat_sbox_02[0hex08] = 0hex00));
+ASSERT((lat_sbox_02[0hex09] = 0hex00));
+ASSERT((lat_sbox_02[0hex0a] = 0hex00));
+ASSERT((lat_sbox_02[0hex0b] = 0hex00));
+ASSERT((lat_sbox_02[0hex0c] = 0hex00));
+ASSERT((lat_sbox_02[0hex0d] = 0hex00));
+ASSERT((lat_sbox_02[0hex0e] = 0hex00));
+ASSERT((lat_sbox_02[0hex0f] = 0hex00));
+ASSERT((lat_sbox_02[0hex10] = 0hex00));
+ASSERT((lat_sbox_02[0hex11] = 0hex04));
+ASSERT((lat_sbox_02[0hex12] = 0hex00));
+ASSERT((lat_sbox_02[0hex13] = 0hex04));
+ASSERT((lat_sbox_02[0hex14] = 0hex04));
+ASSERT((lat_sbox_02[0hex15] = 0hex00));
+ASSERT((lat_sbox_02[0hex16] = 0hex04));
+ASSERT((lat_sbox_02[0hex17] = 0hex00));
+ASSERT((lat_sbox_02[0hex18] = 0hex00));
+ASSERT((lat_sbox_02[0hex19] = 0hex00));
+ASSERT((lat_sbox_02[0hex1a] = 0hex00));
+ASSERT((lat_sbox_02[0hex1b] = 0hex00));
+ASSERT((lat_sbox_02[0hex1c] = 0hex00));
+ASSERT((lat_sbox_02[0hex1d] = 0hex00));
+ASSERT((lat_sbox_02[0hex1e] = 0hex00));
+ASSERT((lat_sbox_02[0hex1f] = 0hex00));
+ASSERT((lat_sbox_02[0hex20] = 0hex00));
+ASSERT((lat_sbox_02[0hex21] = 0hex00));
+ASSERT((lat_sbox_02[0hex22] = 0hex02));
+ASSERT((lat_sbox_02[0hex23] = 0hex02));
+ASSERT((lat_sbox_02[0hex24] = 0hex02));
+ASSERT((lat_sbox_02[0hex25] = 0hex02));
+ASSERT((lat_sbox_02[0hex26] = 0hex00));
+ASSERT((lat_sbox_02[0hex27] = 0hex04));
+ASSERT((lat_sbox_02[0hex28] = 0hex04));
+ASSERT((lat_sbox_02[0hex29] = 0hex00));
+ASSERT((lat_sbox_02[0hex2a] = 0hex02));
+ASSERT((lat_sbox_02[0hex2b] = 0hex02));
+ASSERT((lat_sbox_02[0hex2c] = 0hex02));
+ASSERT((lat_sbox_02[0hex2d] = 0hex02));
+ASSERT((lat_sbox_02[0hex2e] = 0hex00));
+ASSERT((lat_sbox_02[0hex2f] = 0hex00));
+ASSERT((lat_sbox_02[0hex30] = 0hex00));
+ASSERT((lat_sbox_02[0hex31] = 0hex04));
+ASSERT((lat_sbox_02[0hex32] = 0hex02));
+ASSERT((lat_sbox_02[0hex33] = 0hex02));
+ASSERT((lat_sbox_02[0hex34] = 0hex02));
+ASSERT((lat_sbox_02[0hex35] = 0hex02));
+ASSERT((lat_sbox_02[0hex36] = 0hex00));
+ASSERT((lat_sbox_02[0hex37] = 0hex00));
+ASSERT((lat_sbox_02[0hex38] = 0hex00));
+ASSERT((lat_sbox_02[0hex39] = 0hex04));
+ASSERT((lat_sbox_02[0hex3a] = 0hex02));
+ASSERT((lat_sbox_02[0hex3b] = 0hex02));
+ASSERT((lat_sbox_02[0hex3c] = 0hex02));
+ASSERT((lat_sbox_02[0hex3d] = 0hex02));
+ASSERT((lat_sbox_02[0hex3e] = 0hex00));
+ASSERT((lat_sbox_02[0hex3f] = 0hex00));
+ASSERT((lat_sbox_02[0hex40] = 0hex00));
+ASSERT((lat_sbox_02[0hex41] = 0hex02));
+ASSERT((lat_sbox_02[0hex42] = 0hex02));
+ASSERT((lat_sbox_02[0hex43] = 0hex00));
+ASSERT((lat_sbox_02[0hex44] = 0hex04));
+ASSERT((lat_sbox_02[0hex45] = 0hex02));
+ASSERT((lat_sbox_02[0hex46] = 0hex02));
+ASSERT((lat_sbox_02[0hex47] = 0hex00));
+ASSERT((lat_sbox_02[0hex48] = 0hex04));
+ASSERT((lat_sbox_02[0hex49] = 0hex02));
+ASSERT((lat_sbox_02[0hex4a] = 0hex02));
+ASSERT((lat_sbox_02[0hex4b] = 0hex00));
+ASSERT((lat_sbox_02[0hex4c] = 0hex00));
+ASSERT((lat_sbox_02[0hex4d] = 0hex02));
+ASSERT((lat_sbox_02[0hex4e] = 0hex02));
+ASSERT((lat_sbox_02[0hex4f] = 0hex00));
+ASSERT((lat_sbox_02[0hex50] = 0hex00));
+ASSERT((lat_sbox_02[0hex51] = 0hex02));
+ASSERT((lat_sbox_02[0hex52] = 0hex02));
+ASSERT((lat_sbox_02[0hex53] = 0hex00));
+ASSERT((lat_sbox_02[0hex54] = 0hex00));
+ASSERT((lat_sbox_02[0hex55] = 0hex02));
+ASSERT((lat_sbox_02[0hex56] = 0hex02));
+ASSERT((lat_sbox_02[0hex57] = 0hex04));
+ASSERT((lat_sbox_02[0hex58] = 0hex00));
+ASSERT((lat_sbox_02[0hex59] = 0hex02));
+ASSERT((lat_sbox_02[0hex5a] = 0hex02));
+ASSERT((lat_sbox_02[0hex5b] = 0hex00));
+ASSERT((lat_sbox_02[0hex5c] = 0hex04));
+ASSERT((lat_sbox_02[0hex5d] = 0hex02));
+ASSERT((lat_sbox_02[0hex5e] = 0hex02));
+ASSERT((lat_sbox_02[0hex5f] = 0hex00));
+ASSERT((lat_sbox_02[0hex60] = 0hex00));
+ASSERT((lat_sbox_02[0hex61] = 0hex02));
+ASSERT((lat_sbox_02[0hex62] = 0hex00));
+ASSERT((lat_sbox_02[0hex63] = 0hex02));
+ASSERT((lat_sbox_02[0hex64] = 0hex02));
+ASSERT((lat_sbox_02[0hex65] = 0hex04));
+ASSERT((lat_sbox_02[0hex66] = 0hex02));
+ASSERT((lat_sbox_02[0hex67] = 0hex00));
+ASSERT((lat_sbox_02[0hex68] = 0hex00));
+ASSERT((lat_sbox_02[0hex69] = 0hex02));
+ASSERT((lat_sbox_02[0hex6a] = 0hex00));
+ASSERT((lat_sbox_02[0hex6b] = 0hex02));
+ASSERT((lat_sbox_02[0hex6c] = 0hex02));
+ASSERT((lat_sbox_02[0hex6d] = 0hex00));
+ASSERT((lat_sbox_02[0hex6e] = 0hex02));
+ASSERT((lat_sbox_02[0hex6f] = 0hex04));
+ASSERT((lat_sbox_02[0hex70] = 0hex00));
+ASSERT((lat_sbox_02[0hex71] = 0hex02));
+ASSERT((lat_sbox_02[0hex72] = 0hex00));
+ASSERT((lat_sbox_02[0hex73] = 0hex02));
+ASSERT((lat_sbox_02[0hex74] = 0hex02));
+ASSERT((lat_sbox_02[0hex75] = 0hex04));
+ASSERT((lat_sbox_02[0hex76] = 0hex02));
+ASSERT((lat_sbox_02[0hex77] = 0hex00));
+ASSERT((lat_sbox_02[0hex78] = 0hex00));
+ASSERT((lat_sbox_02[0hex79] = 0hex02));
+ASSERT((lat_sbox_02[0hex7a] = 0hex00));
+ASSERT((lat_sbox_02[0hex7b] = 0hex02));
+ASSERT((lat_sbox_02[0hex7c] = 0hex02));
+ASSERT((lat_sbox_02[0hex7d] = 0hex00));
+ASSERT((lat_sbox_02[0hex7e] = 0hex02));
+ASSERT((lat_sbox_02[0hex7f] = 0hex04));
+ASSERT((lat_sbox_02[0hex80] = 0hex00));
+ASSERT((lat_sbox_02[0hex81] = 0hex02));
+ASSERT((lat_sbox_02[0hex82] = 0hex04));
+ASSERT((lat_sbox_02[0hex83] = 0hex02));
+ASSERT((lat_sbox_02[0hex84] = 0hex02));
+ASSERT((lat_sbox_02[0hex85] = 0hex00));
+ASSERT((lat_sbox_02[0hex86] = 0hex02));
+ASSERT((lat_sbox_02[0hex87] = 0hex00));
+ASSERT((lat_sbox_02[0hex88] = 0hex00));
+ASSERT((lat_sbox_02[0hex89] = 0hex02));
+ASSERT((lat_sbox_02[0hex8a] = 0hex00));
+ASSERT((lat_sbox_02[0hex8b] = 0hex02));
+ASSERT((lat_sbox_02[0hex8c] = 0hex02));
+ASSERT((lat_sbox_02[0hex8d] = 0hex00));
+ASSERT((lat_sbox_02[0hex8e] = 0hex02));
+ASSERT((lat_sbox_02[0hex8f] = 0hex04));
+ASSERT((lat_sbox_02[0hex90] = 0hex00));
+ASSERT((lat_sbox_02[0hex91] = 0hex02));
+ASSERT((lat_sbox_02[0hex92] = 0hex04));
+ASSERT((lat_sbox_02[0hex93] = 0hex02));
+ASSERT((lat_sbox_02[0hex94] = 0hex02));
+ASSERT((lat_sbox_02[0hex95] = 0hex00));
+ASSERT((lat_sbox_02[0hex96] = 0hex02));
+ASSERT((lat_sbox_02[0hex97] = 0hex00));
+ASSERT((lat_sbox_02[0hex98] = 0hex00));
+ASSERT((lat_sbox_02[0hex99] = 0hex02));
+ASSERT((lat_sbox_02[0hex9a] = 0hex00));
+ASSERT((lat_sbox_02[0hex9b] = 0hex02));
+ASSERT((lat_sbox_02[0hex9c] = 0hex02));
+ASSERT((lat_sbox_02[0hex9d] = 0hex00));
+ASSERT((lat_sbox_02[0hex9e] = 0hex02));
+ASSERT((lat_sbox_02[0hex9f] = 0hex04));
+ASSERT((lat_sbox_02[0hexa0] = 0hex00));
+ASSERT((lat_sbox_02[0hexa1] = 0hex02));
+ASSERT((lat_sbox_02[0hexa2] = 0hex02));
+ASSERT((lat_sbox_02[0hexa3] = 0hex04));
+ASSERT((lat_sbox_02[0hexa4] = 0hex00));
+ASSERT((lat_sbox_02[0hexa5] = 0hex02));
+ASSERT((lat_sbox_02[0hexa6] = 0hex02));
+ASSERT((lat_sbox_02[0hexa7] = 0hex00));
+ASSERT((lat_sbox_02[0hexa8] = 0hex04));
+ASSERT((lat_sbox_02[0hexa9] = 0hex02));
+ASSERT((lat_sbox_02[0hexaa] = 0hex02));
+ASSERT((lat_sbox_02[0hexab] = 0hex00));
+ASSERT((lat_sbox_02[0hexac] = 0hex00));
+ASSERT((lat_sbox_02[0hexad] = 0hex02));
+ASSERT((lat_sbox_02[0hexae] = 0hex02));
+ASSERT((lat_sbox_02[0hexaf] = 0hex00));
+ASSERT((lat_sbox_02[0hexb0] = 0hex00));
+ASSERT((lat_sbox_02[0hexb1] = 0hex02));
+ASSERT((lat_sbox_02[0hexb2] = 0hex02));
+ASSERT((lat_sbox_02[0hexb3] = 0hex00));
+ASSERT((lat_sbox_02[0hexb4] = 0hex00));
+ASSERT((lat_sbox_02[0hexb5] = 0hex02));
+ASSERT((lat_sbox_02[0hexb6] = 0hex02));
+ASSERT((lat_sbox_02[0hexb7] = 0hex04));
+ASSERT((lat_sbox_02[0hexb8] = 0hex00));
+ASSERT((lat_sbox_02[0hexb9] = 0hex02));
+ASSERT((lat_sbox_02[0hexba] = 0hex02));
+ASSERT((lat_sbox_02[0hexbb] = 0hex04));
+ASSERT((lat_sbox_02[0hexbc] = 0hex00));
+ASSERT((lat_sbox_02[0hexbd] = 0hex02));
+ASSERT((lat_sbox_02[0hexbe] = 0hex02));
+ASSERT((lat_sbox_02[0hexbf] = 0hex00));
+ASSERT((lat_sbox_02[0hexc0] = 0hex00));
+ASSERT((lat_sbox_02[0hexc1] = 0hex00));
+ASSERT((lat_sbox_02[0hexc2] = 0hex02));
+ASSERT((lat_sbox_02[0hexc3] = 0hex02));
+ASSERT((lat_sbox_02[0hexc4] = 0hex02));
+ASSERT((lat_sbox_02[0hexc5] = 0hex02));
+ASSERT((lat_sbox_02[0hexc6] = 0hex00));
+ASSERT((lat_sbox_02[0hexc7] = 0hex04));
+ASSERT((lat_sbox_02[0hexc8] = 0hex04));
+ASSERT((lat_sbox_02[0hexc9] = 0hex00));
+ASSERT((lat_sbox_02[0hexca] = 0hex02));
+ASSERT((lat_sbox_02[0hexcb] = 0hex02));
+ASSERT((lat_sbox_02[0hexcc] = 0hex02));
+ASSERT((lat_sbox_02[0hexcd] = 0hex02));
+ASSERT((lat_sbox_02[0hexce] = 0hex00));
+ASSERT((lat_sbox_02[0hexcf] = 0hex00));
+ASSERT((lat_sbox_02[0hexd0] = 0hex00));
+ASSERT((lat_sbox_02[0hexd1] = 0hex00));
+ASSERT((lat_sbox_02[0hexd2] = 0hex02));
+ASSERT((lat_sbox_02[0hexd3] = 0hex02));
+ASSERT((lat_sbox_02[0hexd4] = 0hex02));
+ASSERT((lat_sbox_02[0hexd5] = 0hex02));
+ASSERT((lat_sbox_02[0hexd6] = 0hex04));
+ASSERT((lat_sbox_02[0hexd7] = 0hex00));
+ASSERT((lat_sbox_02[0hexd8] = 0hex00));
+ASSERT((lat_sbox_02[0hexd9] = 0hex00));
+ASSERT((lat_sbox_02[0hexda] = 0hex02));
+ASSERT((lat_sbox_02[0hexdb] = 0hex02));
+ASSERT((lat_sbox_02[0hexdc] = 0hex02));
+ASSERT((lat_sbox_02[0hexdd] = 0hex02));
+ASSERT((lat_sbox_02[0hexde] = 0hex04));
+ASSERT((lat_sbox_02[0hexdf] = 0hex00));
+ASSERT((lat_sbox_02[0hexe0] = 0hex00));
+ASSERT((lat_sbox_02[0hexe1] = 0hex00));
+ASSERT((lat_sbox_02[0hexe2] = 0hex00));
+ASSERT((lat_sbox_02[0hexe3] = 0hex00));
+ASSERT((lat_sbox_02[0hexe4] = 0hex00));
+ASSERT((lat_sbox_02[0hexe5] = 0hex00));
+ASSERT((lat_sbox_02[0hexe6] = 0hex00));
+ASSERT((lat_sbox_02[0hexe7] = 0hex00));
+ASSERT((lat_sbox_02[0hexe8] = 0hex00));
+ASSERT((lat_sbox_02[0hexe9] = 0hex00));
+ASSERT((lat_sbox_02[0hexea] = 0hex04));
+ASSERT((lat_sbox_02[0hexeb] = 0hex04));
+ASSERT((lat_sbox_02[0hexec] = 0hex04));
+ASSERT((lat_sbox_02[0hexed] = 0hex04));
+ASSERT((lat_sbox_02[0hexee] = 0hex00));
+ASSERT((lat_sbox_02[0hexef] = 0hex00));
+ASSERT((lat_sbox_02[0hexf0] = 0hex00));
+ASSERT((lat_sbox_02[0hexf1] = 0hex00));
+ASSERT((lat_sbox_02[0hexf2] = 0hex00));
+ASSERT((lat_sbox_02[0hexf3] = 0hex00));
+ASSERT((lat_sbox_02[0hexf4] = 0hex00));
+ASSERT((lat_sbox_02[0hexf5] = 0hex00));
+ASSERT((lat_sbox_02[0hexf6] = 0hex00));
+ASSERT((lat_sbox_02[0hexf7] = 0hex00));
+ASSERT((lat_sbox_02[0hexf8] = 0hex00));
+ASSERT((lat_sbox_02[0hexf9] = 0hex04));
+ASSERT((lat_sbox_02[0hexfa] = 0hex04));
+ASSERT((lat_sbox_02[0hexfb] = 0hex00));
+ASSERT((lat_sbox_02[0hexfc] = 0hex00));
+ASSERT((lat_sbox_02[0hexfd] = 0hex04));
+ASSERT((lat_sbox_02[0hexfe] = 0hex04));
+ASSERT((lat_sbox_02[0hexff] = 0hex00));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[3:0] @ (m_sbox_layer_007)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[3:0] @ (m_sbox_layer_007)[3:0])] = 0hex08) => (w_sbox_layer_007_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[3:0] @ (m_sbox_layer_007)[3:0])] = 0hex04) => (w_sbox_layer_007_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[3:0] @ (m_sbox_layer_007)[3:0])] = 0hex02) => (w_sbox_layer_007_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[7:4] @ (m_sbox_layer_007)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[7:4] @ (m_sbox_layer_007)[7:4])] = 0hex08) => (w_sbox_layer_007_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[7:4] @ (m_sbox_layer_007)[7:4])] = 0hex04) => (w_sbox_layer_007_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[7:4] @ (m_sbox_layer_007)[7:4])] = 0hex02) => (w_sbox_layer_007_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[11:8] @ (m_sbox_layer_007)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[11:8] @ (m_sbox_layer_007)[11:8])] = 0hex08) => (w_sbox_layer_007_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[11:8] @ (m_sbox_layer_007)[11:8])] = 0hex04) => (w_sbox_layer_007_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[11:8] @ (m_sbox_layer_007)[11:8])] = 0hex02) => (w_sbox_layer_007_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[15:12] @ (m_sbox_layer_007)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[15:12] @ (m_sbox_layer_007)[15:12])] = 0hex08) => (w_sbox_layer_007_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[15:12] @ (m_sbox_layer_007)[15:12])] = 0hex04) => (w_sbox_layer_007_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[15:12] @ (m_sbox_layer_007)[15:12])] = 0hex02) => (w_sbox_layer_007_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[19:16] @ (m_sbox_layer_007)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[19:16] @ (m_sbox_layer_007)[19:16])] = 0hex08) => (w_sbox_layer_007_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[19:16] @ (m_sbox_layer_007)[19:16])] = 0hex04) => (w_sbox_layer_007_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[19:16] @ (m_sbox_layer_007)[19:16])] = 0hex02) => (w_sbox_layer_007_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[23:20] @ (m_sbox_layer_007)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[23:20] @ (m_sbox_layer_007)[23:20])] = 0hex08) => (w_sbox_layer_007_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[23:20] @ (m_sbox_layer_007)[23:20])] = 0hex04) => (w_sbox_layer_007_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[23:20] @ (m_sbox_layer_007)[23:20])] = 0hex02) => (w_sbox_layer_007_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[27:24] @ (m_sbox_layer_007)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[27:24] @ (m_sbox_layer_007)[27:24])] = 0hex08) => (w_sbox_layer_007_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[27:24] @ (m_sbox_layer_007)[27:24])] = 0hex04) => (w_sbox_layer_007_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[27:24] @ (m_sbox_layer_007)[27:24])] = 0hex02) => (w_sbox_layer_007_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[31:28] @ (m_sbox_layer_007)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[31:28] @ (m_sbox_layer_007)[31:28])] = 0hex08) => (w_sbox_layer_007_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[31:28] @ (m_sbox_layer_007)[31:28])] = 0hex04) => (w_sbox_layer_007_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[31:28] @ (m_sbox_layer_007)[31:28])] = 0hex02) => (w_sbox_layer_007_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[35:32] @ (m_sbox_layer_007)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[35:32] @ (m_sbox_layer_007)[35:32])] = 0hex08) => (w_sbox_layer_007_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[35:32] @ (m_sbox_layer_007)[35:32])] = 0hex04) => (w_sbox_layer_007_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[35:32] @ (m_sbox_layer_007)[35:32])] = 0hex02) => (w_sbox_layer_007_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[39:36] @ (m_sbox_layer_007)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[39:36] @ (m_sbox_layer_007)[39:36])] = 0hex08) => (w_sbox_layer_007_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[39:36] @ (m_sbox_layer_007)[39:36])] = 0hex04) => (w_sbox_layer_007_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[39:36] @ (m_sbox_layer_007)[39:36])] = 0hex02) => (w_sbox_layer_007_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[43:40] @ (m_sbox_layer_007)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[43:40] @ (m_sbox_layer_007)[43:40])] = 0hex08) => (w_sbox_layer_007_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[43:40] @ (m_sbox_layer_007)[43:40])] = 0hex04) => (w_sbox_layer_007_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[43:40] @ (m_sbox_layer_007)[43:40])] = 0hex02) => (w_sbox_layer_007_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[47:44] @ (m_sbox_layer_007)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[47:44] @ (m_sbox_layer_007)[47:44])] = 0hex08) => (w_sbox_layer_007_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[47:44] @ (m_sbox_layer_007)[47:44])] = 0hex04) => (w_sbox_layer_007_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[47:44] @ (m_sbox_layer_007)[47:44])] = 0hex02) => (w_sbox_layer_007_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[51:48] @ (m_sbox_layer_007)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[51:48] @ (m_sbox_layer_007)[51:48])] = 0hex08) => (w_sbox_layer_007_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[51:48] @ (m_sbox_layer_007)[51:48])] = 0hex04) => (w_sbox_layer_007_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[51:48] @ (m_sbox_layer_007)[51:48])] = 0hex02) => (w_sbox_layer_007_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[55:52] @ (m_sbox_layer_007)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[55:52] @ (m_sbox_layer_007)[55:52])] = 0hex08) => (w_sbox_layer_007_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[55:52] @ (m_sbox_layer_007)[55:52])] = 0hex04) => (w_sbox_layer_007_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[55:52] @ (m_sbox_layer_007)[55:52])] = 0hex02) => (w_sbox_layer_007_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[59:56] @ (m_sbox_layer_007)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[59:56] @ (m_sbox_layer_007)[59:56])] = 0hex08) => (w_sbox_layer_007_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[59:56] @ (m_sbox_layer_007)[59:56])] = 0hex04) => (w_sbox_layer_007_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[59:56] @ (m_sbox_layer_007)[59:56])] = 0hex02) => (w_sbox_layer_007_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_006)[63:60] @ (m_sbox_layer_007)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[63:60] @ (m_sbox_layer_007)[63:60])] = 0hex08) => (w_sbox_layer_007_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[63:60] @ (m_sbox_layer_007)[63:60])] = 0hex04) => (w_sbox_layer_007_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_006)[63:60] @ (m_sbox_layer_007)[63:60])] = 0hex02) => (w_sbox_layer_007_s15 =
+  0hex0004)));
+% LOCAL MODEL ASSUMPTION: round_1/SBOX_LAYER: 非線形演算の入力の独立性を確認できません。共有入力・固定オペランド・再合流を含む共同差分モデルには未対応です
+
+% CONCAT | round_1/CONCAT | 128 bits
+ASSERT((m_concat_008 = (m_sbox_layer_007 @ m_sbox_layer_005)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_008 = BVXOR(m_concat_008_b1, m_concat_008_b2)));
+
+% SLICE | round_1/part_23/SLICE | 64 bits
+ASSERT((m_slice_009 = (m_concat_008_b1)[127:64]));
+ASSERT(((m_concat_008_b1)[63:0] = 0hex0000000000000000));
+
+% SLICE | round_1/part_23/SLICE | 64 bits
+ASSERT((m_slice_010 = (m_concat_008_b2)[63:0]));
+ASSERT(((m_concat_008_b2)[127:64] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_010 = BVXOR(m_slice_010_b1, m_slice_010_b2)));
+
+% XOR | round_1/part_23/XOR | 64 bits
+ASSERT((m_xor_011 = m_slice_009));
+ASSERT((m_xor_011 = m_slice_010_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_011 = BVXOR(m_xor_011_b1, m_xor_011_b2)));
+
+% ROTATE | round_1/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_012 = ((m_xor_011_b1)[60:0] @ (m_xor_011_b1)[63:61])));
+
+% XOR | round_1/part_23/XOR | 64 bits
+ASSERT((m_xor_013 = m_rotate_012));
+ASSERT((m_xor_013 = m_slice_010_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_013 = BVXOR(m_xor_013_b1, m_xor_013_b2)));
+
+% ROTATE | round_1/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_014 = ((m_xor_013_b1)[44:0] @ (m_xor_013_b1)[63:45])));
+
+% XOR | round_1/part_23/XOR | 64 bits
+ASSERT((m_xor_015 = m_xor_011_b2));
+ASSERT((m_xor_015 = m_rotate_014));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_015 = BVXOR(m_xor_015_b1, m_xor_015_b2)));
+
+% ROTATE | round_1/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_016 = ((m_xor_015_b1)[60:0] @ (m_xor_015_b1)[63:61])));
+
+% XOR | round_1/part_23/XOR | 64 bits
+ASSERT((m_xor_017 = m_rotate_016));
+ASSERT((m_xor_017 = m_xor_013_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_017 = BVXOR(m_xor_017_b1, m_xor_017_b2)));
+
+% ROTATE | round_1/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_018 = ((m_xor_017_b1)[44:0] @ (m_xor_017_b1)[63:45])));
+
+% XOR | round_1/part_23/XOR | 64 bits
+ASSERT((m_xor_019 = m_xor_015_b2));
+ASSERT((m_xor_019 = m_rotate_018));
+
+% XOR | round_1/part_23/XOR | 64 bits
+ASSERT((m_xor_020 = m_xor_019));
+ASSERT((m_xor_020 = m_xor_017_b2));
+
+% XOR | round_1/XOR | 64 bits
+ASSERT((m_xor_021 = m_xor_020));
+ASSERT((m_xor_021 = m_slice_002));
+
+% XOR | round_1/XOR | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_022 = m_xor_021));
+
+% CONCAT | round_1/左右を入れ替えて連結 | 128 bits
+ASSERT((m_concat_023 = (m_xor_022 @ m_xor_003_b2)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_023 = BVXOR(m_concat_023_b1, m_concat_023_b2)));
+
+% SLICE | round_2/左半分 L | 64 bits
+ASSERT((m_slice_024 = (m_concat_023_b1)[127:64]));
+ASSERT(((m_concat_023_b1)[63:0] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_024 = BVXOR(m_slice_024_b1, m_slice_024_b2)));
+
+% SLICE | round_2/右半分 R | 64 bits
+ASSERT((m_slice_025 = (m_concat_023_b2)[63:0]));
+ASSERT(((m_concat_023_b2)[127:64] = 0hex0000000000000000));
+
+% XOR | round_2/F: 鍵を加算 | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_026 = m_slice_024_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_026 = BVXOR(m_xor_026_b1, m_xor_026_b2)));
+
+% ROTATE | round_2/ROTATE | 64 bits
+ASSERT((m_rotate_027 = ((m_xor_026_b1)[44:0] @ (m_xor_026_b1)[63:45])));
+
+% SBOX_LAYER | round_2/F: S-box × 16 | 64 bits
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[3:0] @ (m_sbox_layer_028)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[3:0] @ (m_sbox_layer_028)[3:0])] = 0hex08) => (w_sbox_layer_028_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[3:0] @ (m_sbox_layer_028)[3:0])] = 0hex04) => (w_sbox_layer_028_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[3:0] @ (m_sbox_layer_028)[3:0])] = 0hex02) => (w_sbox_layer_028_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[7:4] @ (m_sbox_layer_028)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[7:4] @ (m_sbox_layer_028)[7:4])] = 0hex08) => (w_sbox_layer_028_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[7:4] @ (m_sbox_layer_028)[7:4])] = 0hex04) => (w_sbox_layer_028_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[7:4] @ (m_sbox_layer_028)[7:4])] = 0hex02) => (w_sbox_layer_028_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[11:8] @ (m_sbox_layer_028)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[11:8] @ (m_sbox_layer_028)[11:8])] = 0hex08) => (w_sbox_layer_028_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[11:8] @ (m_sbox_layer_028)[11:8])] = 0hex04) => (w_sbox_layer_028_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[11:8] @ (m_sbox_layer_028)[11:8])] = 0hex02) => (w_sbox_layer_028_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[15:12] @ (m_sbox_layer_028)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[15:12] @ (m_sbox_layer_028)[15:12])] = 0hex08) => (w_sbox_layer_028_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[15:12] @ (m_sbox_layer_028)[15:12])] = 0hex04) => (w_sbox_layer_028_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[15:12] @ (m_sbox_layer_028)[15:12])] = 0hex02) => (w_sbox_layer_028_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[19:16] @ (m_sbox_layer_028)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[19:16] @ (m_sbox_layer_028)[19:16])] = 0hex08) => (w_sbox_layer_028_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[19:16] @ (m_sbox_layer_028)[19:16])] = 0hex04) => (w_sbox_layer_028_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[19:16] @ (m_sbox_layer_028)[19:16])] = 0hex02) => (w_sbox_layer_028_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[23:20] @ (m_sbox_layer_028)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[23:20] @ (m_sbox_layer_028)[23:20])] = 0hex08) => (w_sbox_layer_028_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[23:20] @ (m_sbox_layer_028)[23:20])] = 0hex04) => (w_sbox_layer_028_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[23:20] @ (m_sbox_layer_028)[23:20])] = 0hex02) => (w_sbox_layer_028_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[27:24] @ (m_sbox_layer_028)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[27:24] @ (m_sbox_layer_028)[27:24])] = 0hex08) => (w_sbox_layer_028_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[27:24] @ (m_sbox_layer_028)[27:24])] = 0hex04) => (w_sbox_layer_028_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[27:24] @ (m_sbox_layer_028)[27:24])] = 0hex02) => (w_sbox_layer_028_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[31:28] @ (m_sbox_layer_028)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[31:28] @ (m_sbox_layer_028)[31:28])] = 0hex08) => (w_sbox_layer_028_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[31:28] @ (m_sbox_layer_028)[31:28])] = 0hex04) => (w_sbox_layer_028_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[31:28] @ (m_sbox_layer_028)[31:28])] = 0hex02) => (w_sbox_layer_028_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[35:32] @ (m_sbox_layer_028)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[35:32] @ (m_sbox_layer_028)[35:32])] = 0hex08) => (w_sbox_layer_028_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[35:32] @ (m_sbox_layer_028)[35:32])] = 0hex04) => (w_sbox_layer_028_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[35:32] @ (m_sbox_layer_028)[35:32])] = 0hex02) => (w_sbox_layer_028_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[39:36] @ (m_sbox_layer_028)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[39:36] @ (m_sbox_layer_028)[39:36])] = 0hex08) => (w_sbox_layer_028_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[39:36] @ (m_sbox_layer_028)[39:36])] = 0hex04) => (w_sbox_layer_028_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[39:36] @ (m_sbox_layer_028)[39:36])] = 0hex02) => (w_sbox_layer_028_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[43:40] @ (m_sbox_layer_028)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[43:40] @ (m_sbox_layer_028)[43:40])] = 0hex08) => (w_sbox_layer_028_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[43:40] @ (m_sbox_layer_028)[43:40])] = 0hex04) => (w_sbox_layer_028_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[43:40] @ (m_sbox_layer_028)[43:40])] = 0hex02) => (w_sbox_layer_028_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[47:44] @ (m_sbox_layer_028)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[47:44] @ (m_sbox_layer_028)[47:44])] = 0hex08) => (w_sbox_layer_028_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[47:44] @ (m_sbox_layer_028)[47:44])] = 0hex04) => (w_sbox_layer_028_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[47:44] @ (m_sbox_layer_028)[47:44])] = 0hex02) => (w_sbox_layer_028_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[51:48] @ (m_sbox_layer_028)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[51:48] @ (m_sbox_layer_028)[51:48])] = 0hex08) => (w_sbox_layer_028_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[51:48] @ (m_sbox_layer_028)[51:48])] = 0hex04) => (w_sbox_layer_028_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[51:48] @ (m_sbox_layer_028)[51:48])] = 0hex02) => (w_sbox_layer_028_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[55:52] @ (m_sbox_layer_028)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[55:52] @ (m_sbox_layer_028)[55:52])] = 0hex08) => (w_sbox_layer_028_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[55:52] @ (m_sbox_layer_028)[55:52])] = 0hex04) => (w_sbox_layer_028_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[55:52] @ (m_sbox_layer_028)[55:52])] = 0hex02) => (w_sbox_layer_028_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[59:56] @ (m_sbox_layer_028)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[59:56] @ (m_sbox_layer_028)[59:56])] = 0hex08) => (w_sbox_layer_028_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[59:56] @ (m_sbox_layer_028)[59:56])] = 0hex04) => (w_sbox_layer_028_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[59:56] @ (m_sbox_layer_028)[59:56])] = 0hex02) => (w_sbox_layer_028_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_027)[63:60] @ (m_sbox_layer_028)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[63:60] @ (m_sbox_layer_028)[63:60])] = 0hex08) => (w_sbox_layer_028_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[63:60] @ (m_sbox_layer_028)[63:60])] = 0hex04) => (w_sbox_layer_028_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_027)[63:60] @ (m_sbox_layer_028)[63:60])] = 0hex02) => (w_sbox_layer_028_s15 =
+  0hex0004)));
+
+% ROTATE | round_2/ROTATE | 64 bits
+ASSERT((m_rotate_029 = ((m_slice_024_b2)[60:0] @ (m_slice_024_b2)[63:61])));
+
+% SBOX_LAYER | round_2/SBOX_LAYER | 64 bits
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[3:0] @ (m_sbox_layer_030)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[3:0] @ (m_sbox_layer_030)[3:0])] = 0hex08) => (w_sbox_layer_030_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[3:0] @ (m_sbox_layer_030)[3:0])] = 0hex04) => (w_sbox_layer_030_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[3:0] @ (m_sbox_layer_030)[3:0])] = 0hex02) => (w_sbox_layer_030_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[7:4] @ (m_sbox_layer_030)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[7:4] @ (m_sbox_layer_030)[7:4])] = 0hex08) => (w_sbox_layer_030_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[7:4] @ (m_sbox_layer_030)[7:4])] = 0hex04) => (w_sbox_layer_030_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[7:4] @ (m_sbox_layer_030)[7:4])] = 0hex02) => (w_sbox_layer_030_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[11:8] @ (m_sbox_layer_030)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[11:8] @ (m_sbox_layer_030)[11:8])] = 0hex08) => (w_sbox_layer_030_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[11:8] @ (m_sbox_layer_030)[11:8])] = 0hex04) => (w_sbox_layer_030_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[11:8] @ (m_sbox_layer_030)[11:8])] = 0hex02) => (w_sbox_layer_030_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[15:12] @ (m_sbox_layer_030)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[15:12] @ (m_sbox_layer_030)[15:12])] = 0hex08) => (w_sbox_layer_030_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[15:12] @ (m_sbox_layer_030)[15:12])] = 0hex04) => (w_sbox_layer_030_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[15:12] @ (m_sbox_layer_030)[15:12])] = 0hex02) => (w_sbox_layer_030_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[19:16] @ (m_sbox_layer_030)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[19:16] @ (m_sbox_layer_030)[19:16])] = 0hex08) => (w_sbox_layer_030_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[19:16] @ (m_sbox_layer_030)[19:16])] = 0hex04) => (w_sbox_layer_030_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[19:16] @ (m_sbox_layer_030)[19:16])] = 0hex02) => (w_sbox_layer_030_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[23:20] @ (m_sbox_layer_030)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[23:20] @ (m_sbox_layer_030)[23:20])] = 0hex08) => (w_sbox_layer_030_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[23:20] @ (m_sbox_layer_030)[23:20])] = 0hex04) => (w_sbox_layer_030_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[23:20] @ (m_sbox_layer_030)[23:20])] = 0hex02) => (w_sbox_layer_030_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[27:24] @ (m_sbox_layer_030)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[27:24] @ (m_sbox_layer_030)[27:24])] = 0hex08) => (w_sbox_layer_030_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[27:24] @ (m_sbox_layer_030)[27:24])] = 0hex04) => (w_sbox_layer_030_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[27:24] @ (m_sbox_layer_030)[27:24])] = 0hex02) => (w_sbox_layer_030_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[31:28] @ (m_sbox_layer_030)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[31:28] @ (m_sbox_layer_030)[31:28])] = 0hex08) => (w_sbox_layer_030_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[31:28] @ (m_sbox_layer_030)[31:28])] = 0hex04) => (w_sbox_layer_030_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[31:28] @ (m_sbox_layer_030)[31:28])] = 0hex02) => (w_sbox_layer_030_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[35:32] @ (m_sbox_layer_030)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[35:32] @ (m_sbox_layer_030)[35:32])] = 0hex08) => (w_sbox_layer_030_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[35:32] @ (m_sbox_layer_030)[35:32])] = 0hex04) => (w_sbox_layer_030_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[35:32] @ (m_sbox_layer_030)[35:32])] = 0hex02) => (w_sbox_layer_030_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[39:36] @ (m_sbox_layer_030)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[39:36] @ (m_sbox_layer_030)[39:36])] = 0hex08) => (w_sbox_layer_030_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[39:36] @ (m_sbox_layer_030)[39:36])] = 0hex04) => (w_sbox_layer_030_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[39:36] @ (m_sbox_layer_030)[39:36])] = 0hex02) => (w_sbox_layer_030_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[43:40] @ (m_sbox_layer_030)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[43:40] @ (m_sbox_layer_030)[43:40])] = 0hex08) => (w_sbox_layer_030_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[43:40] @ (m_sbox_layer_030)[43:40])] = 0hex04) => (w_sbox_layer_030_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[43:40] @ (m_sbox_layer_030)[43:40])] = 0hex02) => (w_sbox_layer_030_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[47:44] @ (m_sbox_layer_030)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[47:44] @ (m_sbox_layer_030)[47:44])] = 0hex08) => (w_sbox_layer_030_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[47:44] @ (m_sbox_layer_030)[47:44])] = 0hex04) => (w_sbox_layer_030_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[47:44] @ (m_sbox_layer_030)[47:44])] = 0hex02) => (w_sbox_layer_030_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[51:48] @ (m_sbox_layer_030)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[51:48] @ (m_sbox_layer_030)[51:48])] = 0hex08) => (w_sbox_layer_030_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[51:48] @ (m_sbox_layer_030)[51:48])] = 0hex04) => (w_sbox_layer_030_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[51:48] @ (m_sbox_layer_030)[51:48])] = 0hex02) => (w_sbox_layer_030_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[55:52] @ (m_sbox_layer_030)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[55:52] @ (m_sbox_layer_030)[55:52])] = 0hex08) => (w_sbox_layer_030_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[55:52] @ (m_sbox_layer_030)[55:52])] = 0hex04) => (w_sbox_layer_030_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[55:52] @ (m_sbox_layer_030)[55:52])] = 0hex02) => (w_sbox_layer_030_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[59:56] @ (m_sbox_layer_030)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[59:56] @ (m_sbox_layer_030)[59:56])] = 0hex08) => (w_sbox_layer_030_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[59:56] @ (m_sbox_layer_030)[59:56])] = 0hex04) => (w_sbox_layer_030_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[59:56] @ (m_sbox_layer_030)[59:56])] = 0hex02) => (w_sbox_layer_030_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_029)[63:60] @ (m_sbox_layer_030)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[63:60] @ (m_sbox_layer_030)[63:60])] = 0hex08) => (w_sbox_layer_030_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[63:60] @ (m_sbox_layer_030)[63:60])] = 0hex04) => (w_sbox_layer_030_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_029)[63:60] @ (m_sbox_layer_030)[63:60])] = 0hex02) => (w_sbox_layer_030_s15 =
+  0hex0004)));
+% LOCAL MODEL ASSUMPTION: round_2/SBOX_LAYER: 非線形演算の入力の独立性を確認できません。共有入力・固定オペランド・再合流を含む共同差分モデルには未対応です
+
+% CONCAT | round_2/CONCAT | 128 bits
+ASSERT((m_concat_031 = (m_sbox_layer_030 @ m_sbox_layer_028)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_031 = BVXOR(m_concat_031_b1, m_concat_031_b2)));
+
+% SLICE | round_2/part_23/SLICE | 64 bits
+ASSERT((m_slice_032 = (m_concat_031_b1)[127:64]));
+ASSERT(((m_concat_031_b1)[63:0] = 0hex0000000000000000));
+
+% SLICE | round_2/part_23/SLICE | 64 bits
+ASSERT((m_slice_033 = (m_concat_031_b2)[63:0]));
+ASSERT(((m_concat_031_b2)[127:64] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_033 = BVXOR(m_slice_033_b1, m_slice_033_b2)));
+
+% XOR | round_2/part_23/XOR | 64 bits
+ASSERT((m_xor_034 = m_slice_032));
+ASSERT((m_xor_034 = m_slice_033_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_034 = BVXOR(m_xor_034_b1, m_xor_034_b2)));
+
+% ROTATE | round_2/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_035 = ((m_xor_034_b1)[60:0] @ (m_xor_034_b1)[63:61])));
+
+% XOR | round_2/part_23/XOR | 64 bits
+ASSERT((m_xor_036 = m_rotate_035));
+ASSERT((m_xor_036 = m_slice_033_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_036 = BVXOR(m_xor_036_b1, m_xor_036_b2)));
+
+% ROTATE | round_2/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_037 = ((m_xor_036_b1)[44:0] @ (m_xor_036_b1)[63:45])));
+
+% XOR | round_2/part_23/XOR | 64 bits
+ASSERT((m_xor_038 = m_xor_034_b2));
+ASSERT((m_xor_038 = m_rotate_037));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_038 = BVXOR(m_xor_038_b1, m_xor_038_b2)));
+
+% ROTATE | round_2/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_039 = ((m_xor_038_b1)[60:0] @ (m_xor_038_b1)[63:61])));
+
+% XOR | round_2/part_23/XOR | 64 bits
+ASSERT((m_xor_040 = m_rotate_039));
+ASSERT((m_xor_040 = m_xor_036_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_040 = BVXOR(m_xor_040_b1, m_xor_040_b2)));
+
+% ROTATE | round_2/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_041 = ((m_xor_040_b1)[44:0] @ (m_xor_040_b1)[63:45])));
+
+% XOR | round_2/part_23/XOR | 64 bits
+ASSERT((m_xor_042 = m_xor_038_b2));
+ASSERT((m_xor_042 = m_rotate_041));
+
+% XOR | round_2/part_23/XOR | 64 bits
+ASSERT((m_xor_043 = m_xor_042));
+ASSERT((m_xor_043 = m_xor_040_b2));
+
+% XOR | round_2/XOR | 64 bits
+ASSERT((m_xor_044 = m_xor_043));
+ASSERT((m_xor_044 = m_slice_025));
+
+% XOR | round_2/XOR | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_045 = m_xor_044));
+
+% CONCAT | round_2/左右を入れ替えて連結 | 128 bits
+ASSERT((m_concat_046 = (m_xor_045 @ m_xor_026_b2)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_046 = BVXOR(m_concat_046_b1, m_concat_046_b2)));
+
+% SLICE | round_3/左半分 L | 64 bits
+ASSERT((m_slice_047 = (m_concat_046_b1)[127:64]));
+ASSERT(((m_concat_046_b1)[63:0] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_047 = BVXOR(m_slice_047_b1, m_slice_047_b2)));
+
+% SLICE | round_3/右半分 R | 64 bits
+ASSERT((m_slice_048 = (m_concat_046_b2)[63:0]));
+ASSERT(((m_concat_046_b2)[127:64] = 0hex0000000000000000));
+
+% XOR | round_3/F: 鍵を加算 | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_049 = m_slice_047_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_049 = BVXOR(m_xor_049_b1, m_xor_049_b2)));
+
+% ROTATE | round_3/ROTATE | 64 bits
+ASSERT((m_rotate_050 = ((m_xor_049_b1)[44:0] @ (m_xor_049_b1)[63:45])));
+
+% SBOX_LAYER | round_3/F: S-box × 16 | 64 bits
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[3:0] @ (m_sbox_layer_051)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[3:0] @ (m_sbox_layer_051)[3:0])] = 0hex08) => (w_sbox_layer_051_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[3:0] @ (m_sbox_layer_051)[3:0])] = 0hex04) => (w_sbox_layer_051_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[3:0] @ (m_sbox_layer_051)[3:0])] = 0hex02) => (w_sbox_layer_051_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[7:4] @ (m_sbox_layer_051)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[7:4] @ (m_sbox_layer_051)[7:4])] = 0hex08) => (w_sbox_layer_051_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[7:4] @ (m_sbox_layer_051)[7:4])] = 0hex04) => (w_sbox_layer_051_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[7:4] @ (m_sbox_layer_051)[7:4])] = 0hex02) => (w_sbox_layer_051_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[11:8] @ (m_sbox_layer_051)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[11:8] @ (m_sbox_layer_051)[11:8])] = 0hex08) => (w_sbox_layer_051_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[11:8] @ (m_sbox_layer_051)[11:8])] = 0hex04) => (w_sbox_layer_051_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[11:8] @ (m_sbox_layer_051)[11:8])] = 0hex02) => (w_sbox_layer_051_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[15:12] @ (m_sbox_layer_051)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[15:12] @ (m_sbox_layer_051)[15:12])] = 0hex08) => (w_sbox_layer_051_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[15:12] @ (m_sbox_layer_051)[15:12])] = 0hex04) => (w_sbox_layer_051_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[15:12] @ (m_sbox_layer_051)[15:12])] = 0hex02) => (w_sbox_layer_051_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[19:16] @ (m_sbox_layer_051)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[19:16] @ (m_sbox_layer_051)[19:16])] = 0hex08) => (w_sbox_layer_051_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[19:16] @ (m_sbox_layer_051)[19:16])] = 0hex04) => (w_sbox_layer_051_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[19:16] @ (m_sbox_layer_051)[19:16])] = 0hex02) => (w_sbox_layer_051_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[23:20] @ (m_sbox_layer_051)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[23:20] @ (m_sbox_layer_051)[23:20])] = 0hex08) => (w_sbox_layer_051_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[23:20] @ (m_sbox_layer_051)[23:20])] = 0hex04) => (w_sbox_layer_051_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[23:20] @ (m_sbox_layer_051)[23:20])] = 0hex02) => (w_sbox_layer_051_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[27:24] @ (m_sbox_layer_051)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[27:24] @ (m_sbox_layer_051)[27:24])] = 0hex08) => (w_sbox_layer_051_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[27:24] @ (m_sbox_layer_051)[27:24])] = 0hex04) => (w_sbox_layer_051_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[27:24] @ (m_sbox_layer_051)[27:24])] = 0hex02) => (w_sbox_layer_051_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[31:28] @ (m_sbox_layer_051)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[31:28] @ (m_sbox_layer_051)[31:28])] = 0hex08) => (w_sbox_layer_051_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[31:28] @ (m_sbox_layer_051)[31:28])] = 0hex04) => (w_sbox_layer_051_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[31:28] @ (m_sbox_layer_051)[31:28])] = 0hex02) => (w_sbox_layer_051_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[35:32] @ (m_sbox_layer_051)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[35:32] @ (m_sbox_layer_051)[35:32])] = 0hex08) => (w_sbox_layer_051_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[35:32] @ (m_sbox_layer_051)[35:32])] = 0hex04) => (w_sbox_layer_051_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[35:32] @ (m_sbox_layer_051)[35:32])] = 0hex02) => (w_sbox_layer_051_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[39:36] @ (m_sbox_layer_051)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[39:36] @ (m_sbox_layer_051)[39:36])] = 0hex08) => (w_sbox_layer_051_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[39:36] @ (m_sbox_layer_051)[39:36])] = 0hex04) => (w_sbox_layer_051_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[39:36] @ (m_sbox_layer_051)[39:36])] = 0hex02) => (w_sbox_layer_051_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[43:40] @ (m_sbox_layer_051)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[43:40] @ (m_sbox_layer_051)[43:40])] = 0hex08) => (w_sbox_layer_051_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[43:40] @ (m_sbox_layer_051)[43:40])] = 0hex04) => (w_sbox_layer_051_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[43:40] @ (m_sbox_layer_051)[43:40])] = 0hex02) => (w_sbox_layer_051_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[47:44] @ (m_sbox_layer_051)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[47:44] @ (m_sbox_layer_051)[47:44])] = 0hex08) => (w_sbox_layer_051_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[47:44] @ (m_sbox_layer_051)[47:44])] = 0hex04) => (w_sbox_layer_051_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[47:44] @ (m_sbox_layer_051)[47:44])] = 0hex02) => (w_sbox_layer_051_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[51:48] @ (m_sbox_layer_051)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[51:48] @ (m_sbox_layer_051)[51:48])] = 0hex08) => (w_sbox_layer_051_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[51:48] @ (m_sbox_layer_051)[51:48])] = 0hex04) => (w_sbox_layer_051_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[51:48] @ (m_sbox_layer_051)[51:48])] = 0hex02) => (w_sbox_layer_051_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[55:52] @ (m_sbox_layer_051)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[55:52] @ (m_sbox_layer_051)[55:52])] = 0hex08) => (w_sbox_layer_051_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[55:52] @ (m_sbox_layer_051)[55:52])] = 0hex04) => (w_sbox_layer_051_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[55:52] @ (m_sbox_layer_051)[55:52])] = 0hex02) => (w_sbox_layer_051_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[59:56] @ (m_sbox_layer_051)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[59:56] @ (m_sbox_layer_051)[59:56])] = 0hex08) => (w_sbox_layer_051_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[59:56] @ (m_sbox_layer_051)[59:56])] = 0hex04) => (w_sbox_layer_051_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[59:56] @ (m_sbox_layer_051)[59:56])] = 0hex02) => (w_sbox_layer_051_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_050)[63:60] @ (m_sbox_layer_051)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[63:60] @ (m_sbox_layer_051)[63:60])] = 0hex08) => (w_sbox_layer_051_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[63:60] @ (m_sbox_layer_051)[63:60])] = 0hex04) => (w_sbox_layer_051_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_050)[63:60] @ (m_sbox_layer_051)[63:60])] = 0hex02) => (w_sbox_layer_051_s15 =
+  0hex0004)));
+
+% ROTATE | round_3/ROTATE | 64 bits
+ASSERT((m_rotate_052 = ((m_slice_047_b2)[60:0] @ (m_slice_047_b2)[63:61])));
+
+% SBOX_LAYER | round_3/SBOX_LAYER | 64 bits
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[3:0] @ (m_sbox_layer_053)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[3:0] @ (m_sbox_layer_053)[3:0])] = 0hex08) => (w_sbox_layer_053_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[3:0] @ (m_sbox_layer_053)[3:0])] = 0hex04) => (w_sbox_layer_053_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[3:0] @ (m_sbox_layer_053)[3:0])] = 0hex02) => (w_sbox_layer_053_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[7:4] @ (m_sbox_layer_053)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[7:4] @ (m_sbox_layer_053)[7:4])] = 0hex08) => (w_sbox_layer_053_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[7:4] @ (m_sbox_layer_053)[7:4])] = 0hex04) => (w_sbox_layer_053_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[7:4] @ (m_sbox_layer_053)[7:4])] = 0hex02) => (w_sbox_layer_053_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[11:8] @ (m_sbox_layer_053)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[11:8] @ (m_sbox_layer_053)[11:8])] = 0hex08) => (w_sbox_layer_053_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[11:8] @ (m_sbox_layer_053)[11:8])] = 0hex04) => (w_sbox_layer_053_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[11:8] @ (m_sbox_layer_053)[11:8])] = 0hex02) => (w_sbox_layer_053_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[15:12] @ (m_sbox_layer_053)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[15:12] @ (m_sbox_layer_053)[15:12])] = 0hex08) => (w_sbox_layer_053_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[15:12] @ (m_sbox_layer_053)[15:12])] = 0hex04) => (w_sbox_layer_053_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[15:12] @ (m_sbox_layer_053)[15:12])] = 0hex02) => (w_sbox_layer_053_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[19:16] @ (m_sbox_layer_053)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[19:16] @ (m_sbox_layer_053)[19:16])] = 0hex08) => (w_sbox_layer_053_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[19:16] @ (m_sbox_layer_053)[19:16])] = 0hex04) => (w_sbox_layer_053_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[19:16] @ (m_sbox_layer_053)[19:16])] = 0hex02) => (w_sbox_layer_053_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[23:20] @ (m_sbox_layer_053)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[23:20] @ (m_sbox_layer_053)[23:20])] = 0hex08) => (w_sbox_layer_053_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[23:20] @ (m_sbox_layer_053)[23:20])] = 0hex04) => (w_sbox_layer_053_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[23:20] @ (m_sbox_layer_053)[23:20])] = 0hex02) => (w_sbox_layer_053_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[27:24] @ (m_sbox_layer_053)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[27:24] @ (m_sbox_layer_053)[27:24])] = 0hex08) => (w_sbox_layer_053_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[27:24] @ (m_sbox_layer_053)[27:24])] = 0hex04) => (w_sbox_layer_053_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[27:24] @ (m_sbox_layer_053)[27:24])] = 0hex02) => (w_sbox_layer_053_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[31:28] @ (m_sbox_layer_053)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[31:28] @ (m_sbox_layer_053)[31:28])] = 0hex08) => (w_sbox_layer_053_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[31:28] @ (m_sbox_layer_053)[31:28])] = 0hex04) => (w_sbox_layer_053_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[31:28] @ (m_sbox_layer_053)[31:28])] = 0hex02) => (w_sbox_layer_053_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[35:32] @ (m_sbox_layer_053)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[35:32] @ (m_sbox_layer_053)[35:32])] = 0hex08) => (w_sbox_layer_053_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[35:32] @ (m_sbox_layer_053)[35:32])] = 0hex04) => (w_sbox_layer_053_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[35:32] @ (m_sbox_layer_053)[35:32])] = 0hex02) => (w_sbox_layer_053_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[39:36] @ (m_sbox_layer_053)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[39:36] @ (m_sbox_layer_053)[39:36])] = 0hex08) => (w_sbox_layer_053_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[39:36] @ (m_sbox_layer_053)[39:36])] = 0hex04) => (w_sbox_layer_053_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[39:36] @ (m_sbox_layer_053)[39:36])] = 0hex02) => (w_sbox_layer_053_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[43:40] @ (m_sbox_layer_053)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[43:40] @ (m_sbox_layer_053)[43:40])] = 0hex08) => (w_sbox_layer_053_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[43:40] @ (m_sbox_layer_053)[43:40])] = 0hex04) => (w_sbox_layer_053_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[43:40] @ (m_sbox_layer_053)[43:40])] = 0hex02) => (w_sbox_layer_053_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[47:44] @ (m_sbox_layer_053)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[47:44] @ (m_sbox_layer_053)[47:44])] = 0hex08) => (w_sbox_layer_053_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[47:44] @ (m_sbox_layer_053)[47:44])] = 0hex04) => (w_sbox_layer_053_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[47:44] @ (m_sbox_layer_053)[47:44])] = 0hex02) => (w_sbox_layer_053_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[51:48] @ (m_sbox_layer_053)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[51:48] @ (m_sbox_layer_053)[51:48])] = 0hex08) => (w_sbox_layer_053_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[51:48] @ (m_sbox_layer_053)[51:48])] = 0hex04) => (w_sbox_layer_053_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[51:48] @ (m_sbox_layer_053)[51:48])] = 0hex02) => (w_sbox_layer_053_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[55:52] @ (m_sbox_layer_053)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[55:52] @ (m_sbox_layer_053)[55:52])] = 0hex08) => (w_sbox_layer_053_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[55:52] @ (m_sbox_layer_053)[55:52])] = 0hex04) => (w_sbox_layer_053_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[55:52] @ (m_sbox_layer_053)[55:52])] = 0hex02) => (w_sbox_layer_053_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[59:56] @ (m_sbox_layer_053)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[59:56] @ (m_sbox_layer_053)[59:56])] = 0hex08) => (w_sbox_layer_053_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[59:56] @ (m_sbox_layer_053)[59:56])] = 0hex04) => (w_sbox_layer_053_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[59:56] @ (m_sbox_layer_053)[59:56])] = 0hex02) => (w_sbox_layer_053_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_052)[63:60] @ (m_sbox_layer_053)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[63:60] @ (m_sbox_layer_053)[63:60])] = 0hex08) => (w_sbox_layer_053_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[63:60] @ (m_sbox_layer_053)[63:60])] = 0hex04) => (w_sbox_layer_053_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_052)[63:60] @ (m_sbox_layer_053)[63:60])] = 0hex02) => (w_sbox_layer_053_s15 =
+  0hex0004)));
+% LOCAL MODEL ASSUMPTION: round_3/SBOX_LAYER: 非線形演算の入力の独立性を確認できません。共有入力・固定オペランド・再合流を含む共同差分モデルには未対応です
+
+% CONCAT | round_3/CONCAT | 128 bits
+ASSERT((m_concat_054 = (m_sbox_layer_053 @ m_sbox_layer_051)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_054 = BVXOR(m_concat_054_b1, m_concat_054_b2)));
+
+% SLICE | round_3/part_23/SLICE | 64 bits
+ASSERT((m_slice_055 = (m_concat_054_b1)[127:64]));
+ASSERT(((m_concat_054_b1)[63:0] = 0hex0000000000000000));
+
+% SLICE | round_3/part_23/SLICE | 64 bits
+ASSERT((m_slice_056 = (m_concat_054_b2)[63:0]));
+ASSERT(((m_concat_054_b2)[127:64] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_056 = BVXOR(m_slice_056_b1, m_slice_056_b2)));
+
+% XOR | round_3/part_23/XOR | 64 bits
+ASSERT((m_xor_057 = m_slice_055));
+ASSERT((m_xor_057 = m_slice_056_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_057 = BVXOR(m_xor_057_b1, m_xor_057_b2)));
+
+% ROTATE | round_3/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_058 = ((m_xor_057_b1)[60:0] @ (m_xor_057_b1)[63:61])));
+
+% XOR | round_3/part_23/XOR | 64 bits
+ASSERT((m_xor_059 = m_rotate_058));
+ASSERT((m_xor_059 = m_slice_056_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_059 = BVXOR(m_xor_059_b1, m_xor_059_b2)));
+
+% ROTATE | round_3/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_060 = ((m_xor_059_b1)[44:0] @ (m_xor_059_b1)[63:45])));
+
+% XOR | round_3/part_23/XOR | 64 bits
+ASSERT((m_xor_061 = m_xor_057_b2));
+ASSERT((m_xor_061 = m_rotate_060));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_061 = BVXOR(m_xor_061_b1, m_xor_061_b2)));
+
+% ROTATE | round_3/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_062 = ((m_xor_061_b1)[60:0] @ (m_xor_061_b1)[63:61])));
+
+% XOR | round_3/part_23/XOR | 64 bits
+ASSERT((m_xor_063 = m_rotate_062));
+ASSERT((m_xor_063 = m_xor_059_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_063 = BVXOR(m_xor_063_b1, m_xor_063_b2)));
+
+% ROTATE | round_3/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_064 = ((m_xor_063_b1)[44:0] @ (m_xor_063_b1)[63:45])));
+
+% XOR | round_3/part_23/XOR | 64 bits
+ASSERT((m_xor_065 = m_xor_061_b2));
+ASSERT((m_xor_065 = m_rotate_064));
+
+% XOR | round_3/part_23/XOR | 64 bits
+ASSERT((m_xor_066 = m_xor_065));
+ASSERT((m_xor_066 = m_xor_063_b2));
+
+% XOR | round_3/XOR | 64 bits
+ASSERT((m_xor_067 = m_xor_066));
+ASSERT((m_xor_067 = m_slice_048));
+
+% XOR | round_3/XOR | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_068 = m_xor_067));
+
+% CONCAT | round_3/左右を入れ替えて連結 | 128 bits
+ASSERT((m_concat_069 = (m_xor_068 @ m_xor_049_b2)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_069 = BVXOR(m_concat_069_b1, m_concat_069_b2)));
+
+% SLICE | round_4/左半分 L | 64 bits
+ASSERT((m_slice_070 = (m_concat_069_b1)[127:64]));
+ASSERT(((m_concat_069_b1)[63:0] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_070 = BVXOR(m_slice_070_b1, m_slice_070_b2)));
+
+% SLICE | round_4/右半分 R | 64 bits
+ASSERT((m_slice_071 = (m_concat_069_b2)[63:0]));
+ASSERT(((m_concat_069_b2)[127:64] = 0hex0000000000000000));
+
+% XOR | round_4/F: 鍵を加算 | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_072 = m_slice_070_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_072 = BVXOR(m_xor_072_b1, m_xor_072_b2)));
+
+% ROTATE | round_4/ROTATE | 64 bits
+ASSERT((m_rotate_073 = ((m_xor_072_b1)[44:0] @ (m_xor_072_b1)[63:45])));
+
+% SBOX_LAYER | round_4/F: S-box × 16 | 64 bits
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[3:0] @ (m_sbox_layer_074)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[3:0] @ (m_sbox_layer_074)[3:0])] = 0hex08) => (w_sbox_layer_074_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[3:0] @ (m_sbox_layer_074)[3:0])] = 0hex04) => (w_sbox_layer_074_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[3:0] @ (m_sbox_layer_074)[3:0])] = 0hex02) => (w_sbox_layer_074_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[7:4] @ (m_sbox_layer_074)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[7:4] @ (m_sbox_layer_074)[7:4])] = 0hex08) => (w_sbox_layer_074_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[7:4] @ (m_sbox_layer_074)[7:4])] = 0hex04) => (w_sbox_layer_074_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[7:4] @ (m_sbox_layer_074)[7:4])] = 0hex02) => (w_sbox_layer_074_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[11:8] @ (m_sbox_layer_074)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[11:8] @ (m_sbox_layer_074)[11:8])] = 0hex08) => (w_sbox_layer_074_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[11:8] @ (m_sbox_layer_074)[11:8])] = 0hex04) => (w_sbox_layer_074_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[11:8] @ (m_sbox_layer_074)[11:8])] = 0hex02) => (w_sbox_layer_074_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[15:12] @ (m_sbox_layer_074)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[15:12] @ (m_sbox_layer_074)[15:12])] = 0hex08) => (w_sbox_layer_074_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[15:12] @ (m_sbox_layer_074)[15:12])] = 0hex04) => (w_sbox_layer_074_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[15:12] @ (m_sbox_layer_074)[15:12])] = 0hex02) => (w_sbox_layer_074_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[19:16] @ (m_sbox_layer_074)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[19:16] @ (m_sbox_layer_074)[19:16])] = 0hex08) => (w_sbox_layer_074_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[19:16] @ (m_sbox_layer_074)[19:16])] = 0hex04) => (w_sbox_layer_074_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[19:16] @ (m_sbox_layer_074)[19:16])] = 0hex02) => (w_sbox_layer_074_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[23:20] @ (m_sbox_layer_074)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[23:20] @ (m_sbox_layer_074)[23:20])] = 0hex08) => (w_sbox_layer_074_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[23:20] @ (m_sbox_layer_074)[23:20])] = 0hex04) => (w_sbox_layer_074_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[23:20] @ (m_sbox_layer_074)[23:20])] = 0hex02) => (w_sbox_layer_074_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[27:24] @ (m_sbox_layer_074)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[27:24] @ (m_sbox_layer_074)[27:24])] = 0hex08) => (w_sbox_layer_074_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[27:24] @ (m_sbox_layer_074)[27:24])] = 0hex04) => (w_sbox_layer_074_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[27:24] @ (m_sbox_layer_074)[27:24])] = 0hex02) => (w_sbox_layer_074_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[31:28] @ (m_sbox_layer_074)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[31:28] @ (m_sbox_layer_074)[31:28])] = 0hex08) => (w_sbox_layer_074_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[31:28] @ (m_sbox_layer_074)[31:28])] = 0hex04) => (w_sbox_layer_074_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[31:28] @ (m_sbox_layer_074)[31:28])] = 0hex02) => (w_sbox_layer_074_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[35:32] @ (m_sbox_layer_074)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[35:32] @ (m_sbox_layer_074)[35:32])] = 0hex08) => (w_sbox_layer_074_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[35:32] @ (m_sbox_layer_074)[35:32])] = 0hex04) => (w_sbox_layer_074_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[35:32] @ (m_sbox_layer_074)[35:32])] = 0hex02) => (w_sbox_layer_074_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[39:36] @ (m_sbox_layer_074)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[39:36] @ (m_sbox_layer_074)[39:36])] = 0hex08) => (w_sbox_layer_074_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[39:36] @ (m_sbox_layer_074)[39:36])] = 0hex04) => (w_sbox_layer_074_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[39:36] @ (m_sbox_layer_074)[39:36])] = 0hex02) => (w_sbox_layer_074_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[43:40] @ (m_sbox_layer_074)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[43:40] @ (m_sbox_layer_074)[43:40])] = 0hex08) => (w_sbox_layer_074_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[43:40] @ (m_sbox_layer_074)[43:40])] = 0hex04) => (w_sbox_layer_074_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[43:40] @ (m_sbox_layer_074)[43:40])] = 0hex02) => (w_sbox_layer_074_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[47:44] @ (m_sbox_layer_074)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[47:44] @ (m_sbox_layer_074)[47:44])] = 0hex08) => (w_sbox_layer_074_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[47:44] @ (m_sbox_layer_074)[47:44])] = 0hex04) => (w_sbox_layer_074_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[47:44] @ (m_sbox_layer_074)[47:44])] = 0hex02) => (w_sbox_layer_074_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[51:48] @ (m_sbox_layer_074)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[51:48] @ (m_sbox_layer_074)[51:48])] = 0hex08) => (w_sbox_layer_074_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[51:48] @ (m_sbox_layer_074)[51:48])] = 0hex04) => (w_sbox_layer_074_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[51:48] @ (m_sbox_layer_074)[51:48])] = 0hex02) => (w_sbox_layer_074_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[55:52] @ (m_sbox_layer_074)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[55:52] @ (m_sbox_layer_074)[55:52])] = 0hex08) => (w_sbox_layer_074_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[55:52] @ (m_sbox_layer_074)[55:52])] = 0hex04) => (w_sbox_layer_074_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[55:52] @ (m_sbox_layer_074)[55:52])] = 0hex02) => (w_sbox_layer_074_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[59:56] @ (m_sbox_layer_074)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[59:56] @ (m_sbox_layer_074)[59:56])] = 0hex08) => (w_sbox_layer_074_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[59:56] @ (m_sbox_layer_074)[59:56])] = 0hex04) => (w_sbox_layer_074_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[59:56] @ (m_sbox_layer_074)[59:56])] = 0hex02) => (w_sbox_layer_074_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_073)[63:60] @ (m_sbox_layer_074)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[63:60] @ (m_sbox_layer_074)[63:60])] = 0hex08) => (w_sbox_layer_074_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[63:60] @ (m_sbox_layer_074)[63:60])] = 0hex04) => (w_sbox_layer_074_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_073)[63:60] @ (m_sbox_layer_074)[63:60])] = 0hex02) => (w_sbox_layer_074_s15 =
+  0hex0004)));
+
+% ROTATE | round_4/ROTATE | 64 bits
+ASSERT((m_rotate_075 = ((m_slice_070_b2)[60:0] @ (m_slice_070_b2)[63:61])));
+
+% SBOX_LAYER | round_4/SBOX_LAYER | 64 bits
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[3:0] @ (m_sbox_layer_076)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[3:0] @ (m_sbox_layer_076)[3:0])] = 0hex08) => (w_sbox_layer_076_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[3:0] @ (m_sbox_layer_076)[3:0])] = 0hex04) => (w_sbox_layer_076_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[3:0] @ (m_sbox_layer_076)[3:0])] = 0hex02) => (w_sbox_layer_076_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[7:4] @ (m_sbox_layer_076)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[7:4] @ (m_sbox_layer_076)[7:4])] = 0hex08) => (w_sbox_layer_076_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[7:4] @ (m_sbox_layer_076)[7:4])] = 0hex04) => (w_sbox_layer_076_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[7:4] @ (m_sbox_layer_076)[7:4])] = 0hex02) => (w_sbox_layer_076_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[11:8] @ (m_sbox_layer_076)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[11:8] @ (m_sbox_layer_076)[11:8])] = 0hex08) => (w_sbox_layer_076_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[11:8] @ (m_sbox_layer_076)[11:8])] = 0hex04) => (w_sbox_layer_076_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[11:8] @ (m_sbox_layer_076)[11:8])] = 0hex02) => (w_sbox_layer_076_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[15:12] @ (m_sbox_layer_076)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[15:12] @ (m_sbox_layer_076)[15:12])] = 0hex08) => (w_sbox_layer_076_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[15:12] @ (m_sbox_layer_076)[15:12])] = 0hex04) => (w_sbox_layer_076_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[15:12] @ (m_sbox_layer_076)[15:12])] = 0hex02) => (w_sbox_layer_076_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[19:16] @ (m_sbox_layer_076)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[19:16] @ (m_sbox_layer_076)[19:16])] = 0hex08) => (w_sbox_layer_076_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[19:16] @ (m_sbox_layer_076)[19:16])] = 0hex04) => (w_sbox_layer_076_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[19:16] @ (m_sbox_layer_076)[19:16])] = 0hex02) => (w_sbox_layer_076_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[23:20] @ (m_sbox_layer_076)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[23:20] @ (m_sbox_layer_076)[23:20])] = 0hex08) => (w_sbox_layer_076_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[23:20] @ (m_sbox_layer_076)[23:20])] = 0hex04) => (w_sbox_layer_076_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[23:20] @ (m_sbox_layer_076)[23:20])] = 0hex02) => (w_sbox_layer_076_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[27:24] @ (m_sbox_layer_076)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[27:24] @ (m_sbox_layer_076)[27:24])] = 0hex08) => (w_sbox_layer_076_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[27:24] @ (m_sbox_layer_076)[27:24])] = 0hex04) => (w_sbox_layer_076_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[27:24] @ (m_sbox_layer_076)[27:24])] = 0hex02) => (w_sbox_layer_076_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[31:28] @ (m_sbox_layer_076)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[31:28] @ (m_sbox_layer_076)[31:28])] = 0hex08) => (w_sbox_layer_076_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[31:28] @ (m_sbox_layer_076)[31:28])] = 0hex04) => (w_sbox_layer_076_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[31:28] @ (m_sbox_layer_076)[31:28])] = 0hex02) => (w_sbox_layer_076_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[35:32] @ (m_sbox_layer_076)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[35:32] @ (m_sbox_layer_076)[35:32])] = 0hex08) => (w_sbox_layer_076_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[35:32] @ (m_sbox_layer_076)[35:32])] = 0hex04) => (w_sbox_layer_076_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[35:32] @ (m_sbox_layer_076)[35:32])] = 0hex02) => (w_sbox_layer_076_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[39:36] @ (m_sbox_layer_076)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[39:36] @ (m_sbox_layer_076)[39:36])] = 0hex08) => (w_sbox_layer_076_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[39:36] @ (m_sbox_layer_076)[39:36])] = 0hex04) => (w_sbox_layer_076_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[39:36] @ (m_sbox_layer_076)[39:36])] = 0hex02) => (w_sbox_layer_076_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[43:40] @ (m_sbox_layer_076)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[43:40] @ (m_sbox_layer_076)[43:40])] = 0hex08) => (w_sbox_layer_076_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[43:40] @ (m_sbox_layer_076)[43:40])] = 0hex04) => (w_sbox_layer_076_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[43:40] @ (m_sbox_layer_076)[43:40])] = 0hex02) => (w_sbox_layer_076_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[47:44] @ (m_sbox_layer_076)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[47:44] @ (m_sbox_layer_076)[47:44])] = 0hex08) => (w_sbox_layer_076_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[47:44] @ (m_sbox_layer_076)[47:44])] = 0hex04) => (w_sbox_layer_076_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[47:44] @ (m_sbox_layer_076)[47:44])] = 0hex02) => (w_sbox_layer_076_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[51:48] @ (m_sbox_layer_076)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[51:48] @ (m_sbox_layer_076)[51:48])] = 0hex08) => (w_sbox_layer_076_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[51:48] @ (m_sbox_layer_076)[51:48])] = 0hex04) => (w_sbox_layer_076_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[51:48] @ (m_sbox_layer_076)[51:48])] = 0hex02) => (w_sbox_layer_076_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[55:52] @ (m_sbox_layer_076)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[55:52] @ (m_sbox_layer_076)[55:52])] = 0hex08) => (w_sbox_layer_076_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[55:52] @ (m_sbox_layer_076)[55:52])] = 0hex04) => (w_sbox_layer_076_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[55:52] @ (m_sbox_layer_076)[55:52])] = 0hex02) => (w_sbox_layer_076_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[59:56] @ (m_sbox_layer_076)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[59:56] @ (m_sbox_layer_076)[59:56])] = 0hex08) => (w_sbox_layer_076_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[59:56] @ (m_sbox_layer_076)[59:56])] = 0hex04) => (w_sbox_layer_076_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[59:56] @ (m_sbox_layer_076)[59:56])] = 0hex02) => (w_sbox_layer_076_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_075)[63:60] @ (m_sbox_layer_076)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[63:60] @ (m_sbox_layer_076)[63:60])] = 0hex08) => (w_sbox_layer_076_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[63:60] @ (m_sbox_layer_076)[63:60])] = 0hex04) => (w_sbox_layer_076_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_075)[63:60] @ (m_sbox_layer_076)[63:60])] = 0hex02) => (w_sbox_layer_076_s15 =
+  0hex0004)));
+% LOCAL MODEL ASSUMPTION: round_4/SBOX_LAYER: 非線形演算の入力の独立性を確認できません。共有入力・固定オペランド・再合流を含む共同差分モデルには未対応です
+
+% CONCAT | round_4/CONCAT | 128 bits
+ASSERT((m_concat_077 = (m_sbox_layer_076 @ m_sbox_layer_074)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_077 = BVXOR(m_concat_077_b1, m_concat_077_b2)));
+
+% SLICE | round_4/part_23/SLICE | 64 bits
+ASSERT((m_slice_078 = (m_concat_077_b1)[127:64]));
+ASSERT(((m_concat_077_b1)[63:0] = 0hex0000000000000000));
+
+% SLICE | round_4/part_23/SLICE | 64 bits
+ASSERT((m_slice_079 = (m_concat_077_b2)[63:0]));
+ASSERT(((m_concat_077_b2)[127:64] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_079 = BVXOR(m_slice_079_b1, m_slice_079_b2)));
+
+% XOR | round_4/part_23/XOR | 64 bits
+ASSERT((m_xor_080 = m_slice_078));
+ASSERT((m_xor_080 = m_slice_079_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_080 = BVXOR(m_xor_080_b1, m_xor_080_b2)));
+
+% ROTATE | round_4/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_081 = ((m_xor_080_b1)[60:0] @ (m_xor_080_b1)[63:61])));
+
+% XOR | round_4/part_23/XOR | 64 bits
+ASSERT((m_xor_082 = m_rotate_081));
+ASSERT((m_xor_082 = m_slice_079_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_082 = BVXOR(m_xor_082_b1, m_xor_082_b2)));
+
+% ROTATE | round_4/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_083 = ((m_xor_082_b1)[44:0] @ (m_xor_082_b1)[63:45])));
+
+% XOR | round_4/part_23/XOR | 64 bits
+ASSERT((m_xor_084 = m_xor_080_b2));
+ASSERT((m_xor_084 = m_rotate_083));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_084 = BVXOR(m_xor_084_b1, m_xor_084_b2)));
+
+% ROTATE | round_4/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_085 = ((m_xor_084_b1)[60:0] @ (m_xor_084_b1)[63:61])));
+
+% XOR | round_4/part_23/XOR | 64 bits
+ASSERT((m_xor_086 = m_rotate_085));
+ASSERT((m_xor_086 = m_xor_082_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_086 = BVXOR(m_xor_086_b1, m_xor_086_b2)));
+
+% ROTATE | round_4/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_087 = ((m_xor_086_b1)[44:0] @ (m_xor_086_b1)[63:45])));
+
+% XOR | round_4/part_23/XOR | 64 bits
+ASSERT((m_xor_088 = m_xor_084_b2));
+ASSERT((m_xor_088 = m_rotate_087));
+
+% XOR | round_4/part_23/XOR | 64 bits
+ASSERT((m_xor_089 = m_xor_088));
+ASSERT((m_xor_089 = m_xor_086_b2));
+
+% XOR | round_4/XOR | 64 bits
+ASSERT((m_xor_090 = m_xor_089));
+ASSERT((m_xor_090 = m_slice_071));
+
+% XOR | round_4/XOR | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_091 = m_xor_090));
+
+% CONCAT | round_4/左右を入れ替えて連結 | 128 bits
+ASSERT((m_concat_092 = (m_xor_091 @ m_xor_072_b2)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_092 = BVXOR(m_concat_092_b1, m_concat_092_b2)));
+
+% SLICE | round_5/左半分 L | 64 bits
+ASSERT((m_slice_093 = (m_concat_092_b1)[127:64]));
+ASSERT(((m_concat_092_b1)[63:0] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_093 = BVXOR(m_slice_093_b1, m_slice_093_b2)));
+
+% SLICE | round_5/右半分 R | 64 bits
+ASSERT((m_slice_094 = (m_concat_092_b2)[63:0]));
+ASSERT(((m_concat_092_b2)[127:64] = 0hex0000000000000000));
+
+% XOR | round_5/F: 鍵を加算 | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_095 = m_slice_093_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_095 = BVXOR(m_xor_095_b1, m_xor_095_b2)));
+
+% ROTATE | round_5/ROTATE | 64 bits
+ASSERT((m_rotate_096 = ((m_xor_095_b1)[44:0] @ (m_xor_095_b1)[63:45])));
+
+% SBOX_LAYER | round_5/F: S-box × 16 | 64 bits
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[3:0] @ (m_sbox_layer_097)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[3:0] @ (m_sbox_layer_097)[3:0])] = 0hex08) => (w_sbox_layer_097_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[3:0] @ (m_sbox_layer_097)[3:0])] = 0hex04) => (w_sbox_layer_097_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[3:0] @ (m_sbox_layer_097)[3:0])] = 0hex02) => (w_sbox_layer_097_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[7:4] @ (m_sbox_layer_097)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[7:4] @ (m_sbox_layer_097)[7:4])] = 0hex08) => (w_sbox_layer_097_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[7:4] @ (m_sbox_layer_097)[7:4])] = 0hex04) => (w_sbox_layer_097_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[7:4] @ (m_sbox_layer_097)[7:4])] = 0hex02) => (w_sbox_layer_097_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[11:8] @ (m_sbox_layer_097)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[11:8] @ (m_sbox_layer_097)[11:8])] = 0hex08) => (w_sbox_layer_097_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[11:8] @ (m_sbox_layer_097)[11:8])] = 0hex04) => (w_sbox_layer_097_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[11:8] @ (m_sbox_layer_097)[11:8])] = 0hex02) => (w_sbox_layer_097_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[15:12] @ (m_sbox_layer_097)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[15:12] @ (m_sbox_layer_097)[15:12])] = 0hex08) => (w_sbox_layer_097_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[15:12] @ (m_sbox_layer_097)[15:12])] = 0hex04) => (w_sbox_layer_097_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[15:12] @ (m_sbox_layer_097)[15:12])] = 0hex02) => (w_sbox_layer_097_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[19:16] @ (m_sbox_layer_097)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[19:16] @ (m_sbox_layer_097)[19:16])] = 0hex08) => (w_sbox_layer_097_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[19:16] @ (m_sbox_layer_097)[19:16])] = 0hex04) => (w_sbox_layer_097_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[19:16] @ (m_sbox_layer_097)[19:16])] = 0hex02) => (w_sbox_layer_097_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[23:20] @ (m_sbox_layer_097)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[23:20] @ (m_sbox_layer_097)[23:20])] = 0hex08) => (w_sbox_layer_097_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[23:20] @ (m_sbox_layer_097)[23:20])] = 0hex04) => (w_sbox_layer_097_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[23:20] @ (m_sbox_layer_097)[23:20])] = 0hex02) => (w_sbox_layer_097_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[27:24] @ (m_sbox_layer_097)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[27:24] @ (m_sbox_layer_097)[27:24])] = 0hex08) => (w_sbox_layer_097_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[27:24] @ (m_sbox_layer_097)[27:24])] = 0hex04) => (w_sbox_layer_097_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[27:24] @ (m_sbox_layer_097)[27:24])] = 0hex02) => (w_sbox_layer_097_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[31:28] @ (m_sbox_layer_097)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[31:28] @ (m_sbox_layer_097)[31:28])] = 0hex08) => (w_sbox_layer_097_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[31:28] @ (m_sbox_layer_097)[31:28])] = 0hex04) => (w_sbox_layer_097_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[31:28] @ (m_sbox_layer_097)[31:28])] = 0hex02) => (w_sbox_layer_097_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[35:32] @ (m_sbox_layer_097)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[35:32] @ (m_sbox_layer_097)[35:32])] = 0hex08) => (w_sbox_layer_097_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[35:32] @ (m_sbox_layer_097)[35:32])] = 0hex04) => (w_sbox_layer_097_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[35:32] @ (m_sbox_layer_097)[35:32])] = 0hex02) => (w_sbox_layer_097_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[39:36] @ (m_sbox_layer_097)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[39:36] @ (m_sbox_layer_097)[39:36])] = 0hex08) => (w_sbox_layer_097_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[39:36] @ (m_sbox_layer_097)[39:36])] = 0hex04) => (w_sbox_layer_097_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[39:36] @ (m_sbox_layer_097)[39:36])] = 0hex02) => (w_sbox_layer_097_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[43:40] @ (m_sbox_layer_097)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[43:40] @ (m_sbox_layer_097)[43:40])] = 0hex08) => (w_sbox_layer_097_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[43:40] @ (m_sbox_layer_097)[43:40])] = 0hex04) => (w_sbox_layer_097_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[43:40] @ (m_sbox_layer_097)[43:40])] = 0hex02) => (w_sbox_layer_097_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[47:44] @ (m_sbox_layer_097)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[47:44] @ (m_sbox_layer_097)[47:44])] = 0hex08) => (w_sbox_layer_097_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[47:44] @ (m_sbox_layer_097)[47:44])] = 0hex04) => (w_sbox_layer_097_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[47:44] @ (m_sbox_layer_097)[47:44])] = 0hex02) => (w_sbox_layer_097_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[51:48] @ (m_sbox_layer_097)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[51:48] @ (m_sbox_layer_097)[51:48])] = 0hex08) => (w_sbox_layer_097_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[51:48] @ (m_sbox_layer_097)[51:48])] = 0hex04) => (w_sbox_layer_097_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[51:48] @ (m_sbox_layer_097)[51:48])] = 0hex02) => (w_sbox_layer_097_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[55:52] @ (m_sbox_layer_097)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[55:52] @ (m_sbox_layer_097)[55:52])] = 0hex08) => (w_sbox_layer_097_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[55:52] @ (m_sbox_layer_097)[55:52])] = 0hex04) => (w_sbox_layer_097_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[55:52] @ (m_sbox_layer_097)[55:52])] = 0hex02) => (w_sbox_layer_097_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[59:56] @ (m_sbox_layer_097)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[59:56] @ (m_sbox_layer_097)[59:56])] = 0hex08) => (w_sbox_layer_097_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[59:56] @ (m_sbox_layer_097)[59:56])] = 0hex04) => (w_sbox_layer_097_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[59:56] @ (m_sbox_layer_097)[59:56])] = 0hex02) => (w_sbox_layer_097_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_096)[63:60] @ (m_sbox_layer_097)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[63:60] @ (m_sbox_layer_097)[63:60])] = 0hex08) => (w_sbox_layer_097_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[63:60] @ (m_sbox_layer_097)[63:60])] = 0hex04) => (w_sbox_layer_097_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_096)[63:60] @ (m_sbox_layer_097)[63:60])] = 0hex02) => (w_sbox_layer_097_s15 =
+  0hex0004)));
+
+% ROTATE | round_5/ROTATE | 64 bits
+ASSERT((m_rotate_098 = ((m_slice_093_b2)[60:0] @ (m_slice_093_b2)[63:61])));
+
+% SBOX_LAYER | round_5/SBOX_LAYER | 64 bits
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[3:0] @ (m_sbox_layer_099)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[3:0] @ (m_sbox_layer_099)[3:0])] = 0hex08) => (w_sbox_layer_099_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[3:0] @ (m_sbox_layer_099)[3:0])] = 0hex04) => (w_sbox_layer_099_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[3:0] @ (m_sbox_layer_099)[3:0])] = 0hex02) => (w_sbox_layer_099_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[7:4] @ (m_sbox_layer_099)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[7:4] @ (m_sbox_layer_099)[7:4])] = 0hex08) => (w_sbox_layer_099_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[7:4] @ (m_sbox_layer_099)[7:4])] = 0hex04) => (w_sbox_layer_099_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[7:4] @ (m_sbox_layer_099)[7:4])] = 0hex02) => (w_sbox_layer_099_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[11:8] @ (m_sbox_layer_099)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[11:8] @ (m_sbox_layer_099)[11:8])] = 0hex08) => (w_sbox_layer_099_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[11:8] @ (m_sbox_layer_099)[11:8])] = 0hex04) => (w_sbox_layer_099_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[11:8] @ (m_sbox_layer_099)[11:8])] = 0hex02) => (w_sbox_layer_099_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[15:12] @ (m_sbox_layer_099)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[15:12] @ (m_sbox_layer_099)[15:12])] = 0hex08) => (w_sbox_layer_099_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[15:12] @ (m_sbox_layer_099)[15:12])] = 0hex04) => (w_sbox_layer_099_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[15:12] @ (m_sbox_layer_099)[15:12])] = 0hex02) => (w_sbox_layer_099_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[19:16] @ (m_sbox_layer_099)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[19:16] @ (m_sbox_layer_099)[19:16])] = 0hex08) => (w_sbox_layer_099_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[19:16] @ (m_sbox_layer_099)[19:16])] = 0hex04) => (w_sbox_layer_099_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[19:16] @ (m_sbox_layer_099)[19:16])] = 0hex02) => (w_sbox_layer_099_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[23:20] @ (m_sbox_layer_099)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[23:20] @ (m_sbox_layer_099)[23:20])] = 0hex08) => (w_sbox_layer_099_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[23:20] @ (m_sbox_layer_099)[23:20])] = 0hex04) => (w_sbox_layer_099_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[23:20] @ (m_sbox_layer_099)[23:20])] = 0hex02) => (w_sbox_layer_099_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[27:24] @ (m_sbox_layer_099)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[27:24] @ (m_sbox_layer_099)[27:24])] = 0hex08) => (w_sbox_layer_099_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[27:24] @ (m_sbox_layer_099)[27:24])] = 0hex04) => (w_sbox_layer_099_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[27:24] @ (m_sbox_layer_099)[27:24])] = 0hex02) => (w_sbox_layer_099_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[31:28] @ (m_sbox_layer_099)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[31:28] @ (m_sbox_layer_099)[31:28])] = 0hex08) => (w_sbox_layer_099_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[31:28] @ (m_sbox_layer_099)[31:28])] = 0hex04) => (w_sbox_layer_099_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[31:28] @ (m_sbox_layer_099)[31:28])] = 0hex02) => (w_sbox_layer_099_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[35:32] @ (m_sbox_layer_099)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[35:32] @ (m_sbox_layer_099)[35:32])] = 0hex08) => (w_sbox_layer_099_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[35:32] @ (m_sbox_layer_099)[35:32])] = 0hex04) => (w_sbox_layer_099_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[35:32] @ (m_sbox_layer_099)[35:32])] = 0hex02) => (w_sbox_layer_099_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[39:36] @ (m_sbox_layer_099)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[39:36] @ (m_sbox_layer_099)[39:36])] = 0hex08) => (w_sbox_layer_099_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[39:36] @ (m_sbox_layer_099)[39:36])] = 0hex04) => (w_sbox_layer_099_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[39:36] @ (m_sbox_layer_099)[39:36])] = 0hex02) => (w_sbox_layer_099_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[43:40] @ (m_sbox_layer_099)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[43:40] @ (m_sbox_layer_099)[43:40])] = 0hex08) => (w_sbox_layer_099_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[43:40] @ (m_sbox_layer_099)[43:40])] = 0hex04) => (w_sbox_layer_099_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[43:40] @ (m_sbox_layer_099)[43:40])] = 0hex02) => (w_sbox_layer_099_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[47:44] @ (m_sbox_layer_099)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[47:44] @ (m_sbox_layer_099)[47:44])] = 0hex08) => (w_sbox_layer_099_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[47:44] @ (m_sbox_layer_099)[47:44])] = 0hex04) => (w_sbox_layer_099_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[47:44] @ (m_sbox_layer_099)[47:44])] = 0hex02) => (w_sbox_layer_099_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[51:48] @ (m_sbox_layer_099)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[51:48] @ (m_sbox_layer_099)[51:48])] = 0hex08) => (w_sbox_layer_099_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[51:48] @ (m_sbox_layer_099)[51:48])] = 0hex04) => (w_sbox_layer_099_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[51:48] @ (m_sbox_layer_099)[51:48])] = 0hex02) => (w_sbox_layer_099_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[55:52] @ (m_sbox_layer_099)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[55:52] @ (m_sbox_layer_099)[55:52])] = 0hex08) => (w_sbox_layer_099_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[55:52] @ (m_sbox_layer_099)[55:52])] = 0hex04) => (w_sbox_layer_099_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[55:52] @ (m_sbox_layer_099)[55:52])] = 0hex02) => (w_sbox_layer_099_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[59:56] @ (m_sbox_layer_099)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[59:56] @ (m_sbox_layer_099)[59:56])] = 0hex08) => (w_sbox_layer_099_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[59:56] @ (m_sbox_layer_099)[59:56])] = 0hex04) => (w_sbox_layer_099_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[59:56] @ (m_sbox_layer_099)[59:56])] = 0hex02) => (w_sbox_layer_099_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_098)[63:60] @ (m_sbox_layer_099)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[63:60] @ (m_sbox_layer_099)[63:60])] = 0hex08) => (w_sbox_layer_099_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[63:60] @ (m_sbox_layer_099)[63:60])] = 0hex04) => (w_sbox_layer_099_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_098)[63:60] @ (m_sbox_layer_099)[63:60])] = 0hex02) => (w_sbox_layer_099_s15 =
+  0hex0004)));
+% LOCAL MODEL ASSUMPTION: round_5/SBOX_LAYER: 非線形演算の入力の独立性を確認できません。共有入力・固定オペランド・再合流を含む共同差分モデルには未対応です
+
+% CONCAT | round_5/CONCAT | 128 bits
+ASSERT((m_concat_100 = (m_sbox_layer_099 @ m_sbox_layer_097)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_100 = BVXOR(m_concat_100_b1, m_concat_100_b2)));
+
+% SLICE | round_5/part_23/SLICE | 64 bits
+ASSERT((m_slice_101 = (m_concat_100_b1)[127:64]));
+ASSERT(((m_concat_100_b1)[63:0] = 0hex0000000000000000));
+
+% SLICE | round_5/part_23/SLICE | 64 bits
+ASSERT((m_slice_102 = (m_concat_100_b2)[63:0]));
+ASSERT(((m_concat_100_b2)[127:64] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_102 = BVXOR(m_slice_102_b1, m_slice_102_b2)));
+
+% XOR | round_5/part_23/XOR | 64 bits
+ASSERT((m_xor_103 = m_slice_101));
+ASSERT((m_xor_103 = m_slice_102_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_103 = BVXOR(m_xor_103_b1, m_xor_103_b2)));
+
+% ROTATE | round_5/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_104 = ((m_xor_103_b1)[60:0] @ (m_xor_103_b1)[63:61])));
+
+% XOR | round_5/part_23/XOR | 64 bits
+ASSERT((m_xor_105 = m_rotate_104));
+ASSERT((m_xor_105 = m_slice_102_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_105 = BVXOR(m_xor_105_b1, m_xor_105_b2)));
+
+% ROTATE | round_5/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_106 = ((m_xor_105_b1)[44:0] @ (m_xor_105_b1)[63:45])));
+
+% XOR | round_5/part_23/XOR | 64 bits
+ASSERT((m_xor_107 = m_xor_103_b2));
+ASSERT((m_xor_107 = m_rotate_106));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_107 = BVXOR(m_xor_107_b1, m_xor_107_b2)));
+
+% ROTATE | round_5/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_108 = ((m_xor_107_b1)[60:0] @ (m_xor_107_b1)[63:61])));
+
+% XOR | round_5/part_23/XOR | 64 bits
+ASSERT((m_xor_109 = m_rotate_108));
+ASSERT((m_xor_109 = m_xor_105_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_109 = BVXOR(m_xor_109_b1, m_xor_109_b2)));
+
+% ROTATE | round_5/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_110 = ((m_xor_109_b1)[44:0] @ (m_xor_109_b1)[63:45])));
+
+% XOR | round_5/part_23/XOR | 64 bits
+ASSERT((m_xor_111 = m_xor_107_b2));
+ASSERT((m_xor_111 = m_rotate_110));
+
+% XOR | round_5/part_23/XOR | 64 bits
+ASSERT((m_xor_112 = m_xor_111));
+ASSERT((m_xor_112 = m_xor_109_b2));
+
+% XOR | round_5/XOR | 64 bits
+ASSERT((m_xor_113 = m_xor_112));
+ASSERT((m_xor_113 = m_slice_094));
+
+% XOR | round_5/XOR | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_114 = m_xor_113));
+
+% CONCAT | round_5/左右を入れ替えて連結 | 128 bits
+ASSERT((m_concat_115 = (m_xor_114 @ m_xor_095_b2)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_115 = BVXOR(m_concat_115_b1, m_concat_115_b2)));
+
+% SLICE | round_6/左半分 L | 64 bits
+ASSERT((m_slice_116 = (m_concat_115_b1)[127:64]));
+ASSERT(((m_concat_115_b1)[63:0] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_116 = BVXOR(m_slice_116_b1, m_slice_116_b2)));
+
+% SLICE | round_6/右半分 R | 64 bits
+ASSERT((m_slice_117 = (m_concat_115_b2)[63:0]));
+ASSERT(((m_concat_115_b2)[127:64] = 0hex0000000000000000));
+
+% XOR | round_6/F: 鍵を加算 | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_118 = m_slice_116_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_118 = BVXOR(m_xor_118_b1, m_xor_118_b2)));
+
+% ROTATE | round_6/ROTATE | 64 bits
+ASSERT((m_rotate_119 = ((m_xor_118_b1)[44:0] @ (m_xor_118_b1)[63:45])));
+
+% SBOX_LAYER | round_6/F: S-box × 16 | 64 bits
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[3:0] @ (m_sbox_layer_120)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[3:0] @ (m_sbox_layer_120)[3:0])] = 0hex08) => (w_sbox_layer_120_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[3:0] @ (m_sbox_layer_120)[3:0])] = 0hex04) => (w_sbox_layer_120_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[3:0] @ (m_sbox_layer_120)[3:0])] = 0hex02) => (w_sbox_layer_120_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[7:4] @ (m_sbox_layer_120)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[7:4] @ (m_sbox_layer_120)[7:4])] = 0hex08) => (w_sbox_layer_120_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[7:4] @ (m_sbox_layer_120)[7:4])] = 0hex04) => (w_sbox_layer_120_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[7:4] @ (m_sbox_layer_120)[7:4])] = 0hex02) => (w_sbox_layer_120_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[11:8] @ (m_sbox_layer_120)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[11:8] @ (m_sbox_layer_120)[11:8])] = 0hex08) => (w_sbox_layer_120_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[11:8] @ (m_sbox_layer_120)[11:8])] = 0hex04) => (w_sbox_layer_120_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[11:8] @ (m_sbox_layer_120)[11:8])] = 0hex02) => (w_sbox_layer_120_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[15:12] @ (m_sbox_layer_120)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[15:12] @ (m_sbox_layer_120)[15:12])] = 0hex08) => (w_sbox_layer_120_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[15:12] @ (m_sbox_layer_120)[15:12])] = 0hex04) => (w_sbox_layer_120_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[15:12] @ (m_sbox_layer_120)[15:12])] = 0hex02) => (w_sbox_layer_120_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[19:16] @ (m_sbox_layer_120)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[19:16] @ (m_sbox_layer_120)[19:16])] = 0hex08) => (w_sbox_layer_120_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[19:16] @ (m_sbox_layer_120)[19:16])] = 0hex04) => (w_sbox_layer_120_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[19:16] @ (m_sbox_layer_120)[19:16])] = 0hex02) => (w_sbox_layer_120_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[23:20] @ (m_sbox_layer_120)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[23:20] @ (m_sbox_layer_120)[23:20])] = 0hex08) => (w_sbox_layer_120_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[23:20] @ (m_sbox_layer_120)[23:20])] = 0hex04) => (w_sbox_layer_120_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[23:20] @ (m_sbox_layer_120)[23:20])] = 0hex02) => (w_sbox_layer_120_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[27:24] @ (m_sbox_layer_120)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[27:24] @ (m_sbox_layer_120)[27:24])] = 0hex08) => (w_sbox_layer_120_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[27:24] @ (m_sbox_layer_120)[27:24])] = 0hex04) => (w_sbox_layer_120_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[27:24] @ (m_sbox_layer_120)[27:24])] = 0hex02) => (w_sbox_layer_120_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[31:28] @ (m_sbox_layer_120)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[31:28] @ (m_sbox_layer_120)[31:28])] = 0hex08) => (w_sbox_layer_120_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[31:28] @ (m_sbox_layer_120)[31:28])] = 0hex04) => (w_sbox_layer_120_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[31:28] @ (m_sbox_layer_120)[31:28])] = 0hex02) => (w_sbox_layer_120_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[35:32] @ (m_sbox_layer_120)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[35:32] @ (m_sbox_layer_120)[35:32])] = 0hex08) => (w_sbox_layer_120_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[35:32] @ (m_sbox_layer_120)[35:32])] = 0hex04) => (w_sbox_layer_120_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[35:32] @ (m_sbox_layer_120)[35:32])] = 0hex02) => (w_sbox_layer_120_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[39:36] @ (m_sbox_layer_120)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[39:36] @ (m_sbox_layer_120)[39:36])] = 0hex08) => (w_sbox_layer_120_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[39:36] @ (m_sbox_layer_120)[39:36])] = 0hex04) => (w_sbox_layer_120_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[39:36] @ (m_sbox_layer_120)[39:36])] = 0hex02) => (w_sbox_layer_120_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[43:40] @ (m_sbox_layer_120)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[43:40] @ (m_sbox_layer_120)[43:40])] = 0hex08) => (w_sbox_layer_120_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[43:40] @ (m_sbox_layer_120)[43:40])] = 0hex04) => (w_sbox_layer_120_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[43:40] @ (m_sbox_layer_120)[43:40])] = 0hex02) => (w_sbox_layer_120_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[47:44] @ (m_sbox_layer_120)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[47:44] @ (m_sbox_layer_120)[47:44])] = 0hex08) => (w_sbox_layer_120_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[47:44] @ (m_sbox_layer_120)[47:44])] = 0hex04) => (w_sbox_layer_120_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[47:44] @ (m_sbox_layer_120)[47:44])] = 0hex02) => (w_sbox_layer_120_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[51:48] @ (m_sbox_layer_120)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[51:48] @ (m_sbox_layer_120)[51:48])] = 0hex08) => (w_sbox_layer_120_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[51:48] @ (m_sbox_layer_120)[51:48])] = 0hex04) => (w_sbox_layer_120_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[51:48] @ (m_sbox_layer_120)[51:48])] = 0hex02) => (w_sbox_layer_120_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[55:52] @ (m_sbox_layer_120)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[55:52] @ (m_sbox_layer_120)[55:52])] = 0hex08) => (w_sbox_layer_120_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[55:52] @ (m_sbox_layer_120)[55:52])] = 0hex04) => (w_sbox_layer_120_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[55:52] @ (m_sbox_layer_120)[55:52])] = 0hex02) => (w_sbox_layer_120_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[59:56] @ (m_sbox_layer_120)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[59:56] @ (m_sbox_layer_120)[59:56])] = 0hex08) => (w_sbox_layer_120_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[59:56] @ (m_sbox_layer_120)[59:56])] = 0hex04) => (w_sbox_layer_120_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[59:56] @ (m_sbox_layer_120)[59:56])] = 0hex02) => (w_sbox_layer_120_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_119)[63:60] @ (m_sbox_layer_120)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[63:60] @ (m_sbox_layer_120)[63:60])] = 0hex08) => (w_sbox_layer_120_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[63:60] @ (m_sbox_layer_120)[63:60])] = 0hex04) => (w_sbox_layer_120_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_119)[63:60] @ (m_sbox_layer_120)[63:60])] = 0hex02) => (w_sbox_layer_120_s15 =
+  0hex0004)));
+
+% ROTATE | round_6/ROTATE | 64 bits
+ASSERT((m_rotate_121 = ((m_slice_116_b2)[60:0] @ (m_slice_116_b2)[63:61])));
+
+% SBOX_LAYER | round_6/SBOX_LAYER | 64 bits
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[3:0] @ (m_sbox_layer_122)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[3:0] @ (m_sbox_layer_122)[3:0])] = 0hex08) => (w_sbox_layer_122_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[3:0] @ (m_sbox_layer_122)[3:0])] = 0hex04) => (w_sbox_layer_122_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[3:0] @ (m_sbox_layer_122)[3:0])] = 0hex02) => (w_sbox_layer_122_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[7:4] @ (m_sbox_layer_122)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[7:4] @ (m_sbox_layer_122)[7:4])] = 0hex08) => (w_sbox_layer_122_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[7:4] @ (m_sbox_layer_122)[7:4])] = 0hex04) => (w_sbox_layer_122_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[7:4] @ (m_sbox_layer_122)[7:4])] = 0hex02) => (w_sbox_layer_122_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[11:8] @ (m_sbox_layer_122)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[11:8] @ (m_sbox_layer_122)[11:8])] = 0hex08) => (w_sbox_layer_122_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[11:8] @ (m_sbox_layer_122)[11:8])] = 0hex04) => (w_sbox_layer_122_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[11:8] @ (m_sbox_layer_122)[11:8])] = 0hex02) => (w_sbox_layer_122_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[15:12] @ (m_sbox_layer_122)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[15:12] @ (m_sbox_layer_122)[15:12])] = 0hex08) => (w_sbox_layer_122_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[15:12] @ (m_sbox_layer_122)[15:12])] = 0hex04) => (w_sbox_layer_122_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[15:12] @ (m_sbox_layer_122)[15:12])] = 0hex02) => (w_sbox_layer_122_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[19:16] @ (m_sbox_layer_122)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[19:16] @ (m_sbox_layer_122)[19:16])] = 0hex08) => (w_sbox_layer_122_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[19:16] @ (m_sbox_layer_122)[19:16])] = 0hex04) => (w_sbox_layer_122_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[19:16] @ (m_sbox_layer_122)[19:16])] = 0hex02) => (w_sbox_layer_122_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[23:20] @ (m_sbox_layer_122)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[23:20] @ (m_sbox_layer_122)[23:20])] = 0hex08) => (w_sbox_layer_122_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[23:20] @ (m_sbox_layer_122)[23:20])] = 0hex04) => (w_sbox_layer_122_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[23:20] @ (m_sbox_layer_122)[23:20])] = 0hex02) => (w_sbox_layer_122_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[27:24] @ (m_sbox_layer_122)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[27:24] @ (m_sbox_layer_122)[27:24])] = 0hex08) => (w_sbox_layer_122_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[27:24] @ (m_sbox_layer_122)[27:24])] = 0hex04) => (w_sbox_layer_122_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[27:24] @ (m_sbox_layer_122)[27:24])] = 0hex02) => (w_sbox_layer_122_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[31:28] @ (m_sbox_layer_122)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[31:28] @ (m_sbox_layer_122)[31:28])] = 0hex08) => (w_sbox_layer_122_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[31:28] @ (m_sbox_layer_122)[31:28])] = 0hex04) => (w_sbox_layer_122_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[31:28] @ (m_sbox_layer_122)[31:28])] = 0hex02) => (w_sbox_layer_122_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[35:32] @ (m_sbox_layer_122)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[35:32] @ (m_sbox_layer_122)[35:32])] = 0hex08) => (w_sbox_layer_122_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[35:32] @ (m_sbox_layer_122)[35:32])] = 0hex04) => (w_sbox_layer_122_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[35:32] @ (m_sbox_layer_122)[35:32])] = 0hex02) => (w_sbox_layer_122_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[39:36] @ (m_sbox_layer_122)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[39:36] @ (m_sbox_layer_122)[39:36])] = 0hex08) => (w_sbox_layer_122_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[39:36] @ (m_sbox_layer_122)[39:36])] = 0hex04) => (w_sbox_layer_122_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[39:36] @ (m_sbox_layer_122)[39:36])] = 0hex02) => (w_sbox_layer_122_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[43:40] @ (m_sbox_layer_122)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[43:40] @ (m_sbox_layer_122)[43:40])] = 0hex08) => (w_sbox_layer_122_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[43:40] @ (m_sbox_layer_122)[43:40])] = 0hex04) => (w_sbox_layer_122_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[43:40] @ (m_sbox_layer_122)[43:40])] = 0hex02) => (w_sbox_layer_122_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[47:44] @ (m_sbox_layer_122)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[47:44] @ (m_sbox_layer_122)[47:44])] = 0hex08) => (w_sbox_layer_122_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[47:44] @ (m_sbox_layer_122)[47:44])] = 0hex04) => (w_sbox_layer_122_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[47:44] @ (m_sbox_layer_122)[47:44])] = 0hex02) => (w_sbox_layer_122_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[51:48] @ (m_sbox_layer_122)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[51:48] @ (m_sbox_layer_122)[51:48])] = 0hex08) => (w_sbox_layer_122_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[51:48] @ (m_sbox_layer_122)[51:48])] = 0hex04) => (w_sbox_layer_122_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[51:48] @ (m_sbox_layer_122)[51:48])] = 0hex02) => (w_sbox_layer_122_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[55:52] @ (m_sbox_layer_122)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[55:52] @ (m_sbox_layer_122)[55:52])] = 0hex08) => (w_sbox_layer_122_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[55:52] @ (m_sbox_layer_122)[55:52])] = 0hex04) => (w_sbox_layer_122_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[55:52] @ (m_sbox_layer_122)[55:52])] = 0hex02) => (w_sbox_layer_122_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[59:56] @ (m_sbox_layer_122)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[59:56] @ (m_sbox_layer_122)[59:56])] = 0hex08) => (w_sbox_layer_122_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[59:56] @ (m_sbox_layer_122)[59:56])] = 0hex04) => (w_sbox_layer_122_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[59:56] @ (m_sbox_layer_122)[59:56])] = 0hex02) => (w_sbox_layer_122_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_121)[63:60] @ (m_sbox_layer_122)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[63:60] @ (m_sbox_layer_122)[63:60])] = 0hex08) => (w_sbox_layer_122_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[63:60] @ (m_sbox_layer_122)[63:60])] = 0hex04) => (w_sbox_layer_122_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_121)[63:60] @ (m_sbox_layer_122)[63:60])] = 0hex02) => (w_sbox_layer_122_s15 =
+  0hex0004)));
+% LOCAL MODEL ASSUMPTION: round_6/SBOX_LAYER: 非線形演算の入力の独立性を確認できません。共有入力・固定オペランド・再合流を含む共同差分モデルには未対応です
+
+% CONCAT | round_6/CONCAT | 128 bits
+ASSERT((m_concat_123 = (m_sbox_layer_122 @ m_sbox_layer_120)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_123 = BVXOR(m_concat_123_b1, m_concat_123_b2)));
+
+% SLICE | round_6/part_23/SLICE | 64 bits
+ASSERT((m_slice_124 = (m_concat_123_b1)[127:64]));
+ASSERT(((m_concat_123_b1)[63:0] = 0hex0000000000000000));
+
+% SLICE | round_6/part_23/SLICE | 64 bits
+ASSERT((m_slice_125 = (m_concat_123_b2)[63:0]));
+ASSERT(((m_concat_123_b2)[127:64] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_125 = BVXOR(m_slice_125_b1, m_slice_125_b2)));
+
+% XOR | round_6/part_23/XOR | 64 bits
+ASSERT((m_xor_126 = m_slice_124));
+ASSERT((m_xor_126 = m_slice_125_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_126 = BVXOR(m_xor_126_b1, m_xor_126_b2)));
+
+% ROTATE | round_6/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_127 = ((m_xor_126_b1)[60:0] @ (m_xor_126_b1)[63:61])));
+
+% XOR | round_6/part_23/XOR | 64 bits
+ASSERT((m_xor_128 = m_rotate_127));
+ASSERT((m_xor_128 = m_slice_125_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_128 = BVXOR(m_xor_128_b1, m_xor_128_b2)));
+
+% ROTATE | round_6/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_129 = ((m_xor_128_b1)[44:0] @ (m_xor_128_b1)[63:45])));
+
+% XOR | round_6/part_23/XOR | 64 bits
+ASSERT((m_xor_130 = m_xor_126_b2));
+ASSERT((m_xor_130 = m_rotate_129));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_130 = BVXOR(m_xor_130_b1, m_xor_130_b2)));
+
+% ROTATE | round_6/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_131 = ((m_xor_130_b1)[60:0] @ (m_xor_130_b1)[63:61])));
+
+% XOR | round_6/part_23/XOR | 64 bits
+ASSERT((m_xor_132 = m_rotate_131));
+ASSERT((m_xor_132 = m_xor_128_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_132 = BVXOR(m_xor_132_b1, m_xor_132_b2)));
+
+% ROTATE | round_6/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_133 = ((m_xor_132_b1)[44:0] @ (m_xor_132_b1)[63:45])));
+
+% XOR | round_6/part_23/XOR | 64 bits
+ASSERT((m_xor_134 = m_xor_130_b2));
+ASSERT((m_xor_134 = m_rotate_133));
+
+% XOR | round_6/part_23/XOR | 64 bits
+ASSERT((m_xor_135 = m_xor_134));
+ASSERT((m_xor_135 = m_xor_132_b2));
+
+% XOR | round_6/XOR | 64 bits
+ASSERT((m_xor_136 = m_xor_135));
+ASSERT((m_xor_136 = m_slice_117));
+
+% XOR | round_6/XOR | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_137 = m_xor_136));
+
+% CONCAT | round_6/左右を入れ替えて連結 | 128 bits
+ASSERT((m_concat_138 = (m_xor_137 @ m_xor_118_b2)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_138 = BVXOR(m_concat_138_b1, m_concat_138_b2)));
+
+% SLICE | round_7/左半分 L | 64 bits
+ASSERT((m_slice_139 = (m_concat_138_b1)[127:64]));
+ASSERT(((m_concat_138_b1)[63:0] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_139 = BVXOR(m_slice_139_b1, m_slice_139_b2)));
+
+% SLICE | round_7/右半分 R | 64 bits
+ASSERT((m_slice_140 = (m_concat_138_b2)[63:0]));
+ASSERT(((m_concat_138_b2)[127:64] = 0hex0000000000000000));
+
+% XOR | round_7/F: 鍵を加算 | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_141 = m_slice_139_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_141 = BVXOR(m_xor_141_b1, m_xor_141_b2)));
+
+% ROTATE | round_7/ROTATE | 64 bits
+ASSERT((m_rotate_142 = ((m_xor_141_b1)[44:0] @ (m_xor_141_b1)[63:45])));
+
+% SBOX_LAYER | round_7/F: S-box × 16 | 64 bits
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[3:0] @ (m_sbox_layer_143)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[3:0] @ (m_sbox_layer_143)[3:0])] = 0hex08) => (w_sbox_layer_143_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[3:0] @ (m_sbox_layer_143)[3:0])] = 0hex04) => (w_sbox_layer_143_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[3:0] @ (m_sbox_layer_143)[3:0])] = 0hex02) => (w_sbox_layer_143_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[7:4] @ (m_sbox_layer_143)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[7:4] @ (m_sbox_layer_143)[7:4])] = 0hex08) => (w_sbox_layer_143_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[7:4] @ (m_sbox_layer_143)[7:4])] = 0hex04) => (w_sbox_layer_143_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[7:4] @ (m_sbox_layer_143)[7:4])] = 0hex02) => (w_sbox_layer_143_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[11:8] @ (m_sbox_layer_143)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[11:8] @ (m_sbox_layer_143)[11:8])] = 0hex08) => (w_sbox_layer_143_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[11:8] @ (m_sbox_layer_143)[11:8])] = 0hex04) => (w_sbox_layer_143_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[11:8] @ (m_sbox_layer_143)[11:8])] = 0hex02) => (w_sbox_layer_143_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[15:12] @ (m_sbox_layer_143)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[15:12] @ (m_sbox_layer_143)[15:12])] = 0hex08) => (w_sbox_layer_143_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[15:12] @ (m_sbox_layer_143)[15:12])] = 0hex04) => (w_sbox_layer_143_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[15:12] @ (m_sbox_layer_143)[15:12])] = 0hex02) => (w_sbox_layer_143_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[19:16] @ (m_sbox_layer_143)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[19:16] @ (m_sbox_layer_143)[19:16])] = 0hex08) => (w_sbox_layer_143_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[19:16] @ (m_sbox_layer_143)[19:16])] = 0hex04) => (w_sbox_layer_143_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[19:16] @ (m_sbox_layer_143)[19:16])] = 0hex02) => (w_sbox_layer_143_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[23:20] @ (m_sbox_layer_143)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[23:20] @ (m_sbox_layer_143)[23:20])] = 0hex08) => (w_sbox_layer_143_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[23:20] @ (m_sbox_layer_143)[23:20])] = 0hex04) => (w_sbox_layer_143_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[23:20] @ (m_sbox_layer_143)[23:20])] = 0hex02) => (w_sbox_layer_143_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[27:24] @ (m_sbox_layer_143)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[27:24] @ (m_sbox_layer_143)[27:24])] = 0hex08) => (w_sbox_layer_143_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[27:24] @ (m_sbox_layer_143)[27:24])] = 0hex04) => (w_sbox_layer_143_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[27:24] @ (m_sbox_layer_143)[27:24])] = 0hex02) => (w_sbox_layer_143_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[31:28] @ (m_sbox_layer_143)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[31:28] @ (m_sbox_layer_143)[31:28])] = 0hex08) => (w_sbox_layer_143_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[31:28] @ (m_sbox_layer_143)[31:28])] = 0hex04) => (w_sbox_layer_143_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[31:28] @ (m_sbox_layer_143)[31:28])] = 0hex02) => (w_sbox_layer_143_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[35:32] @ (m_sbox_layer_143)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[35:32] @ (m_sbox_layer_143)[35:32])] = 0hex08) => (w_sbox_layer_143_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[35:32] @ (m_sbox_layer_143)[35:32])] = 0hex04) => (w_sbox_layer_143_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[35:32] @ (m_sbox_layer_143)[35:32])] = 0hex02) => (w_sbox_layer_143_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[39:36] @ (m_sbox_layer_143)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[39:36] @ (m_sbox_layer_143)[39:36])] = 0hex08) => (w_sbox_layer_143_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[39:36] @ (m_sbox_layer_143)[39:36])] = 0hex04) => (w_sbox_layer_143_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[39:36] @ (m_sbox_layer_143)[39:36])] = 0hex02) => (w_sbox_layer_143_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[43:40] @ (m_sbox_layer_143)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[43:40] @ (m_sbox_layer_143)[43:40])] = 0hex08) => (w_sbox_layer_143_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[43:40] @ (m_sbox_layer_143)[43:40])] = 0hex04) => (w_sbox_layer_143_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[43:40] @ (m_sbox_layer_143)[43:40])] = 0hex02) => (w_sbox_layer_143_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[47:44] @ (m_sbox_layer_143)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[47:44] @ (m_sbox_layer_143)[47:44])] = 0hex08) => (w_sbox_layer_143_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[47:44] @ (m_sbox_layer_143)[47:44])] = 0hex04) => (w_sbox_layer_143_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[47:44] @ (m_sbox_layer_143)[47:44])] = 0hex02) => (w_sbox_layer_143_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[51:48] @ (m_sbox_layer_143)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[51:48] @ (m_sbox_layer_143)[51:48])] = 0hex08) => (w_sbox_layer_143_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[51:48] @ (m_sbox_layer_143)[51:48])] = 0hex04) => (w_sbox_layer_143_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[51:48] @ (m_sbox_layer_143)[51:48])] = 0hex02) => (w_sbox_layer_143_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[55:52] @ (m_sbox_layer_143)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[55:52] @ (m_sbox_layer_143)[55:52])] = 0hex08) => (w_sbox_layer_143_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[55:52] @ (m_sbox_layer_143)[55:52])] = 0hex04) => (w_sbox_layer_143_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[55:52] @ (m_sbox_layer_143)[55:52])] = 0hex02) => (w_sbox_layer_143_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[59:56] @ (m_sbox_layer_143)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[59:56] @ (m_sbox_layer_143)[59:56])] = 0hex08) => (w_sbox_layer_143_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[59:56] @ (m_sbox_layer_143)[59:56])] = 0hex04) => (w_sbox_layer_143_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[59:56] @ (m_sbox_layer_143)[59:56])] = 0hex02) => (w_sbox_layer_143_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_01[((m_rotate_142)[63:60] @ (m_sbox_layer_143)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[63:60] @ (m_sbox_layer_143)[63:60])] = 0hex08) => (w_sbox_layer_143_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[63:60] @ (m_sbox_layer_143)[63:60])] = 0hex04) => (w_sbox_layer_143_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_01[((m_rotate_142)[63:60] @ (m_sbox_layer_143)[63:60])] = 0hex02) => (w_sbox_layer_143_s15 =
+  0hex0004)));
+
+% ROTATE | round_7/ROTATE | 64 bits
+ASSERT((m_rotate_144 = ((m_slice_139_b2)[60:0] @ (m_slice_139_b2)[63:61])));
+
+% SBOX_LAYER | round_7/SBOX_LAYER | 64 bits
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[3:0] @ (m_sbox_layer_145)[3:0])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[3:0] @ (m_sbox_layer_145)[3:0])] = 0hex08) => (w_sbox_layer_145_s0 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[3:0] @ (m_sbox_layer_145)[3:0])] = 0hex04) => (w_sbox_layer_145_s0 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[3:0] @ (m_sbox_layer_145)[3:0])] = 0hex02) => (w_sbox_layer_145_s0 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[7:4] @ (m_sbox_layer_145)[7:4])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[7:4] @ (m_sbox_layer_145)[7:4])] = 0hex08) => (w_sbox_layer_145_s1 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[7:4] @ (m_sbox_layer_145)[7:4])] = 0hex04) => (w_sbox_layer_145_s1 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[7:4] @ (m_sbox_layer_145)[7:4])] = 0hex02) => (w_sbox_layer_145_s1 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[11:8] @ (m_sbox_layer_145)[11:8])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[11:8] @ (m_sbox_layer_145)[11:8])] = 0hex08) => (w_sbox_layer_145_s2 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[11:8] @ (m_sbox_layer_145)[11:8])] = 0hex04) => (w_sbox_layer_145_s2 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[11:8] @ (m_sbox_layer_145)[11:8])] = 0hex02) => (w_sbox_layer_145_s2 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[15:12] @ (m_sbox_layer_145)[15:12])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[15:12] @ (m_sbox_layer_145)[15:12])] = 0hex08) => (w_sbox_layer_145_s3 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[15:12] @ (m_sbox_layer_145)[15:12])] = 0hex04) => (w_sbox_layer_145_s3 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[15:12] @ (m_sbox_layer_145)[15:12])] = 0hex02) => (w_sbox_layer_145_s3 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[19:16] @ (m_sbox_layer_145)[19:16])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[19:16] @ (m_sbox_layer_145)[19:16])] = 0hex08) => (w_sbox_layer_145_s4 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[19:16] @ (m_sbox_layer_145)[19:16])] = 0hex04) => (w_sbox_layer_145_s4 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[19:16] @ (m_sbox_layer_145)[19:16])] = 0hex02) => (w_sbox_layer_145_s4 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[23:20] @ (m_sbox_layer_145)[23:20])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[23:20] @ (m_sbox_layer_145)[23:20])] = 0hex08) => (w_sbox_layer_145_s5 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[23:20] @ (m_sbox_layer_145)[23:20])] = 0hex04) => (w_sbox_layer_145_s5 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[23:20] @ (m_sbox_layer_145)[23:20])] = 0hex02) => (w_sbox_layer_145_s5 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[27:24] @ (m_sbox_layer_145)[27:24])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[27:24] @ (m_sbox_layer_145)[27:24])] = 0hex08) => (w_sbox_layer_145_s6 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[27:24] @ (m_sbox_layer_145)[27:24])] = 0hex04) => (w_sbox_layer_145_s6 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[27:24] @ (m_sbox_layer_145)[27:24])] = 0hex02) => (w_sbox_layer_145_s6 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[31:28] @ (m_sbox_layer_145)[31:28])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[31:28] @ (m_sbox_layer_145)[31:28])] = 0hex08) => (w_sbox_layer_145_s7 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[31:28] @ (m_sbox_layer_145)[31:28])] = 0hex04) => (w_sbox_layer_145_s7 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[31:28] @ (m_sbox_layer_145)[31:28])] = 0hex02) => (w_sbox_layer_145_s7 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[35:32] @ (m_sbox_layer_145)[35:32])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[35:32] @ (m_sbox_layer_145)[35:32])] = 0hex08) => (w_sbox_layer_145_s8 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[35:32] @ (m_sbox_layer_145)[35:32])] = 0hex04) => (w_sbox_layer_145_s8 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[35:32] @ (m_sbox_layer_145)[35:32])] = 0hex02) => (w_sbox_layer_145_s8 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[39:36] @ (m_sbox_layer_145)[39:36])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[39:36] @ (m_sbox_layer_145)[39:36])] = 0hex08) => (w_sbox_layer_145_s9 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[39:36] @ (m_sbox_layer_145)[39:36])] = 0hex04) => (w_sbox_layer_145_s9 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[39:36] @ (m_sbox_layer_145)[39:36])] = 0hex02) => (w_sbox_layer_145_s9 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[43:40] @ (m_sbox_layer_145)[43:40])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[43:40] @ (m_sbox_layer_145)[43:40])] = 0hex08) => (w_sbox_layer_145_s10 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[43:40] @ (m_sbox_layer_145)[43:40])] = 0hex04) => (w_sbox_layer_145_s10 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[43:40] @ (m_sbox_layer_145)[43:40])] = 0hex02) => (w_sbox_layer_145_s10 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[47:44] @ (m_sbox_layer_145)[47:44])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[47:44] @ (m_sbox_layer_145)[47:44])] = 0hex08) => (w_sbox_layer_145_s11 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[47:44] @ (m_sbox_layer_145)[47:44])] = 0hex04) => (w_sbox_layer_145_s11 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[47:44] @ (m_sbox_layer_145)[47:44])] = 0hex02) => (w_sbox_layer_145_s11 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[51:48] @ (m_sbox_layer_145)[51:48])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[51:48] @ (m_sbox_layer_145)[51:48])] = 0hex08) => (w_sbox_layer_145_s12 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[51:48] @ (m_sbox_layer_145)[51:48])] = 0hex04) => (w_sbox_layer_145_s12 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[51:48] @ (m_sbox_layer_145)[51:48])] = 0hex02) => (w_sbox_layer_145_s12 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[55:52] @ (m_sbox_layer_145)[55:52])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[55:52] @ (m_sbox_layer_145)[55:52])] = 0hex08) => (w_sbox_layer_145_s13 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[55:52] @ (m_sbox_layer_145)[55:52])] = 0hex04) => (w_sbox_layer_145_s13 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[55:52] @ (m_sbox_layer_145)[55:52])] = 0hex02) => (w_sbox_layer_145_s13 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[59:56] @ (m_sbox_layer_145)[59:56])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[59:56] @ (m_sbox_layer_145)[59:56])] = 0hex08) => (w_sbox_layer_145_s14 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[59:56] @ (m_sbox_layer_145)[59:56])] = 0hex04) => (w_sbox_layer_145_s14 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[59:56] @ (m_sbox_layer_145)[59:56])] = 0hex02) => (w_sbox_layer_145_s14 =
+  0hex0004)));
+ASSERT(NOT((lat_sbox_02[((m_rotate_144)[63:60] @ (m_sbox_layer_145)[63:60])] = 0hex00)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[63:60] @ (m_sbox_layer_145)[63:60])] = 0hex08) => (w_sbox_layer_145_s15 =
+  0hex0000)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[63:60] @ (m_sbox_layer_145)[63:60])] = 0hex04) => (w_sbox_layer_145_s15 =
+  0hex0002)));
+ASSERT(((lat_sbox_02[((m_rotate_144)[63:60] @ (m_sbox_layer_145)[63:60])] = 0hex02) => (w_sbox_layer_145_s15 =
+  0hex0004)));
+% LOCAL MODEL ASSUMPTION: round_7/SBOX_LAYER: 非線形演算の入力の独立性を確認できません。共有入力・固定オペランド・再合流を含む共同差分モデルには未対応です
+
+% CONCAT | round_7/CONCAT | 128 bits
+ASSERT((m_concat_146 = (m_sbox_layer_145 @ m_sbox_layer_143)));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_concat_146 = BVXOR(m_concat_146_b1, m_concat_146_b2)));
+
+% SLICE | round_7/part_23/SLICE | 64 bits
+ASSERT((m_slice_147 = (m_concat_146_b1)[127:64]));
+ASSERT(((m_concat_146_b1)[63:0] = 0hex0000000000000000));
+
+% SLICE | round_7/part_23/SLICE | 64 bits
+ASSERT((m_slice_148 = (m_concat_146_b2)[63:0]));
+ASSERT(((m_concat_146_b2)[127:64] = 0hex0000000000000000));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_slice_148 = BVXOR(m_slice_148_b1, m_slice_148_b2)));
+
+% XOR | round_7/part_23/XOR | 64 bits
+ASSERT((m_xor_149 = m_slice_147));
+ASSERT((m_xor_149 = m_slice_148_b1));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_149 = BVXOR(m_xor_149_b1, m_xor_149_b2)));
+
+% ROTATE | round_7/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_150 = ((m_xor_149_b1)[60:0] @ (m_xor_149_b1)[63:61])));
+
+% XOR | round_7/part_23/XOR | 64 bits
+ASSERT((m_xor_151 = m_rotate_150));
+ASSERT((m_xor_151 = m_slice_148_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_151 = BVXOR(m_xor_151_b1, m_xor_151_b2)));
+
+% ROTATE | round_7/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_152 = ((m_xor_151_b1)[44:0] @ (m_xor_151_b1)[63:45])));
+
+% XOR | round_7/part_23/XOR | 64 bits
+ASSERT((m_xor_153 = m_xor_149_b2));
+ASSERT((m_xor_153 = m_rotate_152));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_153 = BVXOR(m_xor_153_b1, m_xor_153_b2)));
+
+% ROTATE | round_7/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_154 = ((m_xor_153_b1)[60:0] @ (m_xor_153_b1)[63:61])));
+
+% XOR | round_7/part_23/XOR | 64 bits
+ASSERT((m_xor_155 = m_rotate_154));
+ASSERT((m_xor_155 = m_xor_151_b2));
+% Branch: the source mask is the XOR of the masks its consumers see.
+ASSERT((m_xor_155 = BVXOR(m_xor_155_b1, m_xor_155_b2)));
+
+% ROTATE | round_7/part_23/ROTATE | 64 bits
+ASSERT((m_rotate_156 = ((m_xor_155_b1)[44:0] @ (m_xor_155_b1)[63:45])));
+
+% XOR | round_7/part_23/XOR | 64 bits
+ASSERT((m_xor_157 = m_xor_153_b2));
+ASSERT((m_xor_157 = m_rotate_156));
+
+% XOR | round_7/part_23/XOR | 64 bits
+ASSERT((m_xor_158 = m_xor_157));
+ASSERT((m_xor_158 = m_xor_155_b2));
+
+% XOR | round_7/XOR | 64 bits
+ASSERT((m_xor_159 = m_xor_158));
+ASSERT((m_xor_159 = m_slice_140));
+
+% XOR | round_7/XOR | 64 bits
+% Key/constant operand: sign only. The mask passes through unchanged.
+ASSERT((m_xor_160 = m_xor_159));
+
+% CONCAT | round_7/左右を入れ替えて連結 | 128 bits
+ASSERT((m_concat_161 = (m_xor_160 @ m_xor_141_b2)));
+
+% OUTPUT | 暗号文 | 128 bits
+ASSERT((m_output_162 = m_concat_161));
+
+% Nonzero endpoints: the trivial all-zero trail is excluded.
+ASSERT(NOT((m_input_000 = 0hex00000000000000000000000000000000)));
+ASSERT(NOT((m_output_162 = 0hex00000000000000000000000000000000)));
+ASSERT((total_weight = BVPLUS(16, 0hex0000, w_sbox_layer_005_s0, w_sbox_layer_005_s1, w_sbox_layer_005_s2,
+  w_sbox_layer_005_s3, w_sbox_layer_005_s4, w_sbox_layer_005_s5, w_sbox_layer_005_s6, w_sbox_layer_005_s7,
+  w_sbox_layer_005_s8, w_sbox_layer_005_s9, w_sbox_layer_005_s10, w_sbox_layer_005_s11, w_sbox_layer_005_s12,
+  w_sbox_layer_005_s13, w_sbox_layer_005_s14, w_sbox_layer_005_s15, w_sbox_layer_007_s0, w_sbox_layer_007_s1,
+  w_sbox_layer_007_s2, w_sbox_layer_007_s3, w_sbox_layer_007_s4, w_sbox_layer_007_s5, w_sbox_layer_007_s6,
+  w_sbox_layer_007_s7, w_sbox_layer_007_s8, w_sbox_layer_007_s9, w_sbox_layer_007_s10, w_sbox_layer_007_s11,
+  w_sbox_layer_007_s12, w_sbox_layer_007_s13, w_sbox_layer_007_s14, w_sbox_layer_007_s15, w_sbox_layer_028_s0,
+  w_sbox_layer_028_s1, w_sbox_layer_028_s2, w_sbox_layer_028_s3, w_sbox_layer_028_s4, w_sbox_layer_028_s5,
+  w_sbox_layer_028_s6, w_sbox_layer_028_s7, w_sbox_layer_028_s8, w_sbox_layer_028_s9, w_sbox_layer_028_s10,
+  w_sbox_layer_028_s11, w_sbox_layer_028_s12, w_sbox_layer_028_s13, w_sbox_layer_028_s14, w_sbox_layer_028_s15,
+  w_sbox_layer_030_s0, w_sbox_layer_030_s1, w_sbox_layer_030_s2, w_sbox_layer_030_s3, w_sbox_layer_030_s4,
+  w_sbox_layer_030_s5, w_sbox_layer_030_s6, w_sbox_layer_030_s7, w_sbox_layer_030_s8, w_sbox_layer_030_s9,
+  w_sbox_layer_030_s10, w_sbox_layer_030_s11, w_sbox_layer_030_s12, w_sbox_layer_030_s13, w_sbox_layer_030_s14,
+  w_sbox_layer_030_s15, w_sbox_layer_051_s0, w_sbox_layer_051_s1, w_sbox_layer_051_s2, w_sbox_layer_051_s3,
+  w_sbox_layer_051_s4, w_sbox_layer_051_s5, w_sbox_layer_051_s6, w_sbox_layer_051_s7, w_sbox_layer_051_s8,
+  w_sbox_layer_051_s9, w_sbox_layer_051_s10, w_sbox_layer_051_s11, w_sbox_layer_051_s12, w_sbox_layer_051_s13,
+  w_sbox_layer_051_s14, w_sbox_layer_051_s15, w_sbox_layer_053_s0, w_sbox_layer_053_s1, w_sbox_layer_053_s2,
+  w_sbox_layer_053_s3, w_sbox_layer_053_s4, w_sbox_layer_053_s5, w_sbox_layer_053_s6, w_sbox_layer_053_s7,
+  w_sbox_layer_053_s8, w_sbox_layer_053_s9, w_sbox_layer_053_s10, w_sbox_layer_053_s11, w_sbox_layer_053_s12,
+  w_sbox_layer_053_s13, w_sbox_layer_053_s14, w_sbox_layer_053_s15, w_sbox_layer_074_s0, w_sbox_layer_074_s1,
+  w_sbox_layer_074_s2, w_sbox_layer_074_s3, w_sbox_layer_074_s4, w_sbox_layer_074_s5, w_sbox_layer_074_s6,
+  w_sbox_layer_074_s7, w_sbox_layer_074_s8, w_sbox_layer_074_s9, w_sbox_layer_074_s10, w_sbox_layer_074_s11,
+  w_sbox_layer_074_s12, w_sbox_layer_074_s13, w_sbox_layer_074_s14, w_sbox_layer_074_s15, w_sbox_layer_076_s0,
+  w_sbox_layer_076_s1, w_sbox_layer_076_s2, w_sbox_layer_076_s3, w_sbox_layer_076_s4, w_sbox_layer_076_s5,
+  w_sbox_layer_076_s6, w_sbox_layer_076_s7, w_sbox_layer_076_s8, w_sbox_layer_076_s9, w_sbox_layer_076_s10,
+  w_sbox_layer_076_s11, w_sbox_layer_076_s12, w_sbox_layer_076_s13, w_sbox_layer_076_s14, w_sbox_layer_076_s15,
+  w_sbox_layer_097_s0, w_sbox_layer_097_s1, w_sbox_layer_097_s2, w_sbox_layer_097_s3, w_sbox_layer_097_s4,
+  w_sbox_layer_097_s5, w_sbox_layer_097_s6, w_sbox_layer_097_s7, w_sbox_layer_097_s8, w_sbox_layer_097_s9,
+  w_sbox_layer_097_s10, w_sbox_layer_097_s11, w_sbox_layer_097_s12, w_sbox_layer_097_s13, w_sbox_layer_097_s14,
+  w_sbox_layer_097_s15, w_sbox_layer_099_s0, w_sbox_layer_099_s1, w_sbox_layer_099_s2, w_sbox_layer_099_s3,
+  w_sbox_layer_099_s4, w_sbox_layer_099_s5, w_sbox_layer_099_s6, w_sbox_layer_099_s7, w_sbox_layer_099_s8,
+  w_sbox_layer_099_s9, w_sbox_layer_099_s10, w_sbox_layer_099_s11, w_sbox_layer_099_s12, w_sbox_layer_099_s13,
+  w_sbox_layer_099_s14, w_sbox_layer_099_s15, w_sbox_layer_120_s0, w_sbox_layer_120_s1, w_sbox_layer_120_s2,
+  w_sbox_layer_120_s3, w_sbox_layer_120_s4, w_sbox_layer_120_s5, w_sbox_layer_120_s6, w_sbox_layer_120_s7,
+  w_sbox_layer_120_s8, w_sbox_layer_120_s9, w_sbox_layer_120_s10, w_sbox_layer_120_s11, w_sbox_layer_120_s12,
+  w_sbox_layer_120_s13, w_sbox_layer_120_s14, w_sbox_layer_120_s15, w_sbox_layer_122_s0, w_sbox_layer_122_s1,
+  w_sbox_layer_122_s2, w_sbox_layer_122_s3, w_sbox_layer_122_s4, w_sbox_layer_122_s5, w_sbox_layer_122_s6,
+  w_sbox_layer_122_s7, w_sbox_layer_122_s8, w_sbox_layer_122_s9, w_sbox_layer_122_s10, w_sbox_layer_122_s11,
+  w_sbox_layer_122_s12, w_sbox_layer_122_s13, w_sbox_layer_122_s14, w_sbox_layer_122_s15, w_sbox_layer_143_s0,
+  w_sbox_layer_143_s1, w_sbox_layer_143_s2, w_sbox_layer_143_s3, w_sbox_layer_143_s4, w_sbox_layer_143_s5,
+  w_sbox_layer_143_s6, w_sbox_layer_143_s7, w_sbox_layer_143_s8, w_sbox_layer_143_s9, w_sbox_layer_143_s10,
+  w_sbox_layer_143_s11, w_sbox_layer_143_s12, w_sbox_layer_143_s13, w_sbox_layer_143_s14, w_sbox_layer_143_s15,
+  w_sbox_layer_145_s0, w_sbox_layer_145_s1, w_sbox_layer_145_s2, w_sbox_layer_145_s3, w_sbox_layer_145_s4,
+  w_sbox_layer_145_s5, w_sbox_layer_145_s6, w_sbox_layer_145_s7, w_sbox_layer_145_s8, w_sbox_layer_145_s9,
+  w_sbox_layer_145_s10, w_sbox_layer_145_s11, w_sbox_layer_145_s12, w_sbox_layer_145_s13, w_sbox_layer_145_s14,
+  w_sbox_layer_145_s15)));
+ASSERT(BVLE(total_weight, 0hex006c));
+
+ASSERT(m_xor_020 = 0hex0000000000000000);
+ASSERT(NOT(m_xor_043 = 0hex0000000000000000));
+ASSERT(m_xor_066 = 0hex0000000000000000);
+ASSERT(NOT(m_xor_089 = 0hex0000000000000000));
+ASSERT(m_xor_112 = 0hex0000000000000000);
+ASSERT(NOT(m_xor_135 = 0hex0000000000000000));
+ASSERT(m_xor_158 = 0hex0000000000000000);
+ASSERT(m_xor_043 = 0hex58c613de50531bb8);
+ASSERT(m_xor_089 = 0hex58c613de50531bb8);
+ASSERT(m_xor_135 = 0hex58c613de50531bb8);
+QUERY(FALSE);
+COUNTEREXAMPLE;

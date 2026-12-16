@@ -1,0 +1,4 @@
+# K_0 = 614ddaf9b98510fe K_1 = 3398a9030798de7e (key schedule with round constants 0), 35 free bits
+tag	R	log2N	guessed groups	true idx	predicted |corr|	signal/noise
+kr3lo_r8A	8	40	0,1,4,5,6	7b1c5	1.086295e-05	11.4
+kr3lo_r8B	8	40	6,8,10,12,14	89dd7	1.086295e-05	11.4

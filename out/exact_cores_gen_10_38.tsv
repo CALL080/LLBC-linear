@@ -1,0 +1,7 @@
+# rotations (10, 38), d = 0; exact over all 2^64 round keys; 5 masks
+mask	active S2 cells	active S1 cells	key-averaged weight	keys with nonzero correlation	smallest weight	median weight	largest weight	distinct weights	partial products
+05a60e586677fe3f	7	7	24.1158	0.019827	10.83	20.00	24.00	13	14
+06f8eedd56150fae	7	7	30.6077	0.002014	18.83	22.00	24.00	5	6
+0a590da499bbfd3f	7	7	31.8301	0.000257	16.00	20.00	22.00	4	5
+09f4ddeea92a0f5d	7	7	27.4378	0.010622	12.83	22.83	26.00	13	14
+05f70b5c7766ab2a	7	7	26.4378	0.013596	14.83	22.00	24.00	9	10

@@ -1,0 +1,19 @@
+sat/r7_w106: R = 7, W = 106, B = [0, 12, 24, 52, 72, 104]
+   types: 21 up to reversal, 2 not excluded by the lower bound: 0110110:104 0111110:104
+   roots 32; pieces 996; splits 246 (all partitions); UNSAT results 643, of which 193 close the roots; SAT 0; recorded solver time 75.8 h
+   count windows without a parent range end at: {32: 65} (upper end is the largest possible count)
+   OK: every root is closed, so no trail of this many rounds has weight <= 106
+sat/r8_w128: R = 8, W = 128, B = [0, 12, 24, 52, 72, 104, 108]
+   types: 30 up to reversal, 15 not excluded by the lower bound: 01101101:124 01101110:124 01101111:128 01110101:126 01110111:128 01111101:120 01111110:116 01111111:128 10101101:128 10101111:128 10110111:128 10111101:128 10111111:128 11101111:128 11111111:128
+   roots 240; pieces 389; splits 39 (all partitions); UNSAT results 296, of which 240 close the roots; SAT 0; recorded solver time 4.0 h
+   OK: every root is closed, so no trail of this many rounds has weight <= 128
+sat/r8_w130: R = 8, W = 130, B = [0, 12, 24, 52, 72, 104, 108]
+   types: 30 up to reversal, 15 not excluded by the lower bound: 01101101:124 01101110:124 01101111:128 01110101:126 01110111:128 01111101:120 01111110:116 01111111:128 10101101:128 10101111:128 10110111:128 10111101:128 10111111:128 11101111:128 11111111:128
+   roots 240; pieces 1023; splits 200 (all partitions); UNSAT results 642, of which 240 close the roots; SAT 0; recorded solver time 44.4 h
+   OK: every root is closed, so no trail of this many rounds has weight <= 130
+sat/r8_w132: R = 8, W = 132, B = [0, 12, 24, 52, 72, 104, 108]
+   types: 30 up to reversal, 15 not excluded by the lower bound: 01101101:124 01101110:124 01101111:128 01110101:126 01110111:128 01111101:120 01111110:116 01111111:128 10101101:128 10101111:128 10110111:128 10111101:128 10111111:128 11101111:128 11111111:128
+   roots 240; pieces 1534; splits 326 (all partitions); UNSAT results 1065, of which 480 close the roots; SAT 0; recorded solver time 537.4 h
+   count windows without a parent range end at: {32: 39} (upper end is the largest possible count)
+   OK: every root is closed, so no trail of this many rounds has weight <= 132
+4 of 4 journals prove their bound

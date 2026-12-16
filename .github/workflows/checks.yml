@@ -1,0 +1,28 @@
+name: checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  python-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Numbers, tables and search records (Python only)
+        run: bash run_checks.sh "$RUNNER_TEMP/checks"
+      - name: Analysis programs
+        run: bash analysis/selftest.sh "$RUNNER_TEMP/analysis"
+      - name: C programs of the measurements
+        run: bash measure/selftest.sh "$RUNNER_TEMP/measure"
+  sat-selftest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Kissat
+        run: |
+          git clone --depth 1 https://github.com/arminbiere/kissat.git "$RUNNER_TEMP/kissat"
+          cd "$RUNNER_TEMP/kissat" && ./configure && make -j4
+      - name: Search tool chain
+        run: KISSAT="$RUNNER_TEMP/kissat/build/kissat" bash sat/search/selftest.sh "$RUNNER_TEMP/sat"
