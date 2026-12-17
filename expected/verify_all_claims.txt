@@ -35,6 +35,7 @@
 [PASS] Sec. VI: alpha_2 = 0adbcadd0c2e813f: key-averaged weight 33.00   [33.0000]
 [PASS] Sec. VI: the exact distributions reproduce the key-averaged weights 29.06 and 33.00 (two independent computations)
 [PASS] Sec. VI: alpha_1, all 2^64 round keys: nonzero for 48.7%, weights between 21.6 and 36.0, median 30.0   [48.669%, 21.58 .. 36.00, median 30.00, 69 distinct weights]
+[PASS] Sec. VI: alpha_1: the smallest weight is attained by a fraction 2^-16 of the round keys; two such cores give the correlation 3.187e-7, which is 2.67 N^-1/2 for N = 2^46   [fraction 2^-16.00, weight 21.5811, product 3.1875e-07]
 [PASS] Sec. VI: alpha_2, all 2^64 round keys: never zero; weight 29.66, 32.83, 36.00 for 1/16, 1/4, 11/16 of the keys   [[(29.66, 0.0625), (32.83, 0.25), (36.0, 0.6875)]]
 [PASS] Table "kr": alpha_1: four cores are all nonzero for 5.6% of the key tuples; alpha_2: three cores have total weight at most 108 for every key   [5.61%, largest total weight 108.00]
 [PASS] Sec. VI: cross-check by sampling 2000 keys, alpha_1: nonzero for about 47%, weights between 21.6 and 36.0   [49.4%, 22.09 .. 36.00, median 30.83]
@@ -63,4 +64,4 @@
 [PASS] Table "kr": 64 masks, base mask 007083ec1fcdf304: D = 2^107.8..107.9 and T = 2^174.5..174.6 as for alpha_1   [kappa_g = 70, N 2^107.76, T 2^174.46]
 [PASS] Table "kr": 64 masks, base mask 02d6eb08527a5226: D = 2^107.8..107.9 and T = 2^174.5..174.6 as for alpha_1   [kappa_g = 80, N 2^107.85, T 2^174.55]
 
-64 checks, 0 failed, 33 s
+65 checks, 0 failed, 28 s

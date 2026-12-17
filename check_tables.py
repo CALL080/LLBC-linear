@@ -40,13 +40,14 @@ g = rows('results_g519r.tsv') + rows('results_g519.tsv'); pg = {**pred('jobs_g51
 dev = [abs(float(r[6]) - float(pg[r[0]]['predicted corr (product of the cores, with sign)'])) * 2 ** (float(r[2]) / 2) for r in g]
 check('Sec. VI', '57 random keys, 3 rounds, 2^36 texts (54 with alpha_1, 3 with 0000810214221204): every measurement within 2.4 N^-1/2 of the prediction',
       len(g) == 57 and all(float(r[2]) == 36 for r in g) and max(dev) < 2.4 and sorted(r[4] for r in g) == ['0000810214221204'] * 3 + ['012cc5808eb23da6'] * 54, f'largest deviation {max(dev):.2f} sigma')
-if os.path.exists(os.path.join(D, 'results_e16.tsv')):
-    e = rows('results_e16.tsv'); pe = pred('jobs_e16_pred.tsv')
-    dv = [(float(r[6]) - float(pe[r[0]]['predicted corr (product of the cores, with sign)'])) * 2 ** 23 for r in e]; rat = [float(r[6]) / float(pe[r[0]]['predicted corr (product of the cores, with sign)']) for r in e]
-    check('Sec. VI', f'five rounds (two cores), 2^46 texts, predicted |c| = 3.187e-7 = 2.67 N^-1/2: {len(e)} of 4 runs finished, every one within 3 N^-1/2 of the prediction',
-          all(abs(x) < 3 for x in dv) and all(float(r[2]) == 46 for r in e), '; '.join(f'{r[6]} (ratio {q:.3f}, {x:+.2f} sigma)' for r, q, x in zip(e, rat, dv)))
-    if len(e) > 1:
-        m = sum(rat) / len(rat); check('Sec. VI', f'five rounds: mean of measured / predicted over the {len(e)} runs', True, f'{m:.3f} +- {0.375 / math.sqrt(len(e)):.3f} (noise alone)')
+e = rows('results_e16.tsv'); pe = pred('jobs_e16_pred.tsv'); PC = 'predicted corr (product of the cores, with sign)'
+dv = [(float(r[6]) - float(pe[r[0]][PC])) * 2 ** 23 for r in e]; rat = [float(r[6]) / float(pe[r[0]][PC]) for r in e]; pa = abs(float(pe[e[0][0]][PC]))
+check('Sec. VI', 'five rounds (two cores of the best class), four runs of 2^46 texts, predicted +-3.187e-7 = 2.67 N^-1/2: measured -3.207, +4.711, -1.715, +3.814 (e-7); signs as predicted, every run within 1.3 N^-1/2',
+      len(e) == 4 and all(float(r[2]) == 46 and r[4] == '012cc5808eb23da6' for r in e) and all(sig(abs(float(pe[r[0]][PC])), 4) == 3.187e-7 for r in e) and sig(pa * 2 ** 23, 3) == 2.67
+      and [sig(float(r[6]), 4) for r in e] == [-3.207e-7, 4.711e-7, -1.715e-7, 3.814e-7] and all(q > 0 for q in rat) and max(abs(x) for x in dv) < 1.3,
+      '; '.join(f'{r[6]} (ratio {q:.3f}, {x:+.2f} sigma)' for r, q, x in zip(e, rat, dv)))
+m = sum(rat) / len(rat); nz = 2 ** -23 / pa / math.sqrt(len(rat))
+check('Sec. VI', 'five rounds: measured / predicted has mean 1.05 over the four runs (noise alone 0.19)', sig(m, 3) == 1.05 and sig(nz, 2) == 0.19, f'{m:.4f} +- {nz:.4f}')
 
 # ---------------------------------------------------------------- Table "krexp" (Section VII-E)
 def kr(name): return {r[0]: r for r in rows(name)}

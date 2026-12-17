@@ -307,6 +307,8 @@ check('Sec. VI', 'the exact distributions reproduce the key-averaged weights 29.
       all(abs(-math.log2(sum(p * 2 ** -w for w, p in e[4].items())) - wb) < 1e-9 for e, wb in ((e1, wb1), (e2, wb2))))
 check('Sec. VI', 'alpha_1, all 2^64 round keys: nonzero for 48.7%, weights between 21.6 and 36.0, median 30.0', near(100 * e1[0], 48.7) and near(e1[1], 21.6) and near(e1[3], 36.0) and near(e1[2], 30.0),
       f'{100 * e1[0]:.3f}%, {e1[1]:.2f} .. {e1[3]:.2f}, median {e1[2]:.2f}, {len(e1[4])} distinct weights')
+check('Sec. VI', 'alpha_1: the smallest weight is attained by a fraction 2^-16 of the round keys; two such cores give the correlation 3.187e-7, which is 2.67 N^-1/2 for N = 2^46',
+      e1[4][e1[1]] == 2 ** -16 and abs(2 ** -e1[1] * 1e7 - 3.187) < 0.0005 and abs(2 ** -e1[1] * 2 ** 23 - 2.67) < 0.005, f'fraction 2^{math.log2(e1[4][e1[1]]):.2f}, weight {e1[1]:.4f}, product {2 ** -e1[1]:.4e}')
 check('Sec. VI', 'alpha_2, all 2^64 round keys: never zero; weight 29.66, 32.83, 36.00 for 1/16, 1/4, 11/16 of the keys',
       None not in EXACT[AL2] and sorted((round(w, 2), p) for w, p in e2[4].items()) == [(29.66, 1 / 16), (32.83, 1 / 4), (36.0, 11 / 16)], sorted((round(w, 2), p) for w, p in e2[4].items()))
 check('Table "kr"', 'alpha_1: four cores are all nonzero for 5.6% of the key tuples; alpha_2: three cores have total weight at most 108 for every key', near(100 * e1[0] ** 4, 5.6) and e2[3] * 3 <= 108 + 1e-9,

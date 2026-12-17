@@ -53,8 +53,8 @@ runs, on one core and without network access,
 
 | Step | What it checks | Expected |
 |---|---|---|
-| `verify_all_claims.py` | every number that follows from the formulas, recomputed by a script written from the text of the manuscript only (no code shared with the programs that produced the results) | `64 checks, 0 failed` |
-| `check_tables.py` | the tables of measured correlations and key-recovery experiments, from the raw outputs in `data/measurements/` | `23 checks, 0 failed` |
+| `verify_all_claims.py` | every number that follows from the formulas, recomputed by a script written from the text of the manuscript only (no code shared with the programs that produced the results) | `65 checks, 0 failed` |
+| `check_tables.py` | the tables of measured correlations and key-recovery experiments, from the raw outputs in `data/measurements/` | `24 checks, 0 failed` |
 | `sat/check_journal.py` | the records of the seven- and eight-round searches: every case split is a partition, no piece is satisfiable, every root is closed | `4 of 4 journals prove their bound` |
 | `sat/r6_w102/r6_proof_check.py` | the same for the six-round search | `closed 176 / 176` |
 | `cores_exact.py` | exact distribution over all 2^64 round keys for every enumerated mask of five rotation pairs | identical to `out/` |

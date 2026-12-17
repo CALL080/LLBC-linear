@@ -19,7 +19,7 @@ same() {   # same <name> <new file> <expected file>
 echo "1. verify_all_claims.py (numbers of the paper, recomputed from its text)"
 python3 -I verify_all_claims.py > "$T/verify_all_claims.txt"
 tail -1 "$T/verify_all_claims.txt" | sed 's/^/  /'
-grep -q '^64 checks, 0 failed' "$T/verify_all_claims.txt" || fail=1
+grep -q '^65 checks, 0 failed' "$T/verify_all_claims.txt" || fail=1
 
 echo "2. check_tables.py (tables of measurements from the raw outputs)"
 python3 -I check_tables.py data/measurements > "$T/check_tables.txt"
